@@ -1,51 +1,83 @@
 {
-  "mis_a_jour": "2026-11-30T01:22:31+00:00",
+  "mis_a_jour": "2026-11-30T11:33:48+00:00",
   "articles": [
     {
-      "titre": "Les chaînes d’info ont zappé le procès Sarkozy-Kadhafi en appel: la preuve par les chiffres",
-      "lien": "https://www.mediapart.fr/journal/france/291126/les-chaines-d-info-ont-zappe-le-proces-sarkozy-kadhafi-en-appel-la-preuve-par-les-chiffres",
-      "date": "2026-11-29T18:24:25+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/11/29/img-mediapart-montage-bandeaux-proces-libyen.jpg",
+      "titre": "En direct: Nicolas Sarkozy fixé sur son sort en appel dans l’affaire des financements libyens",
+      "lien": "https://www.mediapart.fr/journal/france/301126/en-direct-nicolas-sarkozy-fixe-sur-son-sort-en-appel-dans-l-affaire-des-financements-libyens",
+      "date": "2026-11-30T11:48:33+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/11/30/261130-img-decision-appel-sarkozy-1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Financements libyens: Nicolas Sarkozy a rendez-vous avec son destin judiciaire",
-      "lien": "https://www.mediapart.fr/journal/france/291126/financements-libyens-nicolas-sarkozy-rendez-vous-avec-son-destin-judiciaire",
-      "date": "2026-11-29T18:24:17+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/11/26/261126-img-financements-libyens-nicolas-sarkozy-rendez-vous-avec-son-destin-judiciaire.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
+      "titre": "« Notre force, c'est la maîtrise du droit » : élèves, parents et profs mobilisés contre les conseils de discipline",
+      "lien": "https://basta.media/notre-force-maitrise-du-droit-eleves-parents-profs-mobilises-contre-conseils-discipline-mouvement-lyceen",
+      "date": "2026-11-30T10:22:56+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/manif_26_11-16426.jpg?1796034181",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     },
     {
-      "titre": "À Mayotte, trois adolescents morts en quatre jours: les alertes ignorées du lycée de Kahani",
-      "lien": "https://www.mediapart.fr/journal/france/291126/mayotte-trois-adolescents-morts-en-quatre-jours-les-alertes-ignorees-du-lycee-de-kahani",
-      "date": "2026-11-29T16:13:29+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/11/29/photo-par-marine-gachet-afp.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
+      "titre": "Espagne : le vertige européen",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=532110",
+      "date": "2026-11-30T10:01:25+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/11/espagne-feijoo-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Comment la colère contre le mal-logement s'est transformée en force politique à Marseille",
-      "lien": "https://reporterre.net/Marseille-laboratoire-d-une-fronde-populaire-contre-le-mal-logement",
-      "date": "2026-11-29T07:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH465/une_effondrement-3-mois-marseille-fevrier-2019-selection-finale-me-une-2-d4bc1.jpg?1795935601",
+      "titre": "« Nous passons du côté obscur de l'histoire » : avec l'extrême droite au pouvoir, l'Espagne dit adieu à la transition écologique",
+      "lien": "https://reporterre.net/Nous-passons-du-cote-obscur-de-l-histoire-avec-l-extreme-droite-au-pouvoir-l-Espagne-dit",
+      "date": "2026-11-30T08:55:11+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261129__d8zb3a9__v1__highres__spainelectionpoliticsvote_1_-37edf.jpg?1796028923",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Ces plongeurs amateurs aident la science en recensant les hippocampes",
-      "lien": "https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes",
-      "date": "2026-11-29T07:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/hippocampes-5a5ba.jpg?1795935601",
+      "titre": "« La nouveauté inquiétante, c'est la banalisation des armes nucléaires dans le discours politique »",
+      "lien": "https://reporterre.net/La-nouveaute-inquietante-c-est-la-banalisation-des-armes-nucleaires-dans-le-discours",
+      "date": "2026-11-30T08:22:02+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20170913__sd87n__v1__highres__germanynuclearprotest_1_-85bb2.jpg?1796026923",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "« C'est pas récupérable » : le sapin de Noël français va-t-il disparaître ?",
-      "lien": "https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre",
-      "date": "2026-11-28T08:46:08+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/img_5630-16112.jpg?1795855587",
+      "titre": "Trois bonnes raisons d’augmenter le Smic",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=528750",
+      "date": "2026-11-30T08:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/11/john-vid-leIwKta3vdM-unsplash-383x257.jpeg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "En Espagne, la nette progression de l’extrême droite éjecte le socialiste Sánchez du pouvoir",
+      "lien": "https://www.mediapart.fr/journal/international/301126/en-espagne-la-nette-progression-de-l-extreme-droite-ejecte-le-socialiste-sanchez-du-pouvoir",
+      "date": "2026-11-30T07:51:35+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/11/30/261130-img-en-espagne-la-nette-progression-de-l-extreme-droite-ejecte-le-socialiste-sanchez-du-pouvoir.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Perpignan: deux femmes victimes d’agressions racistes en quinze jours, le maire RN dans le déni",
+      "lien": "https://www.mediapart.fr/journal/france/301126/perpignan-deux-femmes-victimes-d-agressions-racistes-en-quinze-jours-le-maire-rn-dans-le-deni",
+      "date": "2026-11-30T07:29:10+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/11/30/261130-img-perpignan-deux-femmes-victimes-d-agressions-racistes-en-quinze-jours-le-maire-rn-dans-le-deni.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« L'IA s'installe chez les “bouseux” » : quand un data center arrive près de chez vous",
+      "lien": "https://basta.media/IA-s-installe-chez-les-bouseux-quand-un-data-center-arrive-pres-de-chez-vous",
+      "date": "2026-11-30T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/non_au_data_center-53846.jpg?1796018504",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "« Renoncer au vélo, la France ne peut pas se le permettre » : l'alerte de 40 députés et sénateurs",
+      "lien": "https://reporterre.net/Renoncer-au-velo-la-France-ne-peut-pas-se-le-permettre-l-alerte-de-40-deputes-et",
+      "date": "2026-11-30T05:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/afp__20260618__hl_aboureau_3201388__v1__highres__francelyonbicyclecyclepath-08149.jpg?1796014801",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
@@ -54,22 +86,6 @@
       "lien": "https://www.politis.fr/api/proxy/?articleID=528892",
       "date": "2026-11-27T20:20:24+00:00",
       "image": "https://www.politis.fr/wp-content/uploads/2026/11/Alessandro-Pignocchi-383x257.jpeg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Manifestation du 28 novembre : derrière le vernis féministe de Némesis, le racisme décomplexé",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=531348",
-      "date": "2026-11-27T17:06:34+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/02/000_94ND9ZR1-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Malgré l’ONU, la justice prolonge à huis clos la détention provisoire du Palestinien Ali",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=531212",
-      "date": "2026-11-27T15:16:30+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/05/SIRVINS_ALI_22-383x257.jpeg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
@@ -90,14 +106,6 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "Reporters sans frontières demande la suspension de CNews pour un mois",
-      "lien": "https://basta.media/Reporters-sans-frontieres-RSF-demande-suspension-Cnews-pour-un-mois",
-      "date": "2026-11-27T11:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/cnews-04b04.jpg?1795777202",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
       "titre": "Exposée aux pesticides toute sa vie, elle est atteinte de Parkinson | LA VRAIE VIE",
       "lien": "https://www.streetpress.com/1795715779-exposee-pesticides-agricultrice-gisele-garreau-atteinte-maladie-parkinson-vraie-vie/",
       "date": "2026-11-27T10:50:00+00:00",
@@ -112,14 +120,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Lycée de Stains : elles dénoncent des violences, le rectorat les mute",
-      "lien": "https://basta.media/Lycee-Stains-elles-denoncent-violences-rectorat-les-mute-VSS",
-      "date": "2026-11-26T16:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/deux_femmes-70ca0.jpg?1795708856",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     }
   ]
 }
