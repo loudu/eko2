@@ -1,77 +1,93 @@
 {
-  "mis_a_jour": "2026-12-01T19:14:32+00:00",
+  "mis_a_jour": "2026-12-02T15:39:26+00:00",
   "articles": [
     {
-      "titre": "En Israël, Gadi Eisenkot aux portes du pouvoir",
-      "lien": "https://www.mediapart.fr/journal/international/011226/en-israel-gadi-eisenkot-aux-portes-du-pouvoir",
-      "date": "2026-12-01T19:25:15+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/01/261201-img-en-israel-gadi-eisentok.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Sarkozy-Kadhafi: les principaux extraits d’un arrêt pour l’histoire",
-      "lien": "https://www.mediapart.fr/journal/france/011226/sarkozy-kadhafi-les-principaux-extraits-d-un-arret-pour-l-histoire",
-      "date": "2026-12-01T18:58:08+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/01/261201-img-sarkozy-kadhafi-les-principaux-extraits-d-un-arret-pour-l-histoire-3.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Condamnation de Nicolas Sarkozy: «Il y a des preuves matérielles et une corruption constatée»",
-      "lien": "https://www.mediapart.fr/journal/france/011226/condamnation-de-nicolas-sarkozy-il-y-des-preuves-materielles-et-une-corruption-constatee",
-      "date": "2026-12-01T18:57:25+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/01/261201-all-sarko-fabrice.png",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Quatre vies mises en pause par le covid long",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=532689",
-      "date": "2026-12-01T17:19:21+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/megan-te-boekhorst-3sn9MUlx2ZE-unsplash-383x257.jpg",
+      "titre": "Après l’Espagne, peur sur l’Europe",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=533011",
+      "date": "2026-12-02T15:34:34+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261130__D93T2A3__v4__HighRes__TopshotSpainElectionVoteDemonstration-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Marine Tondelier enterre les désaccords avec les insoumis",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=532897",
-      "date": "2026-12-01T16:09:36+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261124__D8FC3KY__v1__HighRes__France2027PoliticsElection-383x257.jpg",
+      "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
+      "lien": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
+      "date": "2026-12-02T15:22:03+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20251016__pinto-frenchmp251014_npwec__v1__highres__frenchmpdeputiesatthenationa_1_-59f49.jpg?1796224926",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Chili: le premier budget de l’extrême droite adopté sur fond de tensions sociales",
+      "lien": "https://www.mediapart.fr/journal/international/021226/chili-le-premier-budget-de-l-extreme-droite-adopte-sur-fond-de-tensions-sociales",
+      "date": "2026-12-02T15:36:22+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/02/261201-img-chili-budget-extreme-droite.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Attaqué aux prud’hommes, le Hellfest crie à la «cabale» féministe",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/021226/attaque-aux-prud-hommes-le-hellfest-crie-la-cabale-feministe",
+      "date": "2026-12-02T15:31:23+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/02/img-mediapart-attaque-aux-prud-hommes-le-hellfest-crie-la-cabale-feministe.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Ces habitants sont formés à reconnaître les puanteurs industrielles près de chez eux",
+      "lien": "https://reporterre.net/Ces-habitants-sont-formes-a-reconnaitre-les-puanteurs-industrielles-pres-de-chez-eux",
+      "date": "2026-12-02T14:30:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/heidinger_017-282fa.jpg?1796221802",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Jugé pour harcèlement sexuel, l’ex-président de la chambre de métiers de Bretagne nie toujours en bloc",
+      "lien": "https://www.mediapart.fr/journal/france/021226/juge-pour-harcelement-sexuel-l-ex-president-de-la-chambre-de-metiers-de-bretagne-nie-toujours-en-bloc",
+      "date": "2026-12-02T15:29:13+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2025/12/03/251202-img-violences-sexuelles-un-president-de-chambre-des-metiers-mis-en-examen-des-annees-de-silence.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Maylis Adhémar : « Ce que j’avais été correspondait aux critères du fascisme »",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=533004",
+      "date": "2026-12-02T14:19:38+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIRVINS_ADHEMAR_1-e1796200789383-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Covid long : patients et médecins dans le flou",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=532682",
-      "date": "2026-12-01T15:20:38+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20260515__HL_ASNIVAL_3161230__v1__HighRes__FranceHealthVirusIhuInfectionMediter-383x257.jpg",
+      "titre": "Visés par un attentat raciste et abandonnés par leur bailleur : la double peine des habitants de La Verrière",
+      "lien": "https://www.streetpress.com/1796133044-vises-attentat-raciste-abandonnes-bailleur-double-peine-habitants-verriere-bois-etang-hlm-banlieues-logement-seqens/",
+      "date": "2026-12-02T12:52:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "Zeki Demirkubuz : la découverte d’un grand",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=532340",
+      "date": "2026-12-02T09:58:28+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/11/destiny_demirkubuz_ayant_droit_2-1-1600x1066-1-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Révolte lycéenne : ce penseur de l'écologie avait tout anticipé",
-      "lien": "https://reporterre.net/L-ecole-est-l-organe-de-reproduction-d-une-societe-mort-nee-ce-pionnier-de-l-ecologie",
-      "date": "2026-12-01T15:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/reporterre-blocus-color_1_-2975e.jpg?1796137201",
+      "titre": "8 nouveaux réacteurs nucléaires EPR2 annoncés par Macron",
+      "lien": "https://reporterre.net/8-nouveaux-reacteurs-nucleaires-EPR2-annonces-par-Macron",
+      "date": "2026-12-02T09:22:12+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/arton30435-3-f04aa.jpg?1796203333",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "« On vous attend » : des journalistes travaillant sur les mégabassines menacés de mort",
-      "lien": "https://reporterre.net/On-vous-attend-des-journalistes-travaillant-sur-les-megabassines-menaces-de-mort",
-      "date": "2026-12-01T14:39:45+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/bassine_agricole_de_pouillac__cramchaban__charente-maritime__france__-_2021-ec5a5.png?1796135988",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "« Si la forêt est encore là, c'est parce qu'on est là » : des militants perchés dans les arbres contre l'A412",
-      "lien": "https://reporterre.net/Si-la-foret-est-encore-la-c-est-parce-qu-on-est-la-des-militants-perches-dans-les-arbres",
-      "date": "2026-12-01T14:30:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/zad-pic-noir-01-e4719.jpg?1796140789",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
+      "titre": "Trans Musicales de Rennes : des victimes témoignent de violences sexuelles dans un groupe de musique bretonne",
+      "lien": "https://basta.media/Trans-Musicales-de-Rennes-des-victimes-temoignent-de-violences-sexuelles-dans-groupe-de-musique-bretonne-bagad",
+      "date": "2026-12-02T05:30:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/splann_-_vss_01_-_concert01-b-ef8b5.png?1796189401",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     },
     {
       "titre": "À Biarritz, la « terre de partage » du Pays basque face au banquet du Canon français",
@@ -98,14 +114,6 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "« L'IA s'installe chez les “bouseux” » : quand un data center arrive près de chez vous",
-      "lien": "https://basta.media/IA-s-installe-chez-les-bouseux-quand-un-data-center-arrive-pres-de-chez-vous",
-      "date": "2026-11-30T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/non_au_data_center-53846.jpg?1796018504",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
       "titre": "« Ce qui l’attend, c’est un pétage de crâne ! » : à Nantes, un gendarme condamné pour avoir menacé un ado de 17 ans",
       "lien": "https://www.streetpress.com/1795769760-petage-crane-nantes-gendarme-condamne-menace-mort-adolescent-17-ans-justice/",
       "date": "2026-11-27T15:09:00+00:00",
@@ -114,12 +122,28 @@
       "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "Exposée aux pesticides toute sa vie, elle est atteinte de Parkinson | LA VRAIE VIE",
-      "lien": "https://www.streetpress.com/1795715779-exposee-pesticides-agricultrice-gisele-garreau-atteinte-maladie-parkinson-vraie-vie/",
-      "date": "2026-11-27T10:50:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
+      "titre": "Ménage de printemps 🐣🙀",
+      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
+      "date": "2026-04-04T08:53:54+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Tournée générale",
+      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
+      "date": "2025-10-29T17:51:11+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Quelle drone d’idée ! 🤖😍",
+      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
+      "date": "2025-06-24T14:27:07+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
     }
   ]
 }
