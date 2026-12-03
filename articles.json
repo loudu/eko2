@@ -1,61 +1,109 @@
 {
-  "mis_a_jour": "2026-12-02T15:39:26+00:00",
+  "mis_a_jour": "2026-12-03T18:09:23+00:00",
   "articles": [
     {
-      "titre": "Après l’Espagne, peur sur l’Europe",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=533011",
-      "date": "2026-12-02T15:34:34+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261130__D93T2A3__v4__HighRes__TopshotSpainElectionVoteDemonstration-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
+      "titre": "Protection de l’enfance: «On s’habitue à des pratiques contraires à la loi»",
+      "lien": "https://www.mediapart.fr/journal/france/031226/protection-de-l-enfance-s-habitue-des-pratiques-contraires-la-loi",
+      "date": "2026-12-03T19:01:28+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/all-ase2-2.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
-      "lien": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
-      "date": "2026-12-02T15:22:03+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20251016__pinto-frenchmp251014_npwec__v1__highres__frenchmpdeputiesatthenationa_1_-59f49.jpg?1796224926",
+      "titre": "À Lille, une extrême droite à l’offensive dans une ville qui résiste",
+      "lien": "https://www.streetpress.com/1796143137-lille-extreme-droite-identitaires-offensive-ville-resiste-arnaud-deslandes-groupuscules/",
+      "date": "2026-12-03T17:14:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "Frappés, affamés, épuisés : le calvaire de petits veaux dans un poste de contrôle français",
+      "lien": "https://reporterre.net/Frappes-affames-epuises-le-calvaire-de-petits-veaux-dans-un-poste-de-controle-francais",
+      "date": "2026-12-03T17:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/violence_veaux4-26fb5.jpg?1796317201",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Chili: le premier budget de l’extrême droite adopté sur fond de tensions sociales",
-      "lien": "https://www.mediapart.fr/journal/international/021226/chili-le-premier-budget-de-l-extreme-droite-adopte-sur-fond-de-tensions-sociales",
-      "date": "2026-12-02T15:36:22+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/02/261201-img-chili-budget-extreme-droite.jpg",
+      "titre": "La droite et l’extrême droite volent au secours de Robert Ménard, condamné à un an d’inéligibilité",
+      "lien": "https://www.mediapart.fr/journal/politique/031226/la-droite-et-l-extreme-droite-volent-au-secours-de-robert-menard-condamne-un-d-ineligibilite",
+      "date": "2026-12-03T17:58:28+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261203-img-robert-mesnard.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Attaqué aux prud’hommes, le Hellfest crie à la «cabale» féministe",
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/021226/attaque-aux-prud-hommes-le-hellfest-crie-la-cabale-feministe",
-      "date": "2026-12-02T15:31:23+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/02/img-mediapart-attaque-aux-prud-hommes-le-hellfest-crie-la-cabale-feministe.jpg",
+      "titre": "Climat: l’année 2026 sera la plus chaude jamais enregistrée en France",
+      "lien": "https://www.mediapart.fr/journal/ecologie/031226/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france",
+      "date": "2026-12-03T17:52:31+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261201-img-chaleur-france-record.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Ces habitants sont formés à reconnaître les puanteurs industrielles près de chez eux",
-      "lien": "https://reporterre.net/Ces-habitants-sont-formes-a-reconnaitre-les-puanteurs-industrielles-pres-de-chez-eux",
-      "date": "2026-12-02T14:30:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/heidinger_017-282fa.jpg?1796221802",
+      "titre": "De CNews à TPMP : des femmes voilées racontent la violence des plateaux télé",
+      "lien": "https://www.streetpress.com/1796122642-cnews-tpmp-femmes-voilees-racontent-violence-plateaux-tele-medias-voile-extreme-droite/",
+      "date": "2026-12-03T16:00:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "« Pas d'oiseaux, pas d'insectes, pas de vie » : les coupes rases, symboles de l'industrialisation de la forêt",
+      "lien": "https://reporterre.net/Pas-d-oiseaux-pas-d-insectes-pas-de-vie-les-coupes-rases-symboles-de-l-industrialisation",
+      "date": "2026-12-03T15:43:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/capture_d_ecran_du_2026-12-03_14-47-47-9ebc8.png?1796312588",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Jugé pour harcèlement sexuel, l’ex-président de la chambre de métiers de Bretagne nie toujours en bloc",
-      "lien": "https://www.mediapart.fr/journal/france/021226/juge-pour-harcelement-sexuel-l-ex-president-de-la-chambre-de-metiers-de-bretagne-nie-toujours-en-bloc",
-      "date": "2026-12-02T15:29:13+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2025/12/03/251202-img-violences-sexuelles-un-president-de-chambre-des-metiers-mis-en-examen-des-annees-de-silence.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
+      "titre": "Les centres de données pourraient accaparer autant d'eau que 8,8 millions de Français",
+      "lien": "https://reporterre.net/Les-centres-de-donnees-pourraient-accaparer-autant-d-eau-que-8-8-millions-de-Francais",
+      "date": "2026-12-03T14:59:22+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/ismail-enes-ayhan-lvzjvw-u9v8-unsplash_resized-2-81fc1.jpg?1796310038",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
     },
     {
-      "titre": "Maylis Adhémar : « Ce que j’avais été correspondait aux critères du fascisme »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=533004",
-      "date": "2026-12-02T14:19:38+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIRVINS_ADHEMAR_1-e1796200789383-383x257.jpg",
+      "titre": "« Il y a de vrais désaccords sur les stratégies syndicales au sein de la police nationale »",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=533937",
+      "date": "2026-12-03T14:28:38+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261126__D8PH8Q8__v1__HighRes__FranceSecurityPoliceDemo1-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Trans Musicales : « La culture participe pleinement de la vie démocratique »",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=533753",
+      "date": "2026-12-03T11:12:08+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/03-12.25-_La-Cité_Ambiance_NicoM-33-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Politis : un mois, trois journalistes, trois entraves graves à la liberté de la presse",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=533785",
+      "date": "2026-12-03T10:10:33+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2022/11/LBA_5961-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Le cancer du sein comme maladie professionnelle : une proposition ouvre la voie à l'Assemblée",
+      "lien": "https://basta.media/Proposition-Parlement-reconnaitre-cancer-sein-comme-maladie-professionelle-entretien-Anne-Marchand",
+      "date": "2026-12-03T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/img_9844-315b7.jpg?1796277601",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Base de données Datapolice : 42 personnes sont décédées des suites d'une interaction avec les forces de l'ordre en 2026",
+      "lien": "https://basta.media/base-de-donnees-datapolice-42-personnes-decedees-2026-suites-intervention-policiere-letale",
+      "date": "2026-12-02T15:49:54+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/datapolice_polices_municipales-ff576.jpg?1796226619",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     },
     {
       "titre": "Visés par un attentat raciste et abandonnés par leur bailleur : la double peine des habitants de La Verrière",
@@ -66,84 +114,12 @@
       "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "Zeki Demirkubuz : la découverte d’un grand",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=532340",
-      "date": "2026-12-02T09:58:28+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/11/destiny_demirkubuz_ayant_droit_2-1-1600x1066-1-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "8 nouveaux réacteurs nucléaires EPR2 annoncés par Macron",
-      "lien": "https://reporterre.net/8-nouveaux-reacteurs-nucleaires-EPR2-annonces-par-Macron",
-      "date": "2026-12-02T09:22:12+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/arton30435-3-f04aa.jpg?1796203333",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
       "titre": "Trans Musicales de Rennes : des victimes témoignent de violences sexuelles dans un groupe de musique bretonne",
       "lien": "https://basta.media/Trans-Musicales-de-Rennes-des-victimes-temoignent-de-violences-sexuelles-dans-groupe-de-musique-bretonne-bagad",
       "date": "2026-12-02T05:30:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/splann_-_vss_01_-_concert01-b-ef8b5.png?1796189401",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "À Biarritz, la « terre de partage » du Pays basque face au banquet du Canon français",
-      "lien": "https://basta.media/Biarritz-la-terre-de-partage-du-Pays-basque-face-banquet-Canon-francais",
-      "date": "2026-12-01T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/mobilisation-ebcc3.jpg?1796104818",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "L’enfer des caisses prioritaires : survivre en société quand le handicap n’est pas visible",
-      "lien": "https://www.streetpress.com/1796037681-enfer-caisses-prioritaires-survivre-societe-handicap-pas-visible-validisme-discriminations/",
-      "date": "2026-11-30T15:03:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Élèves, parents et profs mobilisés contre les conseils de discipline : « Notre force, c'est la maîtrise du droit »",
-      "lien": "https://basta.media/notre-force-maitrise-du-droit-eleves-parents-profs-mobilises-contre-conseils-discipline-mouvement-lyceen",
-      "date": "2026-11-30T10:22:56+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/manif_26_11-16426.jpg?1796034181",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "« Ce qui l’attend, c’est un pétage de crâne ! » : à Nantes, un gendarme condamné pour avoir menacé un ado de 17 ans",
-      "lien": "https://www.streetpress.com/1795769760-petage-crane-nantes-gendarme-condamne-menace-mort-adolescent-17-ans-justice/",
-      "date": "2026-11-27T15:09:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Ménage de printemps 🐣🙀",
-      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
-      "date": "2026-04-04T08:53:54+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Tournée générale",
-      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
-      "date": "2025-10-29T17:51:11+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Quelle drone d’idée ! 🤖😍",
-      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
-      "date": "2025-06-24T14:27:07+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
     }
   ]
 }
