@@ -1,13 +1,93 @@
 {
-  "mis_a_jour": "2026-12-03T18:09:23+00:00",
+  "mis_a_jour": "2026-12-04T09:40:22+00:00",
   "articles": [
     {
-      "titre": "Protection de l’enfance: «On s’habitue à des pratiques contraires à la loi»",
-      "lien": "https://www.mediapart.fr/journal/france/031226/protection-de-l-enfance-s-habitue-des-pratiques-contraires-la-loi",
-      "date": "2026-12-03T19:01:28+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/all-ase2-2.jpg",
+      "titre": "Derrière les élections professionnelles dans la police, la bataille pour les voix",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=534024",
+      "date": "2026-12-04T09:59:46+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261126__D8P8432__v1__HighRes__FranceSecurityPoliceDemo-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Aïssetou Diawara, Trappiste engagée: «Nous salir, c’est terminé»",
+      "lien": "https://www.mediapart.fr/journal/france/041226/aissetou-diawara-trappiste-engagee-nous-salir-c-est-termine",
+      "date": "2026-12-04T10:01:43+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261203-img-nous-avons-organise-un-hommage-trappes-mais-aucun-representant-du-gouvernement-n-etait-prese-1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« Je me sens trahi » : À Dunkerque, ArcelorMittal France doublement condamnée pour harcèlement moral",
+      "lien": "https://www.streetpress.com/1796302931-trahi-dunkerque-arcelormittal-france-doublement-condamnee-harcelement-moral-discrimination-syndicale/",
+      "date": "2026-12-04T08:12:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "Musique : les marges brutes à plein volume",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=532203",
+      "date": "2026-12-04T08:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/11/RodolpheBurgerSonnenblume©urbain_6-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Epstein, Nvidia: après sa défaite, Donald Trump commence à être lâché par son camp",
+      "lien": "https://www.mediapart.fr/journal/international/041226/epstein-nvidia-apres-sa-defaite-donald-trump-commence-etre-lache-par-son-camp",
+      "date": "2026-12-04T08:43:53+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-sur-les-dossiers-nvidia-et-epstein-donald-trump-est-lache-par-son-propre-camp.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "«Drone après drone», la Russie détruit le quotidien dans les villes ukrainiennes",
+      "lien": "https://www.mediapart.fr/journal/international/041226/drone-apres-drone-la-russie-detruit-le-quotidien-dans-les-villes-ukrainiennes",
+      "date": "2026-12-04T08:13:19+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-drone-apres-drone-la-russie-detruit-le-quotidien-dans-les-villes-ukrainiennes.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Au Danemark, une politique du logement sur des critères ethniques",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=533597",
+      "date": "2026-12-04T07:05:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2025/10/markus-winkler-qdrWX3HLTPk-unsplash-383x257.jpeg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "« Cette jeunesse en lutte ne compte pas lâcher l'affaire »",
+      "lien": "https://reporterre.net/Cette-jeunesse-en-lutte-ne-compte-pas-lacher-l-affaire",
+      "date": "2026-12-04T06:10:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/image00001-7277a.jpg?1796364602",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Que vont devenir les millions de tonnes de bois brûlé cet été ?",
+      "lien": "https://reporterre.net/Que-vont-devenir-les-millions-de-tonnes-de-bois-brule-cet-ete",
+      "date": "2026-12-04T06:05:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/reporterre_girondebrule_e_dejong-24-b9b2f.jpg?1796364301",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "« La justice l'a enfin reconnu, les policiers peuvent être racistes » : entretien avec l'avocat Seydi Ba",
+      "lien": "https://basta.media/Justice-a-enfin-reconnu-que-policiers-peuvent-etre-racistes-entretien-avocat-Seydi-Ba",
+      "date": "2026-12-04T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/whatsapp_image_2026-11-28_at_23.07_23-3d429.jpg?1796364062",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "« Aux repas, on évite d'en parler pour ne pas se fâcher » : ce chercheur brise le tabou des essais nucléaires français",
+      "lien": "https://reporterre.net/Aux-repas-on-evite-d-en-parler-pour-ne-pas-se-facher-ce-chercheur-brise-le-tabou-des",
+      "date": "2026-12-04T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/gregoryboissy-231126-ecologie-nucleaire-portrait-tamatoatepuhiarii-papeete-019-14cf4.jpg?1796364000",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
     },
     {
       "titre": "À Lille, une extrême droite à l’offensive dans une ville qui résiste",
@@ -18,76 +98,12 @@
       "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "Frappés, affamés, épuisés : le calvaire de petits veaux dans un poste de contrôle français",
-      "lien": "https://reporterre.net/Frappes-affames-epuises-le-calvaire-de-petits-veaux-dans-un-poste-de-controle-francais",
-      "date": "2026-12-03T17:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/violence_veaux4-26fb5.jpg?1796317201",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "La droite et l’extrême droite volent au secours de Robert Ménard, condamné à un an d’inéligibilité",
-      "lien": "https://www.mediapart.fr/journal/politique/031226/la-droite-et-l-extreme-droite-volent-au-secours-de-robert-menard-condamne-un-d-ineligibilite",
-      "date": "2026-12-03T17:58:28+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261203-img-robert-mesnard.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Climat: l’année 2026 sera la plus chaude jamais enregistrée en France",
-      "lien": "https://www.mediapart.fr/journal/ecologie/031226/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france",
-      "date": "2026-12-03T17:52:31+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261201-img-chaleur-france-record.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
       "titre": "De CNews à TPMP : des femmes voilées racontent la violence des plateaux télé",
       "lien": "https://www.streetpress.com/1796122642-cnews-tpmp-femmes-voilees-racontent-violence-plateaux-tele-medias-voile-extreme-droite/",
       "date": "2026-12-03T16:00:00+00:00",
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "« Pas d'oiseaux, pas d'insectes, pas de vie » : les coupes rases, symboles de l'industrialisation de la forêt",
-      "lien": "https://reporterre.net/Pas-d-oiseaux-pas-d-insectes-pas-de-vie-les-coupes-rases-symboles-de-l-industrialisation",
-      "date": "2026-12-03T15:43:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/capture_d_ecran_du_2026-12-03_14-47-47-9ebc8.png?1796312588",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Les centres de données pourraient accaparer autant d'eau que 8,8 millions de Français",
-      "lien": "https://reporterre.net/Les-centres-de-donnees-pourraient-accaparer-autant-d-eau-que-8-8-millions-de-Francais",
-      "date": "2026-12-03T14:59:22+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/ismail-enes-ayhan-lvzjvw-u9v8-unsplash_resized-2-81fc1.jpg?1796310038",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "« Il y a de vrais désaccords sur les stratégies syndicales au sein de la police nationale »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=533937",
-      "date": "2026-12-03T14:28:38+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261126__D8PH8Q8__v1__HighRes__FranceSecurityPoliceDemo1-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Trans Musicales : « La culture participe pleinement de la vie démocratique »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=533753",
-      "date": "2026-12-03T11:12:08+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/03-12.25-_La-Cité_Ambiance_NicoM-33-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Politis : un mois, trois journalistes, trois entraves graves à la liberté de la presse",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=533785",
-      "date": "2026-12-03T10:10:33+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2022/11/LBA_5961-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "Le cancer du sein comme maladie professionnelle : une proposition ouvre la voie à l'Assemblée",
@@ -106,20 +122,28 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "Visés par un attentat raciste et abandonnés par leur bailleur : la double peine des habitants de La Verrière",
-      "lien": "https://www.streetpress.com/1796133044-vises-attentat-raciste-abandonnes-bailleur-double-peine-habitants-verriere-bois-etang-hlm-banlieues-logement-seqens/",
-      "date": "2026-12-02T12:52:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
+      "titre": "Ménage de printemps 🐣🙀",
+      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
+      "date": "2026-04-04T08:53:54+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
     },
     {
-      "titre": "Trans Musicales de Rennes : des victimes témoignent de violences sexuelles dans un groupe de musique bretonne",
-      "lien": "https://basta.media/Trans-Musicales-de-Rennes-des-victimes-temoignent-de-violences-sexuelles-dans-groupe-de-musique-bretonne-bagad",
-      "date": "2026-12-02T05:30:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/splann_-_vss_01_-_concert01-b-ef8b5.png?1796189401",
-      "media": "Basta !",
-      "logo": "img/basta.png"
+      "titre": "Tournée générale",
+      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
+      "date": "2025-10-29T17:51:11+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Quelle drone d’idée ! 🤖😍",
+      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
+      "date": "2025-06-24T14:27:07+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
     }
   ]
 }
