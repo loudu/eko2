@@ -1,21 +1,61 @@
 {
-  "mis_a_jour": "2026-12-04T09:40:22+00:00",
+  "mis_a_jour": "2026-12-04T14:31:05+00:00",
   "articles": [
     {
-      "titre": "Derrière les élections professionnelles dans la police, la bataille pour les voix",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=534024",
-      "date": "2026-12-04T09:59:46+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261126__D8P8432__v1__HighRes__FranceSecurityPoliceDemo-383x257.jpg",
+      "titre": "Malik Oussekine, quarante ans après : une mémoire confisquée",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=534340",
+      "date": "2026-12-04T14:03:56+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20161205__IR0RL__v1__HighRes__FranceEducationOussekine-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Aïssetou Diawara, Trappiste engagée: «Nous salir, c’est terminé»",
-      "lien": "https://www.mediapart.fr/journal/france/041226/aissetou-diawara-trappiste-engagee-nous-salir-c-est-termine",
-      "date": "2026-12-04T10:01:43+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261203-img-nous-avons-organise-un-hommage-trappes-mais-aucun-representant-du-gouvernement-n-etait-prese-1.jpg",
+      "titre": "Dix ans après les accords de paix, le retour de la guerre pèse sur la Colombie",
+      "lien": "https://www.mediapart.fr/journal/international/041226/dix-ans-apres-les-accords-de-paix-le-retour-de-la-guerre-pese-sur-la-colombie",
+      "date": "2026-12-04T14:48:03+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-colombie-de-l-espoir-d-une-paix-totale-aux-craintes-d-une-guerre-totale-2.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "«Ce que David Lisnard propose relève davantage du néolibéralisme que du libertarianisme»",
+      "lien": "https://www.mediapart.fr/journal/politique/041226/ce-que-david-lisnard-propose-releve-davantage-du-neoliberalisme-que-du-libertarianisme",
+      "date": "2026-12-04T13:14:41+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-ce-que-david-lisnard-propose-releve-davantage-du-neoliberalisme-que-du-libertarianisme-1.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Le libéralisme forcené de David Lisnard tisse sa toile dans la jeunesse",
+      "lien": "https://www.mediapart.fr/journal/politique/041226/le-liberalisme-forcene-de-david-lisnard-tisse-sa-toile-dans-la-jeunesse",
+      "date": "2026-12-04T13:14:38+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/02/261202-img-dans-le-xvie.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Le mouvement lycéen repolitise la salle des profs",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=532245",
+      "date": "2026-12-04T11:42:07+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/11/AFP__20261122__HL_SCOURROS_3398723__v1__HighRes__FranceParisActviCostOfLifeDemostrat-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "« DataPolice illustre une extension de la répression » : retour sur notre grande soirée de lancement à la Bellevilloise",
+      "lien": "https://basta.media/Datapolice-illustre-extension-repression-visualiser-50-ans-interventions-policieres-soiree-lancement-images-Assa-Traore-Fatou-Dieng",
+      "date": "2026-12-04T11:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/2026-12-02_basta_plateforme_morts_police-53-44e88.jpg?1796382061",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Le monde de Trump, Netanyahou et Poutine",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=532606",
+      "date": "2026-12-04T10:59:51+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261129__MEI-PSE-ADSA-GPUSR-20261129-0008__v1__HighRes__GazaPalestineUnrwaSoli-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "« Je me sens trahi » : À Dunkerque, ArcelorMittal France doublement condamnée pour harcèlement moral",
@@ -24,38 +64,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Musique : les marges brutes à plein volume",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=532203",
-      "date": "2026-12-04T08:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/11/RodolpheBurgerSonnenblume©urbain_6-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Epstein, Nvidia: après sa défaite, Donald Trump commence à être lâché par son camp",
-      "lien": "https://www.mediapart.fr/journal/international/041226/epstein-nvidia-apres-sa-defaite-donald-trump-commence-etre-lache-par-son-camp",
-      "date": "2026-12-04T08:43:53+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-sur-les-dossiers-nvidia-et-epstein-donald-trump-est-lache-par-son-propre-camp.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "«Drone après drone», la Russie détruit le quotidien dans les villes ukrainiennes",
-      "lien": "https://www.mediapart.fr/journal/international/041226/drone-apres-drone-la-russie-detruit-le-quotidien-dans-les-villes-ukrainiennes",
-      "date": "2026-12-04T08:13:19+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-drone-apres-drone-la-russie-detruit-le-quotidien-dans-les-villes-ukrainiennes.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Au Danemark, une politique du logement sur des critères ethniques",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=533597",
-      "date": "2026-12-04T07:05:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2025/10/markus-winkler-qdrWX3HLTPk-unsplash-383x257.jpeg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "« Cette jeunesse en lutte ne compte pas lâcher l'affaire »",
@@ -112,38 +120,6 @@
       "image": "https://basta.media/local/cache-vignettes/L150xH100/img_9844-315b7.jpg?1796277601",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Base de données Datapolice : 42 personnes sont décédées des suites d'une interaction avec les forces de l'ordre en 2026",
-      "lien": "https://basta.media/base-de-donnees-datapolice-42-personnes-decedees-2026-suites-intervention-policiere-letale",
-      "date": "2026-12-02T15:49:54+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/datapolice_polices_municipales-ff576.jpg?1796226619",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "Ménage de printemps 🐣🙀",
-      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
-      "date": "2026-04-04T08:53:54+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Tournée générale",
-      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
-      "date": "2025-10-29T17:51:11+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Quelle drone d’idée ! 🤖😍",
-      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
-      "date": "2025-06-24T14:27:07+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
     }
   ]
 }
