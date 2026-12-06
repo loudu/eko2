@@ -1,19 +1,27 @@
 {
-  "mis_a_jour": "2026-12-06T08:51:28+00:00",
+  "mis_a_jour": "2026-12-06T17:52:15+00:00",
   "articles": [
     {
-      "titre": "Pour la Coupe du monde de biathlon au Grand-Bornand, la neige arrive en camion",
-      "lien": "https://www.mediapart.fr/journal/politique/061226/pour-la-coupe-du-monde-de-biathlon-au-grand-bornand-la-neige-arrive-en-camion",
-      "date": "2026-12-06T08:12:45+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261201-img-grand-bornand-biathlon-neige-chapo-jpg.jpg",
+      "titre": "Quand Éric Naulleau fraye avec les sphères antisémites",
+      "lien": "https://www.mediapart.fr/journal/france/061226/quand-eric-naulleau-fraye-avec-les-spheres-antisemites",
+      "date": "2026-12-06T16:14:32+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261201-img-eric-naulleau.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "«L’esprit critique» cinéma: New York, Los Angeles et la route algéricaine",
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/061226/l-esprit-critique-cinema-new-york-los-angeles-et-la-route-algericaine",
-      "date": "2026-12-06T08:01:38+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-l-esprit-critique-cinema-new-york-los-angeles-et-la-route-algericaine.jpg",
+      "titre": "«Jupiter», le film qui met en débat les «intérêts vitaux» de la France",
+      "lien": "https://www.mediapart.fr/journal/france/061226/jupiter-le-film-qui-met-en-debat-les-interets-vitaux-de-la-france",
+      "date": "2026-12-06T16:11:29+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-jupiter-2.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "«Ils m’ont renvoyé de force»: la preuve que la France expulse déjà des Afghans",
+      "lien": "https://www.mediapart.fr/journal/france/061226/ils-m-ont-renvoye-de-force-la-preuve-que-la-france-expulse-deja-des-afghans",
+      "date": "2026-12-06T15:28:37+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-ils-m-ont-renvoye-de-force-la-preuve-que-la-france-expulse-deja-2.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -24,14 +32,6 @@
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/cover_recad-0cce8.jpg?1796536801",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes",
-      "lien": "https://www.mediapart.fr/journal/france/051226/vannes-le-contre-canon-francais-goute-aux-gaz-lacrymogenes",
-      "date": "2026-12-05T23:10:11+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/05/6-fest-deiz-pancarte.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "Le bulot, star des plateaux de fruits de mer, s'effondre en France",
