@@ -1,27 +1,27 @@
 {
-  "mis_a_jour": "2026-12-05T19:14:51+00:00",
+  "mis_a_jour": "2026-12-06T00:58:39+00:00",
   "articles": [
+    {
+      "titre": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes",
+      "lien": "https://www.mediapart.fr/journal/france/051226/vannes-le-contre-canon-francais-goute-aux-gaz-lacrymogenes",
+      "date": "2026-12-05T23:10:11+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/05/6-fest-deiz-pancarte.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Au Havre, Jean-Luc Mélenchon veut installer le match avec l’ultralibéralisme de Lisnard et Le Pen",
+      "lien": "https://www.mediapart.fr/journal/politique/051226/au-havre-jean-luc-melenchon-veut-installer-le-match-avec-l-ultraliberalisme-de-lisnard-et-le-pen",
+      "date": "2026-12-05T21:52:30+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/05/afp-20261205-d9l39an-v1-highres-france2027politicselection.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
     {
       "titre": "Biodiversité: les petites populations ne sont pas toutes condamnées",
       "lien": "https://www.mediapart.fr/journal/ecologie/051226/biodiversite-les-petites-populations-ne-sont-pas-toutes-condamnees",
       "date": "2026-12-05T15:03:09+01:00",
       "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-exctintion-espece-eds-1.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Trois ans après la loi «pour le plein emploi», le terrible bilan tiré par les associations de lutte contre la pauvreté",
-      "lien": "https://www.mediapart.fr/journal/france/051226/trois-ans-apres-la-loi-pour-le-plein-emploi-le-terrible-bilan-tire-par-les-associations-de-lutte-contre-la",
-      "date": "2026-12-05T14:36:41+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/04/261204-img-plein-emploi.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Le pronostic vital engagé de la social-démocratie",
-      "lien": "https://www.mediapart.fr/journal/politique/051226/le-pronostic-vital-engage-de-la-social-democratie",
-      "date": "2026-12-05T13:22:00+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261203-img-le-pronostic-vital-engage-de-la-social-democratie.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
