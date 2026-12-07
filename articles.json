@@ -1,29 +1,93 @@
 {
-  "mis_a_jour": "2026-12-07T08:07:29+00:00",
+  "mis_a_jour": "2026-12-07T21:51:44+00:00",
   "articles": [
     {
-      "titre": "En Slovénie, le premier ministre Janez Janša essuie un camouflet par référendum",
-      "lien": "https://www.mediapart.fr/journal/international/071226/en-slovenie-le-premier-ministre-janez-jansa-essuie-un-camouflet-par-referendum",
-      "date": "2026-12-07T08:32:17+01:00",
-      "image": null,
+      "titre": "Vincent Bolloré jugé pour corruption en Afrique: un premier jour de procès marqué par les revers",
+      "lien": "https://www.mediapart.fr/journal/france/071226/vincent-bollore-juge-pour-corruption-en-afrique-un-premier-jour-de-proces-marque-par-les-revers",
+      "date": "2026-12-07T20:31:36+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-bollore-1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Sécheresse et canicule: le nucléaire a subi des pertes de production record en 2026",
-      "lien": "https://www.mediapart.fr/journal/ecologie/071226/secheresse-et-canicule-le-nucleaire-subi-des-pertes-de-production-record-en-2026",
-      "date": "2026-12-07T08:29:17+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-le-nucleaire-confronte-au-probleme-croissant-du-manque-d-eau.jpg",
+      "titre": "Syrie: alerte sur les droits des femmes",
+      "lien": "https://www.mediapart.fr/journal/international/071226/syrie-alerte-sur-les-droits-des-femmes",
+      "date": "2026-12-07T19:02:02+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-syrie-alertes-sur-les-droits-des-femmes-1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "« J'en ai besoin » : en plein mouvement contre la vie chère, ils cultivent leurs propres légumes",
-      "lien": "https://reporterre.net/J-en-ai-besoin-en-plein-mouvement-contre-la-vie-chere-ils-cultivent-leurs-legumes-pour",
-      "date": "2026-12-07T06:05:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/jardin_1_-d3714.jpg?1796623503",
+      "titre": "Raphaël Glucksmann cherche encore son espace",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=535656",
+      "date": "2026-12-07T17:44:48+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/Glucksmann-meeting-la-Villette-383x257.png",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Contre la prise de pouvoir de l’AfD en Saxe-Anhalt, des résistances s’organisent",
+      "lien": "https://www.mediapart.fr/journal/international/071226/contre-la-prise-de-pouvoir-de-l-afd-en-saxe-anhalt-des-resistances-s-organisent",
+      "date": "2026-12-07T18:18:38+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-saxe-anhalt.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Un Commun accord de Jean-Marc Jancovici : des citoyens motivés... qui craignent d'être ignorés",
+      "lien": "https://reporterre.net/Un-Commun-accord-de-Jean-Marc-Jancovici-des-citoyens-motives-qui-craignent-d-etre-ignores",
+      "date": "2026-12-07T16:07:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/06122026_nnom5927_rencontresuncommunaccord__c_nnoman-8ae63.jpg?1796659623",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Entre Mélenchon et les communistes, un rapprochement au ralenti",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=535507",
+      "date": "2026-12-07T15:51:16+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20260912__C84U9KD__v1__HighRes__FblFraLigue1StrasbourgMonaco-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Soutien surprise du Sénat aux énergies renouvelables, malmenées dans le budget",
+      "lien": "https://basta.media/soutien-surprise-du-senat-aux-energies-renouvelables-malmenees-dans-le-budget",
+      "date": "2026-12-07T15:30:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/toit_solaire-ca775.jpg?1796657402",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Le Québec privé de neige",
+      "lien": "https://reporterre.net/Au-Quebec-un-hiver-sans-neige",
+      "date": "2026-12-07T15:15:01+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261104__desroches-notitle261104_npoic__v1__highres__earlynovemberheatinmontre-f8124.jpg?1796656502",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Une usine de pesticides mise à l'arrêt par 200 militants",
+      "lien": "https://reporterre.net/Une-usine-de-pesticides-mise-a-l-arret-par-200-militants-dans-le-Gard",
+      "date": "2026-12-07T15:05:40+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/actionsyngenta_c_estellepereira-9_resized-e0460.jpg?1796655985",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Sauver l’ONU, une priorité politique pour 2027",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=535355",
+      "date": "2026-12-07T14:03:30+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2025/07/davi-mendes-rt3exrfx0pE-unsplash-383x257.jpeg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "« Enmarchenoire », la chute du « harem » de République",
+      "lien": "https://www.streetpress.com/1796582458-enmarchenoire-chute-harem-republique-porno-juge-corruption-mineur-violences/",
+      "date": "2026-12-07T11:31:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "IA dans les centres d'appels : une intersyndicale demande le droit d'avoir un humain au bout du fil",
@@ -32,46 +96,6 @@
       "image": "https://basta.media/local/cache-vignettes/L150xH98/centre_d_appel-2-a21bf.jpg?1796623202",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Mâchoire arrachée, nageoires sectionnées : les baleines mutilées par les bateaux toujours plus rapides",
-      "lien": "https://reporterre.net/Machoire-arrachee-nageoires-sectionnees-les-baleines-mutilees-par-les-bateaux-toujours",
-      "date": "2026-12-07T06:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/reporterre-baleinevsfoil_1_-b623d.jpg?1796623201",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "«La République, c’est nous!»: à la Villette, Glucksmann veut croire que «rien n’est joué»",
-      "lien": "https://www.mediapart.fr/journal/politique/061226/la-republique-c-est-nous-la-villette-glucksmann-veut-croire-que-rien-n-est-joue",
-      "date": "2026-12-06T22:33:38+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/06/afp-20261206-d9n798z-v1-highres-france2027politicselection.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "« Mais que veux-tu planter ici ? » : après les incendies, forestiers et habitants débattent de l'avenir des Landes",
-      "lien": "https://reporterre.net/Mais-que-veux-tu-planter-ici-apres-les-incendies-forestiers-et-habitants-debattent-de-l",
-      "date": "2026-12-06T06:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/cover_recad-0cce8.jpg?1796536801",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Pour les étrangers enfermés au local de rétention administrative de Nanterre, l’accès aux droits reste un mirage",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=534618",
-      "date": "2026-12-04T18:20:37+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/lra-nanterre-1-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Concentration des médias : « Les solutions existent, c’est la volonté politique qui fait défaut »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=532840",
-      "date": "2026-12-04T15:40:07+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/Concentration-des-médias-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
@@ -90,33 +114,9 @@
       "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "Malik Oussekine, quarante ans après : une mémoire confisquée",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=534340",
-      "date": "2026-12-04T14:03:56+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20161205__IR0RL__v1__HighRes__FranceEducationOussekine-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "« DataPolice illustre une extension de la répression » : retour sur notre grande soirée de lancement à la Bellevilloise",
-      "lien": "https://basta.media/Datapolice-illustre-extension-repression-visualiser-50-ans-interventions-policieres-soiree-lancement-images-Assa-Traore-Fatou-Dieng",
-      "date": "2026-12-04T11:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/2026-12-02_basta_plateforme_morts_police-53-44e88.jpg?1796382061",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
       "titre": "« Je me sens trahi » : À Dunkerque, ArcelorMittal France doublement condamnée pour harcèlement moral",
       "lien": "https://www.streetpress.com/1796302931-trahi-dunkerque-arcelormittal-france-doublement-condamnee-harcelement-moral-discrimination-syndicale/",
       "date": "2026-12-04T08:12:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "À Lille, une extrême droite à l’offensive dans une ville qui résiste",
-      "lien": "https://www.streetpress.com/1796143137-lille-extreme-droite-identitaires-offensive-ville-resiste-arnaud-deslandes-groupuscules/",
-      "date": "2026-12-03T17:14:00+00:00",
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
