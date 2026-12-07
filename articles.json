@@ -1,6 +1,46 @@
 {
-  "mis_a_jour": "2026-12-07T00:12:28+00:00",
+  "mis_a_jour": "2026-12-07T08:07:29+00:00",
   "articles": [
+    {
+      "titre": "En Slovénie, le premier ministre Janez Janša essuie un camouflet par référendum",
+      "lien": "https://www.mediapart.fr/journal/international/071226/en-slovenie-le-premier-ministre-janez-jansa-essuie-un-camouflet-par-referendum",
+      "date": "2026-12-07T08:32:17+01:00",
+      "image": null,
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Sécheresse et canicule: le nucléaire a subi des pertes de production record en 2026",
+      "lien": "https://www.mediapart.fr/journal/ecologie/071226/secheresse-et-canicule-le-nucleaire-subi-des-pertes-de-production-record-en-2026",
+      "date": "2026-12-07T08:29:17+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-le-nucleaire-confronte-au-probleme-croissant-du-manque-d-eau.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« J'en ai besoin » : en plein mouvement contre la vie chère, ils cultivent leurs propres légumes",
+      "lien": "https://reporterre.net/J-en-ai-besoin-en-plein-mouvement-contre-la-vie-chere-ils-cultivent-leurs-legumes-pour",
+      "date": "2026-12-07T06:05:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/jardin_1_-d3714.jpg?1796623503",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "IA dans les centres d'appels : une intersyndicale demande le droit d'avoir un humain au bout du fil",
+      "lien": "https://basta.media/IA-intelligence-artificielle-centres-d-appels-une-intersyndicale-demande-le-droit-d-avoir-un-humain-au-bout-du-fil",
+      "date": "2026-12-07T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH98/centre_d_appel-2-a21bf.jpg?1796623202",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Mâchoire arrachée, nageoires sectionnées : les baleines mutilées par les bateaux toujours plus rapides",
+      "lien": "https://reporterre.net/Machoire-arrachee-nageoires-sectionnees-les-baleines-mutilees-par-les-bateaux-toujours",
+      "date": "2026-12-07T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/reporterre-baleinevsfoil_1_-b623d.jpg?1796623201",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
     {
       "titre": "«La République, c’est nous!»: à la Villette, Glucksmann veut croire que «rien n’est joué»",
       "lien": "https://www.mediapart.fr/journal/politique/061226/la-republique-c-est-nous-la-villette-glucksmann-veut-croire-que-rien-n-est-joue",
@@ -10,42 +50,10 @@
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "À Rome, Marine Le Pen fait la promotion d’un futur axe réactionnaire en Europe",
-      "lien": "https://www.mediapart.fr/journal/politique/061226/rome-marine-le-pen-fait-la-promotion-d-un-futur-axe-reactionnaire-en-europe",
-      "date": "2026-12-06T21:22:08+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/06/afp-20261206-d9n36w4-v1-midres-italypoliticspartiesatreju.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Dans le bassin minier, Fabien Roussel veut reprendre au RN les «cœurs rouges» aveuglés par la «colère noire»",
-      "lien": "https://www.mediapart.fr/journal/politique/061226/dans-le-bassin-minier-fabien-roussel-veut-reprendre-au-rn-les-coeurs-rouges-aveugles-par-la-colere-noir",
-      "date": "2026-12-06T20:04:30+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/06/afp-20261206-d9mz4g3-v1-highres-france2027politicselection.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
       "titre": "« Mais que veux-tu planter ici ? » : après les incendies, forestiers et habitants débattent de l'avenir des Landes",
       "lien": "https://reporterre.net/Mais-que-veux-tu-planter-ici-apres-les-incendies-forestiers-et-habitants-debattent-de-l",
       "date": "2026-12-06T06:00:00+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/cover_recad-0cce8.jpg?1796536801",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Le bulot, star des plateaux de fruits de mer, s'effondre en France",
-      "lien": "https://reporterre.net/Star-des-plateaux-de-fruits-de-mer-le-bulot-s-effondre-en-France",
-      "date": "2026-12-05T06:10:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/img_0220_1_-2526a.jpg?1796451001",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "« Tout le monde est le bienvenu, sauf... » : les banquets du Canon français excluent au nom de la convivialité",
-      "lien": "https://reporterre.net/Tout-le-monde-est-le-bienvenu-sauf-les-banquets-du-Canon-francais-excluent-au-nom-de-la",
-      "date": "2026-12-05T06:05:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260508__b2bg3m8__v1__highres__franceculturecustomsfood_1_-1125b.jpg?1796450703",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
@@ -104,14 +112,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "« La justice l'a enfin reconnu, les policiers peuvent être racistes » : entretien avec l'avocat Seydi Ba",
-      "lien": "https://basta.media/Justice-a-enfin-reconnu-que-policiers-peuvent-etre-racistes-entretien-avocat-Seydi-Ba",
-      "date": "2026-12-04T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/whatsapp_image_2026-11-28_at_23.07_23-3d429.jpg?1796364062",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     },
     {
       "titre": "À Lille, une extrême droite à l’offensive dans une ville qui résiste",
