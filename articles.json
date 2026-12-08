@@ -1,21 +1,37 @@
 {
-  "mis_a_jour": "2026-12-07T21:51:44+00:00",
+  "mis_a_jour": "2026-12-08T07:41:10+00:00",
   "articles": [
     {
-      "titre": "Vincent Bolloré jugé pour corruption en Afrique: un premier jour de procès marqué par les revers",
-      "lien": "https://www.mediapart.fr/journal/france/071226/vincent-bollore-juge-pour-corruption-en-afrique-un-premier-jour-de-proces-marque-par-les-revers",
-      "date": "2026-12-07T20:31:36+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-bollore-1.jpg",
+      "titre": "Nucléaire: huit nouveaux réacteurs, quatre aberrations",
+      "lien": "https://www.mediapart.fr/journal/ecologie/081226/nucleaire-huit-nouveaux-reacteurs-quatre-aberrations",
+      "date": "2026-12-08T08:12:22+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/08/261208-img-nucleaire-huit-nouveaux-reacteurs-quatre-aberrations.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Syrie: alerte sur les droits des femmes",
-      "lien": "https://www.mediapart.fr/journal/international/071226/syrie-alerte-sur-les-droits-des-femmes",
-      "date": "2026-12-07T19:02:02+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-syrie-alertes-sur-les-droits-des-femmes-1.jpg",
+      "titre": "Wesam Hamada, mère de Hind Rajab: «Je parle pour que le monde ne l’oublie jamais»",
+      "lien": "https://www.mediapart.fr/journal/international/081226/wesam-hamada-mere-de-hind-rajab-je-parle-pour-que-le-monde-ne-l-oublie-jamais",
+      "date": "2026-12-08T07:47:06+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/wesam-hamada.png",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "JO d’hiver 2030: le comité d’organisation persiste et signe",
+      "lien": "https://www.mediapart.fr/journal/ecologie/081226/jo-d-hiver-2030-le-comite-d-organisation-persiste-et-signe",
+      "date": "2026-12-08T07:21:44+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/08/261208-img-jo-d-hiver-2030-le-comite-d-organisation-persiste-et-signe.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Un choix irraisonné : Macron veut créer 8 EPR2 sur des sites déjà vulnérables au chaos climatique",
+      "lien": "https://reporterre.net/Un-choix-irraisonne-Macron-veut-creer-8-EPR2-sur-des-sites-deja-vulnerables-au-chaos",
+      "date": "2026-12-08T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260312__a2z28nq__v1__highres__francepoliticsenergynuclear_1_-730f4.jpg?1796709602",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
     },
     {
       "titre": "Raphaël Glucksmann cherche encore son espace",
@@ -24,14 +40,6 @@
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/Glucksmann-meeting-la-Villette-383x257.png",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Contre la prise de pouvoir de l’AfD en Saxe-Anhalt, des résistances s’organisent",
-      "lien": "https://www.mediapart.fr/journal/international/071226/contre-la-prise-de-pouvoir-de-l-afd-en-saxe-anhalt-des-resistances-s-organisent",
-      "date": "2026-12-07T18:18:38+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-saxe-anhalt.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "Un Commun accord de Jean-Marc Jancovici : des citoyens motivés... qui craignent d'être ignorés",
@@ -62,14 +70,6 @@
       "lien": "https://reporterre.net/Au-Quebec-un-hiver-sans-neige",
       "date": "2026-12-07T15:15:01+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261104__desroches-notitle261104_npoic__v1__highres__earlynovemberheatinmontre-f8124.jpg?1796656502",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Une usine de pesticides mise à l'arrêt par 200 militants",
-      "lien": "https://reporterre.net/Une-usine-de-pesticides-mise-a-l-arret-par-200-militants-dans-le-Gard",
-      "date": "2026-12-07T15:05:40+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/actionsyngenta_c_estellepereira-9_resized-e0460.jpg?1796655985",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
