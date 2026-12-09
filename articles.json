@@ -1,6 +1,30 @@
 {
-  "mis_a_jour": "2026-12-08T20:24:36+00:00",
+  "mis_a_jour": "2026-12-09T05:42:49+00:00",
   "articles": [
+    {
+      "titre": "« Thermo-sur-Seine », c’est non !",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=535977",
+      "date": "2026-12-09T04:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/thermo-sur-seine-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Agression de Julie Martinez, une élue PS de Clichy-la-Garenne",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=536389",
+      "date": "2026-12-09T02:48:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/images-1-383x257.jpeg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Éric Ciotti bâillonne la presse locale",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=535985",
+      "date": "2026-12-08T22:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/10/20261026_2021161-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
     {
       "titre": "Affaire Deranque: à l’Assemblée, la pression s’accentue sur Raphaël Arnault",
       "lien": "https://www.mediapart.fr/journal/politique/081226/affaire-deranque-l-assemblee-la-pression-s-accentue-sur-raphael-arnault",
@@ -26,36 +50,12 @@
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Le gouvernement tente d’apaiser la colère lycéenne et étudiante (et la réprime)",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536399",
-      "date": "2026-12-08T17:59:20+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261204__D9FR76C__v3__HighRes__TopshotFrancePoliticsEducationDemo-383x257.jpeg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Dans un hôtel de Roissy, les demandeurs d’asile dans l’étau migratoire européen",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536244",
-      "date": "2026-12-08T17:31:41+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/vue-du-réfectoire-ZA-Roissy-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
       "titre": "« DataPolice : 50 ans d'interventions policières mortelles » : une soirée à revivre en vidéo",
       "lien": "https://basta.media/datapolice-50-ans-d-interventions-policieres-mortelles-une-soiree-a-revivre-en",
       "date": "2026-12-08T17:08:03+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/2026-12-02_basta_plateforme_morts_police-64-aecbf.jpg?1796749702",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "L’Ukraine est-elle « notre guerre » ?",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536067",
-      "date": "2026-12-08T16:44:45+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261205__D9L39NR__v1__HighRes__UkraineRussiaConflictWar-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "« Arrêtez de parler de camions » : la Coupe du monde de biathlon en Savoie mise toujours sur de la neige acheminée par la route",
