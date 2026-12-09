@@ -1,53 +1,93 @@
 {
-  "mis_a_jour": "2026-12-09T05:42:49+00:00",
+  "mis_a_jour": "2026-12-09T20:54:46+00:00",
   "articles": [
     {
-      "titre": "« Thermo-sur-Seine », c’est non !",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=535977",
-      "date": "2026-12-09T04:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/thermo-sur-seine-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Agression de Julie Martinez, une élue PS de Clichy-la-Garenne",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536389",
-      "date": "2026-12-09T02:48:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/images-1-383x257.jpeg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Éric Ciotti bâillonne la presse locale",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=535985",
-      "date": "2026-12-08T22:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/10/20261026_2021161-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Affaire Deranque: à l’Assemblée, la pression s’accentue sur Raphaël Arnault",
-      "lien": "https://www.mediapart.fr/journal/politique/081226/affaire-deranque-l-assemblee-la-pression-s-accentue-sur-raphael-arnault",
-      "date": "2026-12-08T20:59:44+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/08/261208-img-raphael-arnault.jpg",
+      "titre": "Les comptes Facebook de Jean-Luc Mélenchon ont partagé des posts antisémites et complotistes",
+      "lien": "https://www.mediapart.fr/journal/politique/041226/les-comptes-facebook-de-jean-luc-melenchon-partagent-des-posts-antisemites-et-complotistes-complotisme",
+      "date": "2026-12-09T19:24:57+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/05/261204-melenchon-rs-chapo.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Budget de la Sécu: Lecornu dégaine le 49-3 en misant sur la non-censure du RN",
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/081226/budget-de-la-secu-lecornu-degaine-le-49-3-en-misant-sur-la-non-censure-du-rn",
-      "date": "2026-12-08T20:59:40+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/08/261208-img-49-3.jpg",
+      "titre": "16 décembre : « Mídia Ninja, connecter les luttes, du Brésil à Paris », rencontre à Petit Bain",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=536877",
+      "date": "2026-12-09T18:18:52+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/Midia_Ninja_Petit_Bain-1612-383x257.png",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Jensen Huang et Nvidia ne sont pas tirés d’affaire",
+      "lien": "https://www.mediapart.fr/journal/international/091226/jensen-huang-et-nvidia-ne-sont-pas-tires-d-affaire",
+      "date": "2026-12-09T19:11:18+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/09/261209-img-jensen-huang-et-nvidia-ne-sont-pas-tires-d-affaires.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Convoqué par la police, le journaliste Daniel Schneidermann dénonce «la répression du soutien à la cause palestinienne»",
-      "lien": "https://www.mediapart.fr/journal/france/081226/convoque-par-la-police-le-journaliste-daniel-schneidermann-denonce-la-repression-du-soutien-la-cause-pales",
-      "date": "2026-12-08T20:59:37+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/08/261208-img-le-journaliste-daniel.jpg",
+      "titre": "En Saxe-Anhalt, le gouvernement AfD recrute dans la mouvance néonazie et… à la CDU",
+      "lien": "https://www.mediapart.fr/journal/international/091226/en-saxe-anhalt-le-gouvernement-afd-recrute-dans-la-mouvance-neonazie-et-la-cdu",
+      "date": "2026-12-09T19:10:05+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/09/261209-img-en-saxe.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« Nous refusons l’association systématique et stigmatisante entre origine chinoise et espionnage »",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=536771",
+      "date": "2026-12-09T17:35:08+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/Tribune-sinophobie-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Formation professionnelle : les sacrifiés des coupes budgétaires",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=536674",
+      "date": "2026-12-09T17:14:03+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/1944-Travail-formations-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "« C'est presque criminel » : cette réforme acte la fin du grand ministère de la Transition écologique",
+      "lien": "https://reporterre.net/C-est-presque-criminel-cette-reforme-acte-la-fin-du-grand-ministere-de-la-Transition",
+      "date": "2026-12-09T16:58:02+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261016__hl_bohier_3340331__v1__highres__francepoliticsbarbutautoshowfairparis_1_-ef006.jpg?1796835548",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "MaPrimeRénov' amputée de 1 milliard d'euros : « L'État abandonne la rénovation des maisons individuelles »",
+      "lien": "https://reporterre.net/MaPrimeRenov-amputee-de-1-milliard-d-euros-L-Etat-abandonne-la-renovation-des-maisons-individuelles",
+      "date": "2026-12-09T15:18:37+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240427__hl_mcohen_2365321__v1__highres__francerenovationhouseworks_1_-17c49.jpg?1796829550",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "De CNews aux Relay, pourquoi des activistes s'en prennent à Bolloré ?",
+      "lien": "https://reporterre.net/De-CNews-aux-Relay-pourquoi-des-activistes-s-en-prennent-a-Bollore",
+      "date": "2026-12-09T15:16:53+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/06122026_nnom6031_action_antibollore_ugcleshalles__c_nnoman-e63f0.jpg?1796829450",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Golden Boy, l'influenceur mascu qui se tape en manif",
+      "lien": "https://www.streetpress.com/1796812938-golden-boy-influenceur-mascu-tape-manif-coach-nemesis-alain-soral/",
+      "date": "2026-12-09T13:34:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
+      "lien": "https://basta.media/ce-que-lyceens-et-etudiants-ont-appris-grace-au-mouvement-blocages",
+      "date": "2026-12-09T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/mouvement_lyceen_etudiant-8777c.jpg?1796796003",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     },
     {
       "titre": "« DataPolice : 50 ans d'interventions policières mortelles » : une soirée à revivre en vidéo",
@@ -58,42 +98,10 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "« Arrêtez de parler de camions » : la Coupe du monde de biathlon en Savoie mise toujours sur de la neige acheminée par la route",
-      "lien": "https://reporterre.net/Arretez-de-parler-de-camions-la-Coupe-du-monde-de-biathlon-en-Savoie-mise-toujours-sur-de",
-      "date": "2026-12-08T16:25:56+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/chinaillon_gdbo_25nov26_c_sandra_stavo-debauge_-81fd4.jpg?1796747160",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "L'acidification de l'océan affecte la reproduction des poissons",
-      "lien": "https://reporterre.net/L-acidification-de-l-ocean-affecte-la-reproduction-des-poissons",
-      "date": "2026-12-08T16:17:44+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dicentrarchus_labrax01-bf044.jpg?1796746672",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "« Elles me protègent du froid » : ils font revivre les maisons en argile au milieu des ruines",
-      "lien": "https://reporterre.net/Elles-me-protegent-du-froid-ils-font-revivre-les-maisons-en-argile-au-milieu-des-ruines",
-      "date": "2026-12-08T15:57:53+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/img_3424_ld_pernot_261201-43bcf.jpg?1796745502",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
       "titre": "« Le gouvernement a reculé » : que valent les 5 conquêtes du mouvement lycéen et étudiant ?",
       "lien": "https://basta.media/Le-gouvernement-a-recule-les-5-conquetes-du-mouvement-lyceen-et-etudiant",
       "date": "2026-12-08T15:30:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_mrolland_3392764-980bc.jpg?1796743802",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "« C'est beau cette diversité » : sur le chemin de Trappes, la Marche pour le vivre-ensemble passe par les campagnes",
-      "lien": "https://basta.media/C-est-beau-cette-diversite-la-marche-pour-le-vivre-ensemble-passe-par-les-campagnes-avant-La-Verriere-Trappes",
-      "date": "2026-12-08T11:30:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/marie_laure_et_rachid_credit_sophie_chapelle-4389d.jpg?1796729402",
       "media": "Basta !",
       "logo": "img/basta.png"
     },
@@ -109,14 +117,6 @@
       "titre": "Des documents internes au tribunal de Paris révèlent 82 cas de violences policières dans 12 commissariats",
       "lien": "https://www.streetpress.com/1796056931-documents-internes-tribunal-paris-revelent-82-cas-violences-policieres-12-commissariats-justice-revelations/",
       "date": "2026-12-08T08:11:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "« Enmarchenoire », la chute du « harem » de République",
-      "lien": "https://www.streetpress.com/1796582458-enmarchenoire-chute-harem-republique-porno-juge-corruption-mineur-violences/",
-      "date": "2026-12-07T11:31:00+00:00",
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
