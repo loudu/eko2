@@ -1,82 +1,114 @@
 {
-  "mis_a_jour": "2026-12-09T20:54:46+00:00",
+  "mis_a_jour": "2026-12-10T09:34:11+00:00",
   "articles": [
     {
-      "titre": "Les comptes Facebook de Jean-Luc Mélenchon ont partagé des posts antisémites et complotistes",
-      "lien": "https://www.mediapart.fr/journal/politique/041226/les-comptes-facebook-de-jean-luc-melenchon-partagent-des-posts-antisemites-et-complotistes-complotisme",
-      "date": "2026-12-09T19:24:57+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/05/261204-melenchon-rs-chapo.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "16 décembre : « Mídia Ninja, connecter les luttes, du Brésil à Paris », rencontre à Petit Bain",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536877",
-      "date": "2026-12-09T18:18:52+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/Midia_Ninja_Petit_Bain-1612-383x257.png",
+      "titre": "La vie n’est pas un poney club (épisode 20)",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=537152",
+      "date": "2026-12-10T09:43:44+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/02/20260129_123728-1-383x257.jpeg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Jensen Huang et Nvidia ne sont pas tirés d’affaire",
-      "lien": "https://www.mediapart.fr/journal/international/091226/jensen-huang-et-nvidia-ne-sont-pas-tires-d-affaire",
-      "date": "2026-12-09T19:11:18+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/09/261209-img-jensen-huang-et-nvidia-ne-sont-pas-tires-d-affaires.jpg",
+      "titre": "«Ce qui ne tue pas rend plus fort»: aux assises de Poitiers, l’anatomie d’un infanticide",
+      "lien": "https://www.mediapart.fr/journal/france/101226/ce-qui-ne-tue-pas-rend-plus-fort-aux-assises-de-poitiers-l-anatomie-d-un-infanticide",
+      "date": "2026-12-10T10:32:36+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-aux-assises-de-poitiers-l-anatomie-d-un-infanticide.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "En Saxe-Anhalt, le gouvernement AfD recrute dans la mouvance néonazie et… à la CDU",
-      "lien": "https://www.mediapart.fr/journal/international/091226/en-saxe-anhalt-le-gouvernement-afd-recrute-dans-la-mouvance-neonazie-et-la-cdu",
-      "date": "2026-12-09T19:10:05+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/09/261209-img-en-saxe.jpg",
+      "titre": "« Le nucléaire tue des milliers de poissons en silence : dénonçons-le ! »",
+      "lien": "https://reporterre.net/L-industrie-nucleaire-detruit-des-milliers-de-poissons-en-silence-denoncons-le",
+      "date": "2026-12-10T09:31:43+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241005__doucelin-deadfish241004_npbyy__v1__highres__deadfishatthecollangesdam_1_-7d184.jpg?1796895115",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Ralliement à LFI : les militants écologistes partagés entre calcul électoral et malaise politique",
+      "lien": "https://reporterre.net/Ralliement-a-LFI-les-militants-ecologistes-partages-entre-calcul-electoral-et-malaise",
+      "date": "2026-12-10T08:58:56+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/afp__20261201__hl_stenani_3409703__v1__highres__francepoliticsdebateelection-856e1.jpg?1796893145",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Après les violences du 24 octobre, le militant néonazi «Gros Lardon» jugé à Rouen",
+      "lien": "https://www.mediapart.fr/journal/france/101226/apres-les-violences-du-24-octobre-le-militant-neonazi-gros-lardon-juge-rouen",
+      "date": "2026-12-10T09:52:26+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2023/12/01/20231201-img-gros-lardon.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "« Nous refusons l’association systématique et stigmatisante entre origine chinoise et espionnage »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536771",
-      "date": "2026-12-09T17:35:08+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/Tribune-sinophobie-383x257.jpg",
+      "titre": "Fanny Gallot : « Nous sommes en plein dans une lutte pour la reconnaissance du travail reproductif »",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=536081",
+      "date": "2026-12-10T08:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIRVINS_GALLOT_1-e1796736553306-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Formation professionnelle : les sacrifiés des coupes budgétaires",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536674",
-      "date": "2026-12-09T17:14:03+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/1944-Travail-formations-383x257.jpg",
+      "titre": "Appel à manifester contre CNews samedi 12 décembre",
+      "lien": "https://basta.media/un-appel-a-manifester-contre-cnews-samedi-12-decembre",
+      "date": "2026-12-10T07:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH84/affiche_militante_tv_brise_e-2bd96.jpg?1796886059",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "À l’usine Bosch de Vendôme, sept semaines de grève contre une vente aux allures d’enterrement",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/101226/l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement",
+      "date": "2026-12-10T07:30:29+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« C'est par la presse qu'on a découvert les taux de plomb » : des enfants contaminés, la préfecture lambine",
+      "lien": "https://reporterre.net/C-est-par-la-presse-qu-on-a-decouvert-les-taux-de-plomb-des-enfants-contamines-la",
+      "date": "2026-12-10T06:10:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/resiez-4a457.jpg?1796883001",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Gabriel Zucman : « Une telle capacité d'influence de l'extrême richesse, c'est du jamais-vu dans l'histoire de l'humanité »",
+      "lien": "https://basta.media/Gabriel-Zucman-une-telle-influence-de-extreme-richesse-milliardaires-du-jamais-vu-dans-histoire-de-humanite",
+      "date": "2026-12-10T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/2026_11_30_gabriel-zucman_portrait_basta_romain-guede_0087-61255.jpg?1796882463",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Aide médicale de l’État : au Sénat, le racisme fait loi",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=536977",
+      "date": "2026-12-10T05:06:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2023/09/LBA_6201-1-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "« C'est presque criminel » : cette réforme acte la fin du grand ministère de la Transition écologique",
-      "lien": "https://reporterre.net/C-est-presque-criminel-cette-reforme-acte-la-fin-du-grand-ministere-de-la-Transition",
-      "date": "2026-12-09T16:58:02+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261016__hl_bohier_3340331__v1__highres__francepoliticsbarbutautoshowfairparis_1_-ef006.jpg?1796835548",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
+      "titre": "« Cuisiner pour le quartier, c’est politique »",
+      "lien": "https://www.streetpress.com/1796826954-cuisiner-quartier-politiquer-service-toulouse-yamina-aissa-abdi-nourrit-solidaire-populaire-cantine/",
+      "date": "2026-12-10T04:25:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "MaPrimeRénov' amputée de 1 milliard d'euros : « L'État abandonne la rénovation des maisons individuelles »",
-      "lien": "https://reporterre.net/MaPrimeRenov-amputee-de-1-milliard-d-euros-L-Etat-abandonne-la-renovation-des-maisons-individuelles",
-      "date": "2026-12-09T15:18:37+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240427__hl_mcohen_2365321__v1__highres__francerenovationhouseworks_1_-17c49.jpg?1796829550",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
+      "titre": "Interbev, le lobby de la viande rouge présent partout, des écoles primaires à l’Assemblée",
+      "lien": "https://www.streetpress.com/1796726928-interbev-lobby-viande-rouge-present-partout-ecoles-primaires-assemblee-nationale-paris/",
+      "date": "2026-12-10T04:20:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "De CNews aux Relay, pourquoi des activistes s'en prennent à Bolloré ?",
-      "lien": "https://reporterre.net/De-CNews-aux-Relay-pourquoi-des-activistes-s-en-prennent-a-Bollore",
-      "date": "2026-12-09T15:16:53+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/06122026_nnom6031_action_antibollore_ugcleshalles__c_nnoman-e63f0.jpg?1796829450",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Golden Boy, l'influenceur mascu qui se tape en manif",
-      "lien": "https://www.streetpress.com/1796812938-golden-boy-influenceur-mascu-tape-manif-coach-nemesis-alain-soral/",
-      "date": "2026-12-09T13:34:00+00:00",
+      "titre": "« Des femmes qui regardent leur poids, ce sont des femmes qu’on tient sages »",
+      "lien": "https://www.streetpress.com/1796832887-femmes-regardent-leur-poids-femmes-tient-sages-camille-aumont-carnel-emilie-laystary-assiettes-politique-resistance/",
+      "date": "2026-12-10T04:15:00+00:00",
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
@@ -88,38 +120,6 @@
       "image": "https://basta.media/local/cache-vignettes/L150xH100/mouvement_lyceen_etudiant-8777c.jpg?1796796003",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "« DataPolice : 50 ans d'interventions policières mortelles » : une soirée à revivre en vidéo",
-      "lien": "https://basta.media/datapolice-50-ans-d-interventions-policieres-mortelles-une-soiree-a-revivre-en",
-      "date": "2026-12-08T17:08:03+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/2026-12-02_basta_plateforme_morts_police-64-aecbf.jpg?1796749702",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "« Le gouvernement a reculé » : que valent les 5 conquêtes du mouvement lycéen et étudiant ?",
-      "lien": "https://basta.media/Le-gouvernement-a-recule-les-5-conquetes-du-mouvement-lyceen-et-etudiant",
-      "date": "2026-12-08T15:30:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_mrolland_3392764-980bc.jpg?1796743802",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "À Paris, le commissariat du 18e, mis en cause dans 31 cas de violences, dans des documents révélés par StreetPress",
-      "lien": "https://www.streetpress.com/1796058348-paris-commissariat-18e-mis-en-cause-31-cas-violences-documents-reveles-interpellation/",
-      "date": "2026-12-08T08:11:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Des documents internes au tribunal de Paris révèlent 82 cas de violences policières dans 12 commissariats",
-      "lien": "https://www.streetpress.com/1796056931-documents-internes-tribunal-paris-revelent-82-cas-violences-policieres-12-commissariats-justice-revelations/",
-      "date": "2026-12-08T08:11:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
     }
   ]
 }
