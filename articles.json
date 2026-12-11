@@ -1,45 +1,85 @@
 {
-  "mis_a_jour": "2026-12-11T03:25:12+00:00",
+  "mis_a_jour": "2026-12-11T20:50:08+00:00",
   "articles": [
     {
-      "titre": "Israël : ce qui va changer avec Gadi Eisenkot",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=537524",
-      "date": "2026-12-10T23:25:30+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261207__D9PX3WB__v3__HighRes__TopshotPalestinianIsraelPoliticsIranUs1-383x257.jpg",
+      "titre": "Convoqué par la justice après un signalement du RN, Éric Coquerel dénonce «une procédure ahurissante»",
+      "lien": "https://www.mediapart.fr/journal/politique/111226/convoque-par-la-justice-apres-un-signalement-du-rn-eric-coquerel-denonce-une-procedure-ahurissante",
+      "date": "2026-12-11T20:13:12+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-coquerel.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Port du calot à l’hôpital: «On est de plus en plus d’étudiantes en médecine racisées, ils veulent nous neutraliser»",
+      "lien": "https://www.mediapart.fr/journal/france/111226/port-du-calot-l-hopital-est-de-plus-en-plus-d-etudiantes-en-medecine-racisees-ils-veulent-nous-neutraliser",
+      "date": "2026-12-11T20:10:48+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-calot.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Marine Le Pen face au casse-tête de son pourvoi en cassation",
+      "lien": "https://www.mediapart.fr/journal/france/111226/marine-le-pen-face-au-casse-tete-de-son-pourvoi-en-cassation",
+      "date": "2026-12-11T19:21:59+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-le-calendrier-judiciaire-de-marine-le-pen-se-complique.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Création d'un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »",
+      "lien": "https://reporterre.net/Creation-d-un-traite-fiscal-international-Les-pays-europeens-font-tout-pour-reduire-la-portee-du-texte",
+      "date": "2026-12-11T17:54:07+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261118__d7vv363__v1__highres__turkeyuncop31climatesummit_1_-66f4e.jpg?1797011692",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague",
+      "lien": "https://reporterre.net/Le-Senat-va-examiner-un-texte-pour-accelerer-le-megaprojet-nucleaire-a-La-Hague",
+      "date": "2026-12-11T17:41:06+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240830__36ey6zy__v3__highres__franceindustryenergynuclearenvironment_1_-359fd.jpg?1797010867",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Yassine Benyettou : « L’enjeu est de construire des moyens autonomes d’organisation »",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=537641",
+      "date": "2026-12-11T16:05:22+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/image00001-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Les appels à mobilisation le 19 décembre se multiplient, malgré la censure sur les réseaux sociaux",
-      "lien": "https://www.mediapart.fr/journal/france/101226/les-appels-mobilisation-le-19-decembre-se-multiplient-malgre-la-censure-sur-les-reseaux-sociaux",
-      "date": "2026-12-10T20:12:42+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-compte-v2-tiktok-3.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "À Marseille, une des figures du mouvement lycéen placé en garde à vue après son expulsion définitive",
-      "lien": "https://www.mediapart.fr/journal/france/101226/marseille-une-des-figures-du-mouvement-lyceen-place-en-garde-vue-apres-son-expulsion-definitive",
-      "date": "2026-12-10T20:10:57+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-rassemblement-devant-le-commissariat-de-noailles-marseille-pour-eustache.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "La Fed essaie de dégonfler la bulle de l’IA sans tout casser",
-      "lien": "https://www.mediapart.fr/journal/international/101226/la-fed-essaie-de-degonfler-la-bulle-de-l-ia-sans-tout-casser",
-      "date": "2026-12-10T20:05:08+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-fed.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Un orchestre anti-Bolloré bloque le Relay de la gare de Lyon",
-      "lien": "https://reporterre.net/Un-orchestre-anti-Bollore-bloque-le-Relay-de-la-gare-de-Lyon",
-      "date": "2026-12-10T16:48:26+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/10122026_nmn_8167_orchestredunouveaumonde-zapperbollore-garedelyon__c_nnoman-33ea1.jpg?1796921313",
+      "titre": "« Un sac Vuitton contre de la soupe de courges » : l'hiver 2027 vu par Alessandro Pignocchi",
+      "lien": "https://reporterre.net/Un-sac-Vuitton-contre-de-la-soupe-de-courges-l-hiver-2027-vu-par-Alessandro-Pignocchi",
+      "date": "2026-12-11T14:30:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/prop5-267a2.png?1796999401",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "La « règle d’or », ou l’austérité perpétuelle",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=535677",
+      "date": "2026-12-11T12:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/flyd-ZNOxwCEj5mw-unsplash-383x257.jpeg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Irène Lindon, une vie de littérature",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=534604",
+      "date": "2026-12-11T11:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20050621__ARP1367870__v4__HighRes__EditionIreneLindon-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Impact des data centers sur le climat : l'IA devient l'un des plus gros pollueurs",
+      "lien": "https://basta.media/impact-data-centers-climat-IA-devient-l-un-des-plus-gros-pollueurs",
+      "date": "2026-12-11T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/construction_data_center-97e31.jpg?1796968819",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     },
     {
       "titre": "Trois nuits dans la boîte antillaise la plus chaude de France | DIASPORAS",
@@ -48,38 +88,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Expulsion d'Andreas Malm : « Le recul des libertés fondamentales et la criminalisation de l'écologie à leur paroxysme »",
-      "lien": "https://reporterre.net/Expulsion-d-Andreas-Malm-un-paroxysme-du-recul-des-libertes-fondamentales-et-de",
-      "date": "2026-12-10T15:49:32+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/5ee9e6689eab6-c29c2.jpg?1796925115",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Comment l’extrême droite instrumentalise la liberté d’expression",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=535945",
-      "date": "2026-12-10T15:08:17+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/ana-flavia-kR5VQr3-L9w-unsplash1-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "« Cette usine n'a plus rien à faire ici » : une pollution à la dioxine inquiète près de Lille",
-      "lien": "https://reporterre.net/On-avait-un-potager-on-l-a-retire-par-peur-de-la-contamination-une-pollution-a-la-dioxine",
-      "date": "2026-12-10T14:28:42+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/pollution_1_-f6e68.jpg?1796912955",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "« Nous demandons simplement à vivre dignement de notre travail »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=535526",
-      "date": "2026-12-10T11:24:49+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20191220__1N81V1__v1__HighRes__FranceEconomyTourismHotel-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "Appel à manifester contre CNews samedi 12 décembre",
@@ -112,14 +120,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
-      "lien": "https://basta.media/ce-que-lyceens-et-etudiants-ont-appris-grace-au-mouvement-blocages",
-      "date": "2026-12-09T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/mouvement_lyceen_etudiant-8777c.jpg?1796796003",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     }
   ]
 }
