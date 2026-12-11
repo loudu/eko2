@@ -1,77 +1,93 @@
 {
-  "mis_a_jour": "2026-12-10T09:34:11+00:00",
+  "mis_a_jour": "2026-12-11T03:25:12+00:00",
   "articles": [
     {
-      "titre": "La vie n’est pas un poney club (épisode 20)",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=537152",
-      "date": "2026-12-10T09:43:44+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/02/20260129_123728-1-383x257.jpeg",
+      "titre": "Israël : ce qui va changer avec Gadi Eisenkot",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=537524",
+      "date": "2026-12-10T23:25:30+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261207__D9PX3WB__v3__HighRes__TopshotPalestinianIsraelPoliticsIranUs1-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "«Ce qui ne tue pas rend plus fort»: aux assises de Poitiers, l’anatomie d’un infanticide",
-      "lien": "https://www.mediapart.fr/journal/france/101226/ce-qui-ne-tue-pas-rend-plus-fort-aux-assises-de-poitiers-l-anatomie-d-un-infanticide",
-      "date": "2026-12-10T10:32:36+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-aux-assises-de-poitiers-l-anatomie-d-un-infanticide.jpg",
+      "titre": "Les appels à mobilisation le 19 décembre se multiplient, malgré la censure sur les réseaux sociaux",
+      "lien": "https://www.mediapart.fr/journal/france/101226/les-appels-mobilisation-le-19-decembre-se-multiplient-malgre-la-censure-sur-les-reseaux-sociaux",
+      "date": "2026-12-10T20:12:42+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-compte-v2-tiktok-3.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "« Le nucléaire tue des milliers de poissons en silence : dénonçons-le ! »",
-      "lien": "https://reporterre.net/L-industrie-nucleaire-detruit-des-milliers-de-poissons-en-silence-denoncons-le",
-      "date": "2026-12-10T09:31:43+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241005__doucelin-deadfish241004_npbyy__v1__highres__deadfishatthecollangesdam_1_-7d184.jpg?1796895115",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Ralliement à LFI : les militants écologistes partagés entre calcul électoral et malaise politique",
-      "lien": "https://reporterre.net/Ralliement-a-LFI-les-militants-ecologistes-partages-entre-calcul-electoral-et-malaise",
-      "date": "2026-12-10T08:58:56+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/afp__20261201__hl_stenani_3409703__v1__highres__francepoliticsdebateelection-856e1.jpg?1796893145",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Après les violences du 24 octobre, le militant néonazi «Gros Lardon» jugé à Rouen",
-      "lien": "https://www.mediapart.fr/journal/france/101226/apres-les-violences-du-24-octobre-le-militant-neonazi-gros-lardon-juge-rouen",
-      "date": "2026-12-10T09:52:26+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2023/12/01/20231201-img-gros-lardon.jpg",
+      "titre": "À Marseille, une des figures du mouvement lycéen placé en garde à vue après son expulsion définitive",
+      "lien": "https://www.mediapart.fr/journal/france/101226/marseille-une-des-figures-du-mouvement-lyceen-place-en-garde-vue-apres-son-expulsion-definitive",
+      "date": "2026-12-10T20:10:57+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-rassemblement-devant-le-commissariat-de-noailles-marseille-pour-eustache.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Fanny Gallot : « Nous sommes en plein dans une lutte pour la reconnaissance du travail reproductif »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536081",
-      "date": "2026-12-10T08:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIRVINS_GALLOT_1-e1796736553306-383x257.jpg",
+      "titre": "La Fed essaie de dégonfler la bulle de l’IA sans tout casser",
+      "lien": "https://www.mediapart.fr/journal/international/101226/la-fed-essaie-de-degonfler-la-bulle-de-l-ia-sans-tout-casser",
+      "date": "2026-12-10T20:05:08+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-fed.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Un orchestre anti-Bolloré bloque le Relay de la gare de Lyon",
+      "lien": "https://reporterre.net/Un-orchestre-anti-Bollore-bloque-le-Relay-de-la-gare-de-Lyon",
+      "date": "2026-12-10T16:48:26+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/10122026_nmn_8167_orchestredunouveaumonde-zapperbollore-garedelyon__c_nnoman-33ea1.jpg?1796921313",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Trois nuits dans la boîte antillaise la plus chaude de France | DIASPORAS",
+      "lien": "https://www.streetpress.com/1796898220-trois-nuits-boite-antillaise-plus-chaude-france-diasporas-empire-chilly-mazarin/",
+      "date": "2026-12-10T16:09:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "Expulsion d'Andreas Malm : « Le recul des libertés fondamentales et la criminalisation de l'écologie à leur paroxysme »",
+      "lien": "https://reporterre.net/Expulsion-d-Andreas-Malm-un-paroxysme-du-recul-des-libertes-fondamentales-et-de",
+      "date": "2026-12-10T15:49:32+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/5ee9e6689eab6-c29c2.jpg?1796925115",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Comment l’extrême droite instrumentalise la liberté d’expression",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=535945",
+      "date": "2026-12-10T15:08:17+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/ana-flavia-kR5VQr3-L9w-unsplash1-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "« Cette usine n'a plus rien à faire ici » : une pollution à la dioxine inquiète près de Lille",
+      "lien": "https://reporterre.net/On-avait-un-potager-on-l-a-retire-par-peur-de-la-contamination-une-pollution-a-la-dioxine",
+      "date": "2026-12-10T14:28:42+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/pollution_1_-f6e68.jpg?1796912955",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "« Nous demandons simplement à vivre dignement de notre travail »",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=535526",
+      "date": "2026-12-10T11:24:49+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20191220__1N81V1__v1__HighRes__FranceEconomyTourismHotel-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "Appel à manifester contre CNews samedi 12 décembre",
-      "lien": "https://basta.media/un-appel-a-manifester-contre-cnews-samedi-12-decembre",
+      "lien": "https://basta.media/appel-a-manifester-contre-cnews-samedi-12-decembre",
       "date": "2026-12-10T07:00:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH84/affiche_militante_tv_brise_e-2bd96.jpg?1796886059",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "À l’usine Bosch de Vendôme, sept semaines de grève contre une vente aux allures d’enterrement",
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/101226/l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement",
-      "date": "2026-12-10T07:30:29+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "« C'est par la presse qu'on a découvert les taux de plomb » : des enfants contaminés, la préfecture lambine",
-      "lien": "https://reporterre.net/C-est-par-la-presse-qu-on-a-decouvert-les-taux-de-plomb-des-enfants-contamines-la",
-      "date": "2026-12-10T06:10:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/resiez-4a457.jpg?1796883001",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
     },
     {
       "titre": "Gabriel Zucman : « Une telle capacité d'influence de l'extrême richesse, c'est du jamais-vu dans l'histoire de l'humanité »",
@@ -80,14 +96,6 @@
       "image": "https://basta.media/local/cache-vignettes/L150xH100/2026_11_30_gabriel-zucman_portrait_basta_romain-guede_0087-61255.jpg?1796882463",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Aide médicale de l’État : au Sénat, le racisme fait loi",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=536977",
-      "date": "2026-12-10T05:06:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2023/09/LBA_6201-1-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "« Cuisiner pour le quartier, c’est politique »",
@@ -101,14 +109,6 @@
       "titre": "Interbev, le lobby de la viande rouge présent partout, des écoles primaires à l’Assemblée",
       "lien": "https://www.streetpress.com/1796726928-interbev-lobby-viande-rouge-present-partout-ecoles-primaires-assemblee-nationale-paris/",
       "date": "2026-12-10T04:20:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "« Des femmes qui regardent leur poids, ce sont des femmes qu’on tient sages »",
-      "lien": "https://www.streetpress.com/1796832887-femmes-regardent-leur-poids-femmes-tient-sages-camille-aumont-carnel-emilie-laystary-assiettes-politique-resistance/",
-      "date": "2026-12-10T04:15:00+00:00",
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
