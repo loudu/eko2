@@ -1,43 +1,51 @@
 {
-  "mis_a_jour": "2026-12-11T20:50:08+00:00",
+  "mis_a_jour": "2026-12-12T11:03:54+00:00",
   "articles": [
     {
-      "titre": "Convoqué par la justice après un signalement du RN, Éric Coquerel dénonce «une procédure ahurissante»",
-      "lien": "https://www.mediapart.fr/journal/politique/111226/convoque-par-la-justice-apres-un-signalement-du-rn-eric-coquerel-denonce-une-procedure-ahurissante",
-      "date": "2026-12-11T20:13:12+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-coquerel.jpg",
+      "titre": "Une violente déflagration dans une usine d’explosifs en Serbie fait au moins 300 blessés",
+      "lien": "https://www.mediapart.fr/journal/international/121226/une-violente-deflagration-dans-une-usine-d-explosifs-en-serbie-fait-au-moins-300-blesses",
+      "date": "2026-12-12T11:22:21+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/12/afp-20261212-e2b8866-v3-highres-serbiaexplosionfactoryweaponry.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Port du calot à l’hôpital: «On est de plus en plus d’étudiantes en médecine racisées, ils veulent nous neutraliser»",
-      "lien": "https://www.mediapart.fr/journal/france/111226/port-du-calot-l-hopital-est-de-plus-en-plus-d-etudiantes-en-medecine-racisees-ils-veulent-nous-neutraliser",
-      "date": "2026-12-11T20:10:48+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-calot.jpg",
+      "titre": "Qui sont les «nouveaux philosémites»",
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/121226/qui-sont-les-nouveaux-philosemites",
+      "date": "2026-12-12T10:50:44+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-qui-sont-les-nouveaux-philosemites-1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Marine Le Pen face au casse-tête de son pourvoi en cassation",
-      "lien": "https://www.mediapart.fr/journal/france/111226/marine-le-pen-face-au-casse-tete-de-son-pourvoi-en-cassation",
-      "date": "2026-12-11T19:21:59+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-le-calendrier-judiciaire-de-marine-le-pen-se-complique.jpg",
+      "titre": "En Allemagne, la crise de l’automobile emporte le «modèle rhénan»",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/121226/en-allemagne-la-crise-de-l-automobile-emporte-le-modele-rhenan",
+      "date": "2026-12-12T09:29:12+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-allemagne-l-agonie-01.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Création d'un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »",
-      "lien": "https://reporterre.net/Creation-d-un-traite-fiscal-international-Les-pays-europeens-font-tout-pour-reduire-la-portee-du-texte",
-      "date": "2026-12-11T17:54:07+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261118__d7vv363__v1__highres__turkeyuncop31climatesummit_1_-66f4e.jpg?1797011692",
+      "titre": "S'émouvoir, c'est déjà résister",
+      "lien": "https://reporterre.net/S-emouvoir-c-est-deja-resister",
+      "date": "2026-12-12T06:10:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/iseeyou-acafb.png?1797055802",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague",
-      "lien": "https://reporterre.net/Le-Senat-va-examiner-un-texte-pour-accelerer-le-megaprojet-nucleaire-a-La-Hague",
-      "date": "2026-12-11T17:41:06+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240830__36ey6zy__v3__highres__franceindustryenergynuclearenvironment_1_-359fd.jpg?1797010867",
+      "titre": "Cueillir des olives gratis et prendre soin d'une parcelle : une solution gagnant-gagnant",
+      "lien": "https://reporterre.net/Cueillir-des-olives-gratis-et-prendre-soin-d-une-parcelle-une-solution-gagnant-gagnant",
+      "date": "2026-12-12T06:05:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH463/_kdf1345-72db3.jpg?1797055503",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Cyclistes et piétons : pourquoi tant de tensions ?",
+      "lien": "https://reporterre.net/Cyclistes-et-pietons-pourquoi-tant-de-tensions",
+      "date": "2026-12-12T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/20261203_reporterre_cycliste_pieton_007denise-46e9b.jpg?1797055200",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
@@ -48,14 +56,6 @@
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/image00001-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "« Un sac Vuitton contre de la soupe de courges » : l'hiver 2027 vu par Alessandro Pignocchi",
-      "lien": "https://reporterre.net/Un-sac-Vuitton-contre-de-la-soupe-de-courges-l-hiver-2027-vu-par-Alessandro-Pignocchi",
-      "date": "2026-12-11T14:30:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/prop5-267a2.png?1796999401",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
     },
     {
       "titre": "La « règle d’or », ou l’austérité perpétuelle",
