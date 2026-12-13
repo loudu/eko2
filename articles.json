@@ -1,29 +1,37 @@
 {
-  "mis_a_jour": "2026-12-13T02:52:03+00:00",
+  "mis_a_jour": "2026-12-13T17:37:46+00:00",
   "articles": [
     {
-      "titre": "À Paris, une manifestation pour «débrancher» l’empire Bolloré",
-      "lien": "https://www.mediapart.fr/journal/france/121226/paris-une-manifestation-pour-debrancher-l-empire-bollore",
-      "date": "2026-12-12T19:28:20+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/12/afp-20261212-e2bt7jg-v1-midres-francemediapoliticsprotest.jpg",
+      "titre": "En Espagne, la «lorcamania» au sommet",
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/131226/en-espagne-la-lorcamania-au-sommet",
+      "date": "2026-12-13T16:33:53+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-garcia-lorca.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Qui mérite d’être sauvé de Gaza? Portrait-robot",
-      "lien": "https://www.mediapart.fr/journal/international/121226/qui-merite-d-etre-sauve-de-gaza-portrait-robot",
-      "date": "2026-12-12T18:46:41+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-qui-merite-d-etre-sauve-de-gaza-portrait-robot.jpg",
+      "titre": "En Israël: «Le pays était très fracturé. Je crains qu’il ne le soit encore plus aujourd’hui»",
+      "lien": "https://www.mediapart.fr/journal/international/131226/en-israel-le-pays-etait-tres-fracture-je-crains-qu-il-ne-le-soit-encore-plus-aujourd-hui",
+      "date": "2026-12-13T15:23:06+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/13/1.png",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Grippe aviaire: le confinement généralisé des animaux est contesté par les éleveurs",
-      "lien": "https://www.mediapart.fr/journal/ecologie/121226/grippe-aviaire-le-confinement-generalise-des-animaux-est-conteste-par-les-eleveurs",
-      "date": "2026-12-12T18:32:44+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-grippe-aviaire-le-confinement-generalise-des-animaux-est-conteste-par-les-eleveurs.jpg",
+      "titre": "«L’esprit critique» romans: de l’humour pour dire l’intime et le tragique",
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/131226/l-esprit-critique-romans-de-l-humour-pour-dire-l-intime-et-le-tragique",
+      "date": "2026-12-13T12:23:23+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-l-esprit-critique-romans-de-l-humour-pour-dire-l-intime-et-le-tragique-2.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Intelligence artificielle : tout comprendre à cette bombe écologique",
+      "lien": "https://reporterre.net/Intelligence-artificielle-tout-comprendre-a-cette-bombe-ecologique",
+      "date": "2026-12-13T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH397/capture_d_ecran_du_2026-12-13_10-15-06-b9556.png?1797164795",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
     },
     {
       "titre": "S'émouvoir, c'est déjà résister",
@@ -38,14 +46,6 @@
       "lien": "https://reporterre.net/Cueillir-des-olives-gratis-et-prendre-soin-d-une-parcelle-une-solution-gagnant-gagnant",
       "date": "2026-12-12T06:05:00+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH463/_kdf1345-72db3.jpg?1797055503",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Cyclistes et piétons : pourquoi tant de tensions ?",
-      "lien": "https://reporterre.net/Cyclistes-et-pietons-pourquoi-tant-de-tensions",
-      "date": "2026-12-12T06:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/20261203_reporterre_cycliste_pieton_007denise-46e9b.jpg?1797055200",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
@@ -90,14 +90,6 @@
       "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "Appel à manifester contre CNews samedi 12 décembre",
-      "lien": "https://basta.media/appel-a-manifester-contre-cnews-samedi-12-decembre",
-      "date": "2026-12-10T07:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH84/affiche_militante_tv_brise_e-2bd96.jpg?1796886059",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
       "titre": "Gabriel Zucman : « Une telle capacité d'influence de l'extrême richesse, c'est du jamais-vu dans l'histoire de l'humanité »",
       "lien": "https://basta.media/Gabriel-Zucman-une-telle-influence-de-extreme-richesse-milliardaires-du-jamais-vu-dans-histoire-de-humanite",
       "date": "2026-12-10T06:00:00+00:00",
@@ -120,6 +112,14 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
+      "lien": "https://basta.media/ce-que-lyceens-et-etudiants-ont-appris-grace-au-mouvement-blocages",
+      "date": "2026-12-09T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/mouvement_lyceen_etudiant-8777c.jpg?1796796003",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     }
   ]
 }
