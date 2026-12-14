@@ -1,27 +1,51 @@
 {
-  "mis_a_jour": "2026-12-13T17:37:46+00:00",
+  "mis_a_jour": "2026-12-14T07:51:24+00:00",
   "articles": [
     {
-      "titre": "En Espagne, la «lorcamania» au sommet",
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/131226/en-espagne-la-lorcamania-au-sommet",
-      "date": "2026-12-13T16:33:53+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-garcia-lorca.jpg",
+      "titre": "Diaboliser les exilés afghans, dédiaboliser les talibans: une tenaille qui se referme",
+      "lien": "https://www.mediapart.fr/journal/france/141226/diaboliser-les-exiles-afghans-dediaboliser-les-talibans-une-tenaille-qui-se-referme",
+      "date": "2026-12-14T07:32:06+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-diaboliser.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "En Israël: «Le pays était très fracturé. Je crains qu’il ne le soit encore plus aujourd’hui»",
-      "lien": "https://www.mediapart.fr/journal/international/131226/en-israel-le-pays-etait-tres-fracture-je-crains-qu-il-ne-le-soit-encore-plus-aujourd-hui",
-      "date": "2026-12-13T15:23:06+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/13/1.png",
+      "titre": "Ces pesticides sont dans 99 % des urines d'enfants : les pyréthrinoïdes affectent le système nerveux dans l'indifférence de l'Etat",
+      "lien": "https://basta.media/Ces-pesticides-sont-dans-99-pourcent-urines-enfants-pyrethrinoides-affectent-systeme-nerveux-indifference-Etat",
+      "date": "2026-12-14T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_ibigougilles_2129210-43d1a.jpg?1797228026",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Fond de teint, baume à lèvres, vernis : « Clean at Sephora », un label flou que la marque ne respecte même pas",
+      "lien": "https://reporterre.net/Fond-de-teint-baume-a-levres-vernis-Clean-at-Sephora-un-label-flou-que-la-marque-ne",
+      "date": "2026-12-14T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/sephora_v1-cce51.jpg?1797204600",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Cidre, comté, champagne... Les produits d'origine protégée sont affectés par le dérèglement climatique",
+      "lien": "https://reporterre.net/Cidre-comte-champagne-Les-produits-d-origine-protegee-sont-affectes-par-le-dereglement",
+      "date": "2026-12-13T23:30:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH468/durdecomtesurlavenir-98e43.jpg?1796990068",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "À Nîmes, la fachosphère se réunit pour instrumentaliser le meurtre de Valentin",
+      "lien": "https://www.mediapart.fr/journal/france/131226/nimes-la-fachosphere-se-reunit-pour-instrumentaliser-le-meurtre-de-valentin",
+      "date": "2026-12-13T20:53:26+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/13/afp-20261213-e2dw9zq-v1-midres-francecrimedemo.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "«L’esprit critique» romans: de l’humour pour dire l’intime et le tragique",
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/131226/l-esprit-critique-romans-de-l-humour-pour-dire-l-intime-et-le-tragique",
-      "date": "2026-12-13T12:23:23+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-l-esprit-critique-romans-de-l-humour-pour-dire-l-intime-et-le-tragique-2.jpg",
+      "titre": "Au meeting de David Lisnard, les clins d’œil à l’extrême droite concurrencent les outrances libérales",
+      "lien": "https://www.mediapart.fr/journal/politique/131226/au-meeting-de-david-lisnard-les-clins-d-oeil-l-extreme-droite-concurrencent-les-outrances-liberales",
+      "date": "2026-12-13T20:52:13+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/13/afp-20261213-e2dv8f7-v1-midres-france2027politicselection.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -30,22 +54,6 @@
       "lien": "https://reporterre.net/Intelligence-artificielle-tout-comprendre-a-cette-bombe-ecologique",
       "date": "2026-12-13T06:00:00+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH397/capture_d_ecran_du_2026-12-13_10-15-06-b9556.png?1797164795",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "S'émouvoir, c'est déjà résister",
-      "lien": "https://reporterre.net/S-emouvoir-c-est-deja-resister",
-      "date": "2026-12-12T06:10:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/iseeyou-acafb.png?1797055802",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Cueillir des olives gratis et prendre soin d'une parcelle : une solution gagnant-gagnant",
-      "lien": "https://reporterre.net/Cueillir-des-olives-gratis-et-prendre-soin-d-une-parcelle-une-solution-gagnant-gagnant",
-      "date": "2026-12-12T06:05:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH463/_kdf1345-72db3.jpg?1797055503",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
@@ -112,14 +120,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
-      "lien": "https://basta.media/ce-que-lyceens-et-etudiants-ont-appris-grace-au-mouvement-blocages",
-      "date": "2026-12-09T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/mouvement_lyceen_etudiant-8777c.jpg?1796796003",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     }
   ]
 }
