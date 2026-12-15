@@ -1,13 +1,77 @@
 {
-  "mis_a_jour": "2026-12-14T07:51:24+00:00",
+  "mis_a_jour": "2026-12-15T05:04:24+00:00",
   "articles": [
     {
-      "titre": "Diaboliser les exilés afghans, dédiaboliser les talibans: une tenaille qui se referme",
-      "lien": "https://www.mediapart.fr/journal/france/141226/diaboliser-les-exiles-afghans-dediaboliser-les-talibans-une-tenaille-qui-se-referme",
-      "date": "2026-12-14T07:32:06+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-diaboliser.jpg",
+      "titre": "Comptes Facebook de Mélenchon: LFI exprime des regrets",
+      "lien": "https://www.mediapart.fr/journal/france/141226/comptes-facebook-de-melenchon-lfi-exprime-des-regrets",
+      "date": "2026-12-14T22:20:48+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/14/2026-14-12-img-bompard-vannier-aubry.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Budget 2027: avec l’aval du RN, le gouvernement augmente les taxes sur les précaires",
+      "lien": "https://www.mediapart.fr/journal/politique/141226/budget-2027-avec-l-aval-du-rn-le-gouvernement-augmente-les-taxes-sur-les-precaires",
+      "date": "2026-12-14T20:29:14+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/14/261214-img-budget-2027-avec-l-aval-du-rn-le-gouvernement-augmente-les-taxes-sur-les-precaires.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "En Israël, le franchisé de Carrefour se lance dans le ravitaillement de l’armée",
+      "lien": "https://www.mediapart.fr/journal/international/141226/en-israel-le-franchise-de-carrefour-se-lance-dans-le-ravitaillement-de-l-armee",
+      "date": "2026-12-14T20:20:57+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/14/261214-img-carrefour-israel-tsahal.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Raoni Metuktire, voix de l'Amazonie, est mort",
+      "lien": "https://reporterre.net/Raoni-Metuktire-voix-de-l-Amazonie-est-mort",
+      "date": "2026-12-14T18:57:30+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/raoni-9bdc0.jpg?1797274654",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Pesticides : Valérie Murat, une lanceuse d’alerte contre vins et marées",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=538458",
+      "date": "2026-12-14T17:40:49+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/photo-valerie-murat-e1797263497629-383x257.png",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Un site rassemble désormais l'ensemble des luttes pour l'eau",
+      "lien": "https://reporterre.net/Un-site-rassemble-desormais-l-ensemble-des-luttes-pour-l-eau",
+      "date": "2026-12-14T17:10:31+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240723__hl_jmercier_2470045__v1__highres__francemarchagainstmegabasinsandagro_1_-76ad5.jpg?1797268240",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Le Premier ministre retarde l'indemnisation des victimes d'essais nucléaires en saisissant le Conseil constitutionnel",
+      "lien": "https://reporterre.net/Le-Premier-ministre-retarde-l-indemnisation-des-victimes-d-essais-nucleaires-en-saisissant-le-Conseil-constitutionnel",
+      "date": "2026-12-14T16:52:58+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20210506__99e67b__v4__highres__franceoverseasnucleartestingvictims_1_-2-8fbef.jpg?1797267187",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Allô, l’Arcom ? Votre boussole ne pointe plus le nord !",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=538461",
+      "date": "2026-12-14T15:19:54+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/1000100513-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Grève dans un data center d'OVH : « Ce sont des ouvriers exposés à des chaleurs extrêmes »",
+      "lien": "https://basta.media/greve-data-center-OVH-Gravelines-ouvriers-exposes-a-chaleurs-extremes",
+      "date": "2026-12-14T10:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/piquet-de-greve_ovhi-76c27.jpg?1797242429",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     },
     {
       "titre": "Ces pesticides sont dans 99 % des urines d'enfants : les pyréthrinoïdes affectent le système nerveux dans l'indifférence de l'Etat",
@@ -18,66 +82,10 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "Fond de teint, baume à lèvres, vernis : « Clean at Sephora », un label flou que la marque ne respecte même pas",
-      "lien": "https://reporterre.net/Fond-de-teint-baume-a-levres-vernis-Clean-at-Sephora-un-label-flou-que-la-marque-ne",
-      "date": "2026-12-14T06:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/sephora_v1-cce51.jpg?1797204600",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Cidre, comté, champagne... Les produits d'origine protégée sont affectés par le dérèglement climatique",
-      "lien": "https://reporterre.net/Cidre-comte-champagne-Les-produits-d-origine-protegee-sont-affectes-par-le-dereglement",
-      "date": "2026-12-13T23:30:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH468/durdecomtesurlavenir-98e43.jpg?1796990068",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "À Nîmes, la fachosphère se réunit pour instrumentaliser le meurtre de Valentin",
-      "lien": "https://www.mediapart.fr/journal/france/131226/nimes-la-fachosphere-se-reunit-pour-instrumentaliser-le-meurtre-de-valentin",
-      "date": "2026-12-13T20:53:26+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/13/afp-20261213-e2dw9zq-v1-midres-francecrimedemo.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Au meeting de David Lisnard, les clins d’œil à l’extrême droite concurrencent les outrances libérales",
-      "lien": "https://www.mediapart.fr/journal/politique/131226/au-meeting-de-david-lisnard-les-clins-d-oeil-l-extreme-droite-concurrencent-les-outrances-liberales",
-      "date": "2026-12-13T20:52:13+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/13/afp-20261213-e2dv8f7-v1-midres-france2027politicselection.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Intelligence artificielle : tout comprendre à cette bombe écologique",
-      "lien": "https://reporterre.net/Intelligence-artificielle-tout-comprendre-a-cette-bombe-ecologique",
-      "date": "2026-12-13T06:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH397/capture_d_ecran_du_2026-12-13_10-15-06-b9556.png?1797164795",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
       "titre": "Yassine Benyettou : « L’enjeu est de construire des moyens autonomes d’organisation »",
       "lien": "https://www.politis.fr/api/proxy/?articleID=537641",
       "date": "2026-12-11T16:05:22+00:00",
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/image00001-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "La « règle d’or », ou l’austérité perpétuelle",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=535677",
-      "date": "2026-12-11T12:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/flyd-ZNOxwCEj5mw-unsplash-383x257.jpeg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Irène Lindon, une vie de littérature",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=534604",
-      "date": "2026-12-11T11:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20050621__ARP1367870__v4__HighRes__EditionIreneLindon-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
@@ -96,14 +104,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Gabriel Zucman : « Une telle capacité d'influence de l'extrême richesse, c'est du jamais-vu dans l'histoire de l'humanité »",
-      "lien": "https://basta.media/Gabriel-Zucman-une-telle-influence-de-extreme-richesse-milliardaires-du-jamais-vu-dans-histoire-de-humanite",
-      "date": "2026-12-10T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/2026_11_30_gabriel-zucman_portrait_basta_romain-guede_0087-61255.jpg?1796882463",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     },
     {
       "titre": "« Cuisiner pour le quartier, c’est politique »",
