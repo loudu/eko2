@@ -1,45 +1,69 @@
 {
-  "mis_a_jour": "2026-12-16T01:09:15+00:00",
+  "mis_a_jour": "2026-12-16T12:22:19+00:00",
   "articles": [
     {
-      "titre": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
-      "lien": "https://reporterre.net/Les-emissions-de-carbone-des-50-sites-industriels-les-plus-polluants-de-France-diminuent-a-cause-d-une-baisse-d-activite",
-      "date": "2026-12-15T20:38:25+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260325__a4pa4qj__v1__highres__francerefineryindustryoil-c51c1.jpg?1797367106",
+      "titre": "Enquêter sur les gauches: «Mediapart» répond à vos questions",
+      "lien": "https://www.mediapart.fr/journal/france/161226/enqueter-sur-les-gauches-mediapart-repond-vos-questions",
+      "date": "2026-12-16T12:29:54+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261226-img-comptes-facebook-de-jean-luc-melenchon-mediapart-repond-vos-questions.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Antilles : le RN face à l’histoire coloniale",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=539323",
+      "date": "2026-12-16T10:52:05+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261214__E2F89WE__v1__HighRes__France2027PoliticsElection-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "« On nous a dit : “C'est la Bretagne, c'est comme ça” » : sidération après la découverte d'un gaz radioactif dans une école primaire",
+      "lien": "https://reporterre.net/On-nous-a-dit-C-est-la-Bretagne-c-est-comme-ca-sideration-apres-la-decouverte-d-un-gaz",
+      "date": "2026-12-16T10:28:53+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dsc_7254-1ffb9.jpg?1797416934",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Hommage à Ginette Kolinka: l’indécence du RN, l’apathie d’Emmanuel Macron",
-      "lien": "https://www.mediapart.fr/journal/politique/151226/hommage-ginette-kolinka-l-indecence-du-rn-l-apathie-d-emmanuel-macron",
-      "date": "2026-12-15T20:23:39+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/15/261215-img-hommage-ginette-kolinka-le-rassemblement-national-persiste-et-signe-dans-l-indecence-grace-l-apathie.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "« C'est un scandale absolu » : l'Europe s'apprête à subventionner la surpêche et les méganavires",
-      "lien": "https://reporterre.net/C-est-un-scandale-absolu-l-Europe-s-apprete-a-subventionner-la-surpeche-et-les",
-      "date": "2026-12-15T18:37:53+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/kl_749_margiris_klaipeda_imo_8301187-7c89c.jpg?1797359880",
+      "titre": "« On est obligés de continuer à vivre ici » : les habitants inquiets de la pollution après l'explosion d'une usine en Serbie",
+      "lien": "https://reporterre.net/On-est-obliges-de-continuer-a-vivre-ici-les-habitants-inquiets-de-la-pollution-apres-l",
+      "date": "2026-12-16T10:20:07+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261215__e2kc4g3__v1__highres__serbiaexplosionfactoryweaponry-e81a5.jpg?1797416414",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "«Le Canon français, c’est une gastronomie raciste et excluante»",
-      "lien": "https://www.mediapart.fr/journal/france/151226/le-canon-francais-c-est-une-gastronomie-raciste-et-excluante",
-      "date": "2026-12-15T19:37:17+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/15/maxresdefault.jpg",
+      "titre": "Affaire Bruel: la cour d’appel relance une plainte pour viol jugée prescrite",
+      "lien": "https://www.mediapart.fr/journal/france/161226/affaire-bruel-la-cour-d-appel-relance-une-plainte-pour-viol-jugee-prescrite",
+      "date": "2026-12-16T10:41:16+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/04/14/260414-img-enquete-patrick-bruel.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Réception du prix Sakharov: la CPI demande des «solutions» rapides face aux menaces de Trump",
-      "lien": "https://www.mediapart.fr/journal/international/151226/reception-du-prix-sakharov-la-cpi-demande-des-solutions-rapides-face-aux-menaces-de-trump",
-      "date": "2026-12-15T19:32:54+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/15/261204-cpi-prix-sakharov.jpg",
+      "titre": "« L'État est impuissant face aux intérêts agricoles » : pourquoi l'eau du robinet est toujours polluée",
+      "lien": "https://reporterre.net/Article-L-Etat-est-impuissant-face-aux-interets-agricoles-pourquoi-l-eau-du-robinet-est",
+      "date": "2026-12-16T08:49:37+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261003__hl_splanchard_3320245__v1__highres__protestpesticidesfrancesyngentahe_1_-298f1.jpg?1797411005",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "17 octobre: les patrons de la police et de la gendarmerie s’en tiennent aux «éléments de langage»",
+      "lien": "https://www.mediapart.fr/journal/france/161226/17-octobre-les-patrons-de-la-police-et-de-la-gendarmerie-s-en-tiennent-aux-elements-de-langage",
+      "date": "2026-12-16T08:38:17+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-img-17-octobre-les-directeurs-de-la-police-et-de-la-gendarmerie-s-en-tiennent-leurs-elements-de-langaga.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Dans plus de 200 villes, les médecins peuvent prescrire des fruits et légumes bio gratuits pour les femmes enceintes",
+      "lien": "https://basta.media/Succes-ordonnances-vertes-femmes-enceintes-medecins-s-allient-elus-locaux-paysans-bio",
+      "date": "2026-12-16T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/atelier_sensibilisation_perturabteurs_endocriniens_-_ordonnances_vertes_c_jerome_dorkel_strasbourg_eurome_tropole-5d00e.jpg?1797400943",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     },
     {
       "titre": "Les mémoires à vif des Outre-mer",
@@ -50,26 +74,10 @@
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "JO 2030 : une association écartée du groupe de travail pour ses positions critiques",
-      "lien": "https://reporterre.net/JO-2030-une-association-ecartee-du-groupe-de-travail-pour-ses-positions-critiques",
-      "date": "2026-12-15T17:29:22+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/moutain_1_-7410a.jpg?1797355765",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
       "titre": "« Six mois dans la maison rose et bleue » : se souvenir de la tendresse",
       "lien": "https://www.politis.fr/api/proxy/?articleID=537830",
       "date": "2026-12-15T14:14:49+00:00",
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIX-MOIS-PHOTO-4-©Epicentre-Films-e1797005303561-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "« Route algéricaine », éloge de la déroute",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=537824",
-      "date": "2026-12-15T11:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/4-e1797004579893-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
@@ -110,14 +118,6 @@
       "lien": "https://basta.media/greve-data-center-OVH-Gravelines-ouvriers-exposes-a-chaleurs-extremes",
       "date": "2026-12-14T10:00:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/piquet-de-greve_ovhi-76c27.jpg?1797242429",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "Ces pesticides sont dans 99 % des urines d'enfants : les pyréthrinoïdes affectent le système nerveux dans l'indifférence de l'Etat",
-      "lien": "https://basta.media/Ces-pesticides-sont-dans-99-pourcent-urines-enfants-pyrethrinoides-affectent-systeme-nerveux-indifference-Etat",
-      "date": "2026-12-14T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_ibigougilles_2129210-43d1a.jpg?1797228026",
       "media": "Basta !",
       "logo": "img/basta.png"
     }
