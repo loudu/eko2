@@ -1,69 +1,109 @@
 {
-  "mis_a_jour": "2026-12-15T05:04:24+00:00",
+  "mis_a_jour": "2026-12-16T01:09:15+00:00",
   "articles": [
     {
-      "titre": "Comptes Facebook de Mélenchon: LFI exprime des regrets",
-      "lien": "https://www.mediapart.fr/journal/france/141226/comptes-facebook-de-melenchon-lfi-exprime-des-regrets",
-      "date": "2026-12-14T22:20:48+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/14/2026-14-12-img-bompard-vannier-aubry.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Budget 2027: avec l’aval du RN, le gouvernement augmente les taxes sur les précaires",
-      "lien": "https://www.mediapart.fr/journal/politique/141226/budget-2027-avec-l-aval-du-rn-le-gouvernement-augmente-les-taxes-sur-les-precaires",
-      "date": "2026-12-14T20:29:14+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/14/261214-img-budget-2027-avec-l-aval-du-rn-le-gouvernement-augmente-les-taxes-sur-les-precaires.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "En Israël, le franchisé de Carrefour se lance dans le ravitaillement de l’armée",
-      "lien": "https://www.mediapart.fr/journal/international/141226/en-israel-le-franchise-de-carrefour-se-lance-dans-le-ravitaillement-de-l-armee",
-      "date": "2026-12-14T20:20:57+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/14/261214-img-carrefour-israel-tsahal.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Raoni Metuktire, voix de l'Amazonie, est mort",
-      "lien": "https://reporterre.net/Raoni-Metuktire-voix-de-l-Amazonie-est-mort",
-      "date": "2026-12-14T18:57:30+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/raoni-9bdc0.jpg?1797274654",
+      "titre": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
+      "lien": "https://reporterre.net/Les-emissions-de-carbone-des-50-sites-industriels-les-plus-polluants-de-France-diminuent-a-cause-d-une-baisse-d-activite",
+      "date": "2026-12-15T20:38:25+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260325__a4pa4qj__v1__highres__francerefineryindustryoil-c51c1.jpg?1797367106",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Pesticides : Valérie Murat, une lanceuse d’alerte contre vins et marées",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538458",
-      "date": "2026-12-14T17:40:49+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/photo-valerie-murat-e1797263497629-383x257.png",
+      "titre": "Hommage à Ginette Kolinka: l’indécence du RN, l’apathie d’Emmanuel Macron",
+      "lien": "https://www.mediapart.fr/journal/politique/151226/hommage-ginette-kolinka-l-indecence-du-rn-l-apathie-d-emmanuel-macron",
+      "date": "2026-12-15T20:23:39+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/15/261215-img-hommage-ginette-kolinka-le-rassemblement-national-persiste-et-signe-dans-l-indecence-grace-l-apathie.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« C'est un scandale absolu » : l'Europe s'apprête à subventionner la surpêche et les méganavires",
+      "lien": "https://reporterre.net/C-est-un-scandale-absolu-l-Europe-s-apprete-a-subventionner-la-surpeche-et-les",
+      "date": "2026-12-15T18:37:53+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/kl_749_margiris_klaipeda_imo_8301187-7c89c.jpg?1797359880",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "«Le Canon français, c’est une gastronomie raciste et excluante»",
+      "lien": "https://www.mediapart.fr/journal/france/151226/le-canon-francais-c-est-une-gastronomie-raciste-et-excluante",
+      "date": "2026-12-15T19:37:17+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/15/maxresdefault.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Réception du prix Sakharov: la CPI demande des «solutions» rapides face aux menaces de Trump",
+      "lien": "https://www.mediapart.fr/journal/international/151226/reception-du-prix-sakharov-la-cpi-demande-des-solutions-rapides-face-aux-menaces-de-trump",
+      "date": "2026-12-15T19:32:54+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/15/261204-cpi-prix-sakharov.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Les mémoires à vif des Outre-mer",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=538873",
+      "date": "2026-12-15T17:50:22+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/colonies-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Un site rassemble désormais l'ensemble des luttes pour l'eau",
-      "lien": "https://reporterre.net/Un-site-rassemble-desormais-l-ensemble-des-luttes-pour-l-eau",
-      "date": "2026-12-14T17:10:31+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240723__hl_jmercier_2470045__v1__highres__francemarchagainstmegabasinsandagro_1_-76ad5.jpg?1797268240",
+      "titre": "JO 2030 : une association écartée du groupe de travail pour ses positions critiques",
+      "lien": "https://reporterre.net/JO-2030-une-association-ecartee-du-groupe-de-travail-pour-ses-positions-critiques",
+      "date": "2026-12-15T17:29:22+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/moutain_1_-7410a.jpg?1797355765",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Le Premier ministre retarde l'indemnisation des victimes d'essais nucléaires en saisissant le Conseil constitutionnel",
-      "lien": "https://reporterre.net/Le-Premier-ministre-retarde-l-indemnisation-des-victimes-d-essais-nucleaires-en-saisissant-le-Conseil-constitutionnel",
-      "date": "2026-12-14T16:52:58+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20210506__99e67b__v4__highres__franceoverseasnucleartestingvictims_1_-2-8fbef.jpg?1797267187",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Allô, l’Arcom ? Votre boussole ne pointe plus le nord !",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538461",
-      "date": "2026-12-14T15:19:54+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/1000100513-383x257.jpg",
+      "titre": "« Six mois dans la maison rose et bleue » : se souvenir de la tendresse",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=537830",
+      "date": "2026-12-15T14:14:49+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIX-MOIS-PHOTO-4-©Epicentre-Films-e1797005303561-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "« Route algéricaine », éloge de la déroute",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=537824",
+      "date": "2026-12-15T11:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/4-e1797004579893-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "David Lisnard : cinq mesures pour mettre à terre la fonction publique, la Sécu et le droit du travail",
+      "lien": "https://basta.media/David-Lisnard-cinq-mesures-pour-mettre-a-terre-fonction-publique-Secu-Ecole-droit-du-travail",
+      "date": "2026-12-15T05:50:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_bohier_3419432-24983.jpg?1797313922",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Comment le RN est devenu le parti privilégié de la police",
+      "lien": "https://www.streetpress.com/1797248639-rn-devenu-parti-privilegie-police-corporatisme-marine-le-pen-extreme-droite-radicalisation-alliance/",
+      "date": "2026-12-15T05:40:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "Les très opaques cagnottes d'un élu RN pour des policiers",
+      "lien": "https://www.streetpress.com/1797266730-philippe-gibelin-opaques-cagnottes-elu-rassemblement-national-extreme-droite-policiers-nci/",
+      "date": "2026-12-15T05:30:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "Pétition-Libertés, le « Change.org » de la fachosphère",
+      "lien": "https://www.streetpress.com/1797256629-petition-libertes-changeorg-fachosphere-rassemblement-national-marine-le-pen-identitaire-raciste/",
+      "date": "2026-12-15T05:15:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "Grève dans un data center d'OVH : « Ce sont des ouvriers exposés à des chaleurs extrêmes »",
@@ -80,46 +120,6 @@
       "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_ibigougilles_2129210-43d1a.jpg?1797228026",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Yassine Benyettou : « L’enjeu est de construire des moyens autonomes d’organisation »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=537641",
-      "date": "2026-12-11T16:05:22+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/image00001-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Impact des data centers sur le climat : l'IA devient l'un des plus gros pollueurs",
-      "lien": "https://basta.media/impact-data-centers-climat-IA-devient-l-un-des-plus-gros-pollueurs",
-      "date": "2026-12-11T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/construction_data_center-97e31.jpg?1796968819",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "Trois nuits dans la boîte antillaise la plus chaude de France | DIASPORAS",
-      "lien": "https://www.streetpress.com/1796898220-trois-nuits-boite-antillaise-plus-chaude-france-diasporas-empire-chilly-mazarin/",
-      "date": "2026-12-10T16:09:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "« Cuisiner pour le quartier, c’est politique »",
-      "lien": "https://www.streetpress.com/1796826954-cuisiner-quartier-politiquer-service-toulouse-yamina-aissa-abdi-nourrit-solidaire-populaire-cantine/",
-      "date": "2026-12-10T04:25:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Interbev, le lobby de la viande rouge présent partout, des écoles primaires à l’Assemblée",
-      "lien": "https://www.streetpress.com/1796726928-interbev-lobby-viande-rouge-present-partout-ecoles-primaires-assemblee-nationale-paris/",
-      "date": "2026-12-10T04:20:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
     }
   ]
 }
