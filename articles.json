@@ -1,13 +1,69 @@
 {
-  "mis_a_jour": "2026-12-16T12:22:19+00:00",
+  "mis_a_jour": "2026-12-16T21:42:49+00:00",
   "articles": [
     {
-      "titre": "Enquêter sur les gauches: «Mediapart» répond à vos questions",
-      "lien": "https://www.mediapart.fr/journal/france/161226/enqueter-sur-les-gauches-mediapart-repond-vos-questions",
-      "date": "2026-12-16T12:29:54+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261226-img-comptes-facebook-de-jean-luc-melenchon-mediapart-repond-vos-questions.jpg",
+      "titre": "Marine Le Pen toujours dans le brouillard quant à sa situation judiciaire",
+      "lien": "https://www.mediapart.fr/journal/france/161226/marine-le-pen-toujours-dans-le-brouillard-quant-sa-situation-judiciaire",
+      "date": "2026-12-16T22:16:12+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-marine-le-pen-qpc-justice.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Entre Lisnard et la justice, Marine Le Pen fait campagne en terrain miné",
+      "lien": "https://www.mediapart.fr/journal/politique/161226/entre-lisnard-et-la-justice-marine-le-pen-fait-campagne-en-terrain-mine",
+      "date": "2026-12-16T22:10:15+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-marine-le-pen-lisnard-justine.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Disparition : Gérard Filoche, l’union de la gauche jusqu’au bout",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=539616",
+      "date": "2026-12-16T17:40:09+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20210613__9C23K8__v2__HighRes__FrancePoliticsElectionsRegionsLfi-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Nucléaire: le piège de la nostalgie égare les défenseurs de l’atome",
+      "lien": "https://www.mediapart.fr/journal/ecologie/161226/nucleaire-le-piege-de-la-nostalgie-egare-les-defenseurs-de-l-atome",
+      "date": "2026-12-16T18:24:45+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-img-nucleaire-plan-messmer-macron.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau",
+      "lien": "https://reporterre.net/Les-futurs-reacteurs-nucleaires-EPR2-devront-mieux-anticiper-les-manques-d-eau",
+      "date": "2026-12-16T17:21:40+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/afp__20250621__hl_fpetry_2807440__v1__highres__francechinonnuclearpowerplant-c3651.jpg?1797441701",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Un commissaire-enquêteur radié après un avis défavorable sur un projet éolien d'EDF",
+      "lien": "https://reporterre.net/Un-commissaire-enqueteur-radie-apres-un-avis-defavorable-sur-un-projet-eolien-d-EDF",
+      "date": "2026-12-16T16:13:03+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241127__hl_qtop_2590520__v1__highres__francewindturbinescountrysidecoteopale_1_-e7a65.jpg?1797437636",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d'un territoire",
+      "lien": "https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center",
+      "date": "2026-12-16T15:07:52+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20180419__pitton-notitle180419_npfj1__v1__highres__protestdayagainstfrenchpresi_1_-48195.jpg?1797433756",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Rébecca Chaillon et Malcom Ferdinand : « Raconter l’histoire hors de l’œil dominant »",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=539309",
+      "date": "2026-12-16T13:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIRVINS_M_R_5-e1797416292394-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "Antilles : le RN face à l’histoire coloniale",
@@ -18,68 +74,20 @@
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "« On nous a dit : “C'est la Bretagne, c'est comme ça” » : sidération après la découverte d'un gaz radioactif dans une école primaire",
-      "lien": "https://reporterre.net/On-nous-a-dit-C-est-la-Bretagne-c-est-comme-ca-sideration-apres-la-decouverte-d-un-gaz",
-      "date": "2026-12-16T10:28:53+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dsc_7254-1ffb9.jpg?1797416934",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "« On est obligés de continuer à vivre ici » : les habitants inquiets de la pollution après l'explosion d'une usine en Serbie",
-      "lien": "https://reporterre.net/On-est-obliges-de-continuer-a-vivre-ici-les-habitants-inquiets-de-la-pollution-apres-l",
-      "date": "2026-12-16T10:20:07+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261215__e2kc4g3__v1__highres__serbiaexplosionfactoryweaponry-e81a5.jpg?1797416414",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Affaire Bruel: la cour d’appel relance une plainte pour viol jugée prescrite",
-      "lien": "https://www.mediapart.fr/journal/france/161226/affaire-bruel-la-cour-d-appel-relance-une-plainte-pour-viol-jugee-prescrite",
-      "date": "2026-12-16T10:41:16+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/04/14/260414-img-enquete-patrick-bruel.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "« L'État est impuissant face aux intérêts agricoles » : pourquoi l'eau du robinet est toujours polluée",
-      "lien": "https://reporterre.net/Article-L-Etat-est-impuissant-face-aux-interets-agricoles-pourquoi-l-eau-du-robinet-est",
-      "date": "2026-12-16T08:49:37+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261003__hl_splanchard_3320245__v1__highres__protestpesticidesfrancesyngentahe_1_-298f1.jpg?1797411005",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "17 octobre: les patrons de la police et de la gendarmerie s’en tiennent aux «éléments de langage»",
-      "lien": "https://www.mediapart.fr/journal/france/161226/17-octobre-les-patrons-de-la-police-et-de-la-gendarmerie-s-en-tiennent-aux-elements-de-langage",
-      "date": "2026-12-16T08:38:17+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-img-17-octobre-les-directeurs-de-la-police-et-de-la-gendarmerie-s-en-tiennent-leurs-elements-de-langaga.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
+      "titre": "« Les Français devraient être à 95 % blancs » : Matthieu Letho Duclos, combattant de l’extrême droite radicale",
+      "lien": "https://www.streetpress.com/1797413282-matthieu-letho-duclos-combattant-de-extreme-droite-radicale-racisme-ufc-mma/",
+      "date": "2026-12-16T09:28:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "Dans plus de 200 villes, les médecins peuvent prescrire des fruits et légumes bio gratuits pour les femmes enceintes",
-      "lien": "https://basta.media/Succes-ordonnances-vertes-femmes-enceintes-medecins-s-allient-elus-locaux-paysans-bio",
+      "lien": "https://basta.media/ordonnances-vertes-dans-200-villes-medecins-prescrire-fruits-legumes-bio-gratuits-femmes-enceintes-prevention-pesticides-perturbateurs-endocriniens",
       "date": "2026-12-16T06:00:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/atelier_sensibilisation_perturabteurs_endocriniens_-_ordonnances_vertes_c_jerome_dorkel_strasbourg_eurome_tropole-5d00e.jpg?1797400943",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Les mémoires à vif des Outre-mer",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538873",
-      "date": "2026-12-15T17:50:22+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/colonies-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "« Six mois dans la maison rose et bleue » : se souvenir de la tendresse",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=537830",
-      "date": "2026-12-15T14:14:49+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIX-MOIS-PHOTO-4-©Epicentre-Films-e1797005303561-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "David Lisnard : cinq mesures pour mettre à terre la fonction publique, la Sécu et le droit du travail",
@@ -106,20 +114,36 @@
       "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "Pétition-Libertés, le « Change.org » de la fachosphère",
-      "lien": "https://www.streetpress.com/1797256629-petition-libertes-changeorg-fachosphere-rassemblement-national-marine-le-pen-identitaire-raciste/",
-      "date": "2026-12-15T05:15:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
       "titre": "Grève dans un data center d'OVH : « Ce sont des ouvriers exposés à des chaleurs extrêmes »",
       "lien": "https://basta.media/greve-data-center-OVH-Gravelines-ouvriers-exposes-a-chaleurs-extremes",
       "date": "2026-12-14T10:00:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/piquet-de-greve_ovhi-76c27.jpg?1797242429",
       "media": "Basta !",
       "logo": "img/basta.png"
+    },
+    {
+      "titre": "Ménage de printemps 🐣🙀",
+      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
+      "date": "2026-04-04T08:53:54+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Tournée générale",
+      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
+      "date": "2025-10-29T17:51:11+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Quelle drone d’idée ! 🤖😍",
+      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
+      "date": "2025-06-24T14:27:07+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
     }
   ]
 }
