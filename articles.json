@@ -1,75 +1,83 @@
 {
-  "mis_a_jour": "2026-12-17T02:23:06+00:00",
+  "mis_a_jour": "2026-12-17T09:46:33+00:00",
   "articles": [
     {
-      "titre": "Marine Le Pen toujours dans le brouillard quant à sa situation judiciaire",
-      "lien": "https://www.mediapart.fr/journal/france/161226/marine-le-pen-toujours-dans-le-brouillard-quant-sa-situation-judiciaire",
-      "date": "2026-12-16T22:16:12+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-marine-le-pen-qpc-justice.jpg",
+      "titre": "« Queen Kelly » : cruelle splendeur",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=538982",
+      "date": "2026-12-17T10:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/QUEEN-KELLY-01-383x257.jpeg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "« L'eau du robinet est marron » : à Mayotte, la crainte de troubles neurologiques chez les enfants",
+      "lien": "https://reporterre.net/L-eau-du-robinet-est-marron-a-Mayotte-la-crainte-de-troubles-neurologiques-chez-les",
+      "date": "2026-12-17T09:28:41+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dsc01714-c086c.jpg?1797499759",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires »",
+      "lien": "https://reporterre.net/David-Lisnard-le-candidat-de-la-droite-qui-fustige-l-ecototalitarisme-le-wokisme-et-tous",
+      "date": "2026-12-17T08:36:33+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261213__e2du3a4__v1__highres__france2027politicselection-6c7a2.jpg?1797496626",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "« Jimi Hendrix », la passion comme boussole",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=537818",
+      "date": "2026-12-17T08:00:00+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20170706__QC645__v3__HighRes__SwedenMusicJimiHendrixConcert-383x257.jpeg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Corruption au Togo: le parquet veut écarter Vincent Bolloré de son empire",
+      "lien": "https://www.mediapart.fr/journal/france/171226/corruption-au-togo-le-parquet-veut-ecarter-vincent-bollore-de-son-empire",
+      "date": "2026-12-17T08:00:17+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-corruption-au-togo-le-parquet-requiert-le-licenciement-de-vincent-bollore-1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Entre Lisnard et la justice, Marine Le Pen fait campagne en terrain miné",
-      "lien": "https://www.mediapart.fr/journal/politique/161226/entre-lisnard-et-la-justice-marine-le-pen-fait-campagne-en-terrain-mine",
-      "date": "2026-12-16T22:10:15+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-marine-le-pen-lisnard-justine.jpg",
+      "titre": "Selon la DGSE, les services de renseignement russes ont orchestré la fausse conversation Macron-Burnham",
+      "lien": "https://www.mediapart.fr/journal/international/171226/selon-la-dgse-les-services-de-renseignement-russes-ont-orchestre-la-fausse-conversation-macron-burn",
+      "date": "2026-12-17T07:42:20+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-selon-la-dgse-les-services-de-renseignement-russes-ont-orchestre-la-fausse-conversation-macron-burnham.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Violences policières contre le mouvement social: la Ligue des droits humains tire un «premier bilan» inquiétant",
+      "lien": "https://www.mediapart.fr/journal/france/171226/violences-policieres-contre-le-mouvement-social-la-ligue-des-droits-humains-tire-un-premier-bilan-inquieta",
+      "date": "2026-12-17T07:04:20+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-img-ldh-rapport-violences-policieres.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Existe-t-il un « effet repoussoir » de LFI ? Les enseignements des élections municipales",
+      "lien": "https://basta.media/Presidentielle-2027-effet-repoussoir-LFI-enseignements-elections-municipales",
+      "date": "2026-12-17T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_hcampos_3415619-c55bb.jpg?1797487202",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire",
+      "lien": "https://reporterre.net/Le-calendrier-ecologiste-de-Reporterre-est-disponible-reprenez-le-controle-du-temps",
+      "date": "2026-12-17T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH495/calendrier4-7fd0b.jpg?1797487201",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
     },
     {
       "titre": "Disparition : Gérard Filoche, l’union de la gauche jusqu’au bout",
       "lien": "https://www.politis.fr/api/proxy/?articleID=539616",
       "date": "2026-12-16T17:40:09+00:00",
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20210613__9C23K8__v2__HighRes__FrancePoliticsElectionsRegionsLfi-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Nucléaire: le piège de la nostalgie égare les défenseurs de l’atome",
-      "lien": "https://www.mediapart.fr/journal/ecologie/161226/nucleaire-le-piege-de-la-nostalgie-egare-les-defenseurs-de-l-atome",
-      "date": "2026-12-16T18:24:45+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-img-nucleaire-plan-messmer-macron.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau",
-      "lien": "https://reporterre.net/Les-futurs-reacteurs-nucleaires-EPR2-devront-mieux-anticiper-les-manques-d-eau",
-      "date": "2026-12-16T17:21:40+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH466/afp__20250621__hl_fpetry_2807440__v1__highres__francechinonnuclearpowerplant-c3651.jpg?1797441701",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Un commissaire-enquêteur radié après un avis défavorable sur un projet éolien d'EDF",
-      "lien": "https://reporterre.net/Un-commissaire-enqueteur-radie-apres-un-avis-defavorable-sur-un-projet-eolien-d-EDF",
-      "date": "2026-12-16T16:13:03+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241127__hl_qtop_2590520__v1__highres__francewindturbinescountrysidecoteopale_1_-e7a65.jpg?1797437636",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d'un territoire",
-      "lien": "https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center",
-      "date": "2026-12-16T15:07:52+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20180419__pitton-notitle180419_npfj1__v1__highres__protestdayagainstfrenchpresi_1_-48195.jpg?1797433756",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Rébecca Chaillon et Malcom Ferdinand : « Raconter l’histoire hors de l’œil dominant »",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=539309",
-      "date": "2026-12-16T13:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/SIRVINS_M_R_5-e1797416292394-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Antilles : le RN face à l’histoire coloniale",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=539323",
-      "date": "2026-12-16T10:52:05+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261214__E2F89WE__v1__HighRes__France2027PoliticsElection-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
@@ -112,14 +120,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Grève dans un data center d'OVH : « Ce sont des ouvriers exposés à des chaleurs extrêmes »",
-      "lien": "https://basta.media/greve-data-center-OVH-Gravelines-ouvriers-exposes-a-chaleurs-extremes",
-      "date": "2026-12-14T10:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/piquet-de-greve_ovhi-76c27.jpg?1797242429",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     }
   ]
 }
