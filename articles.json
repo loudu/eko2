@@ -1,59 +1,83 @@
 {
-  "mis_a_jour": "2026-12-17T09:46:33+00:00",
+  "mis_a_jour": "2026-12-17T16:32:34+00:00",
   "articles": [
     {
-      "titre": "« Queen Kelly » : cruelle splendeur",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538982",
-      "date": "2026-12-17T10:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/QUEEN-KELLY-01-383x257.jpeg",
+      "titre": "Jeunesse ultramarine : rester, partir, revenir, l’éternelle équation",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=538910",
+      "date": "2026-12-17T16:56:53+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/2023_DIRCOM_UFRDE_PRERENTREE-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "« L'eau du robinet est marron » : à Mayotte, la crainte de troubles neurologiques chez les enfants",
-      "lien": "https://reporterre.net/L-eau-du-robinet-est-marron-a-Mayotte-la-crainte-de-troubles-neurologiques-chez-les",
-      "date": "2026-12-17T09:28:41+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/dsc01714-c086c.jpg?1797499759",
+      "titre": "Des méduses géantes devant une centrale nucléaire : la justice désavoue EDF qui réclamait 800 000 euros à Greenpeace",
+      "lien": "https://reporterre.net/Des-meduses-geantes-devant-une-centrale-nucleaire-la-justice-desavoue-EDF-qui-reclamait-800-000-euros-a-Greenpeace",
+      "date": "2026-12-17T16:21:10+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241028__36ky4bf__v1__highres__franceenergynucleargreenpeacedemo_1_-2f9e6.jpg?1797524470",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires »",
-      "lien": "https://reporterre.net/David-Lisnard-le-candidat-de-la-droite-qui-fustige-l-ecototalitarisme-le-wokisme-et-tous",
-      "date": "2026-12-17T08:36:33+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261213__e2du3a4__v1__highres__france2027politicselection-6c7a2.jpg?1797496626",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "« Jimi Hendrix », la passion comme boussole",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=537818",
-      "date": "2026-12-17T08:00:00+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20170706__QC645__v3__HighRes__SwedenMusicJimiHendrixConcert-383x257.jpeg",
+      "titre": "En Outre-mer, l’État incapable de répondre à l’urgence de la crise du logement",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=538907",
+      "date": "2026-12-17T16:03:10+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20230421__HL_BDOUDAINE_2041502__v1__HighRes__FranceMayotteEnSousFrance-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Corruption au Togo: le parquet veut écarter Vincent Bolloré de son empire",
-      "lien": "https://www.mediapart.fr/journal/france/171226/corruption-au-togo-le-parquet-veut-ecarter-vincent-bollore-de-son-empire",
-      "date": "2026-12-17T08:00:17+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-corruption-au-togo-le-parquet-requiert-le-licenciement-de-vincent-bollore-1.jpg",
+      "titre": "La France refuse l’entrée à une femme afghane et l’enferme, la justice la fait libérer",
+      "lien": "https://www.mediapart.fr/journal/france/171226/la-france-refuse-l-entree-une-femme-afghane-et-l-enferme-la-justice-la-fait-liberer",
+      "date": "2026-12-17T16:58:14+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/img-8977.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Selon la DGSE, les services de renseignement russes ont orchestré la fausse conversation Macron-Burnham",
-      "lien": "https://www.mediapart.fr/journal/international/171226/selon-la-dgse-les-services-de-renseignement-russes-ont-orchestre-la-fausse-conversation-macron-burn",
-      "date": "2026-12-17T07:42:20+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-selon-la-dgse-les-services-de-renseignement-russes-ont-orchestre-la-fausse-conversation-macron-burnham.jpg",
+      "titre": "La galaxie extrême de David Lisnard",
+      "lien": "https://www.mediapart.fr/journal/france/171226/la-galaxie-extreme-de-david-lisnard",
+      "date": "2026-12-17T16:30:23+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-la-galaxie-extreme-de-david-lisnard-1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Violences policières contre le mouvement social: la Ligue des droits humains tire un «premier bilan» inquiétant",
-      "lien": "https://www.mediapart.fr/journal/france/171226/violences-policieres-contre-le-mouvement-social-la-ligue-des-droits-humains-tire-un-premier-bilan-inquieta",
-      "date": "2026-12-17T07:04:20+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-img-ldh-rapport-violences-policieres.jpg",
+      "titre": "Justice : l’indépendance du parquet à l’épreuve des libertés individuelles",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=540036",
+      "date": "2026-12-17T15:26:05+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/11/sasun-bughdaryan-zbQ5UaREHx4-unsplash1-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Fondations, philanthropes, ONG : il est temps de descendre dans l'arène face au RN",
+      "lien": "https://basta.media/fondations-philanthropes-ong-il-est-temps-de-descendre-dans-l-arene-face-au-rn",
+      "date": "2026-12-17T15:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/economie_sociale_solidaire-21452.jpg?1797519662",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
+    {
+      "titre": "Entassés dans des cages et blessés : une ONG réclame l'interdiction de la vente de saumon norvégien",
+      "lien": "https://reporterre.net/Entasses-dans-des-cages-et-blesses-une-ONG-reclame-l-interdiction-de-la-vente-de-saumon-norvegien",
+      "date": "2026-12-17T14:58:18+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/saumonsbreve-aceff.jpg?1797519502",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Le RN se repeint en vert en Guadeloupe : 100% communication, zéro action",
+      "lien": "https://reporterre.net/Le-RN-se-repeint-en-vert-en-Guadeloupe-100-communication-zero-action",
+      "date": "2026-12-17T13:55:28+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/collage_-_format_site_web_3_-4-53d75.png?1797515735",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Après l’accord avec LFI, Les Écologistes veulent surmonter leur «gueule de bois»",
+      "lien": "https://www.mediapart.fr/journal/politique/171226/apres-l-accord-avec-lfi-les-ecologistes-veulent-surmonter-leur-gueule-de-bois",
+      "date": "2026-12-17T14:51:41+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-apres-l-accord-avec-lfi-les-ecologistes-veulent-surmonter-leur-gueule-de-bois.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -66,20 +90,12 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire",
-      "lien": "https://reporterre.net/Le-calendrier-ecologiste-de-Reporterre-est-disponible-reprenez-le-controle-du-temps",
-      "date": "2026-12-17T06:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH495/calendrier4-7fd0b.jpg?1797487201",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Disparition : Gérard Filoche, l’union de la gauche jusqu’au bout",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=539616",
-      "date": "2026-12-16T17:40:09+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20210613__9C23K8__v2__HighRes__FrancePoliticsElectionsRegionsLfi-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
+      "titre": "Les archives antisémites de French Carcan, ce militant d’extrême droite loué par la fachosphère",
+      "lien": "https://www.streetpress.com/1797441025-archives-antisemites-french-carcan-militant-extreme-droite-loue-fachosphere-twitter-internet/",
+      "date": "2026-12-16T17:10:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "« Les Français devraient être à 95 % blancs » : Matthieu Letho Duclos, combattant de l’extrême droite radicale",
@@ -98,14 +114,6 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "David Lisnard : cinq mesures pour mettre à terre la fonction publique, la Sécu et le droit du travail",
-      "lien": "https://basta.media/David-Lisnard-cinq-mesures-pour-mettre-a-terre-fonction-publique-Secu-Ecole-droit-du-travail",
-      "date": "2026-12-15T05:50:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_bohier_3419432-24983.jpg?1797313922",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
       "titre": "Comment le RN est devenu le parti privilégié de la police",
       "lien": "https://www.streetpress.com/1797248639-rn-devenu-parti-privilegie-police-corporatisme-marine-le-pen-extreme-droite-radicalisation-alliance/",
       "date": "2026-12-15T05:40:00+00:00",
@@ -114,12 +122,28 @@
       "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "Les très opaques cagnottes d'un élu RN pour des policiers",
-      "lien": "https://www.streetpress.com/1797266730-philippe-gibelin-opaques-cagnottes-elu-rassemblement-national-extreme-droite-policiers-nci/",
-      "date": "2026-12-15T05:30:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
+      "titre": "Ménage de printemps 🐣🙀",
+      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
+      "date": "2026-04-04T08:53:54+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Tournée générale",
+      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
+      "date": "2025-10-29T17:51:11+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Quelle drone d’idée ! 🤖😍",
+      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
+      "date": "2025-06-24T14:27:07+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
     }
   ]
 }
