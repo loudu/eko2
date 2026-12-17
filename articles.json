@@ -1,6 +1,46 @@
 {
-  "mis_a_jour": "2026-12-17T16:32:34+00:00",
+  "mis_a_jour": "2026-12-17T21:12:06+00:00",
   "articles": [
+    {
+      "titre": "Hackear la tecnología: liberar la información del dominio de la IA",
+      "lien": "https://www.mediapart.fr/journal/international/171226/hackear-la-tecnologia-liberar-la-informacion-del-dominio-de-la-ia",
+      "date": "2026-12-17T21:01:33+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/cartel-de-hackear-la-tecnologia-una-iniciativa-de-mediapart.png",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Ginette Kolinka: l’hommage et l’offense",
+      "lien": "https://www.mediapart.fr/journal/france/171226/ginette-kolinka-l-hommage-et-l-offense",
+      "date": "2026-12-17T20:58:00+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261216-img-kolinka-hommage-rn-2.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "CRA de Toulouse : un homme « scotché » à l’isolement, ayant porté plainte pour violences policières, au tribunal",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=540178",
+      "date": "2026-12-17T19:18:17+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20260714__C27H4ZT__v1__HighRes__FranceGovernementPoliticsDetentionCenter1-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Budget 2027: des coupes à tous les étages qui font craindre la récession",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/171226/budget-2027-des-coupes-tous-les-etages-qui-font-craindre-la-recession",
+      "date": "2026-12-17T20:11:17+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261216-img-budget-2027.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Le maire de Noisy-le-Sec placé trois heures en garde à vue pour une plaque temporaire",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=540134",
+      "date": "2026-12-17T17:32:25+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/NOISY1-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
     {
       "titre": "Jeunesse ultramarine : rester, partir, revenir, l’éternelle équation",
       "lien": "https://www.politis.fr/api/proxy/?articleID=538910",
@@ -10,44 +50,20 @@
       "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Des méduses géantes devant une centrale nucléaire : la justice désavoue EDF qui réclamait 800 000 euros à Greenpeace",
+      "titre": "Face aux 82 data centers imposés par Macron, la résistance prend de l'ampleur",
+      "lien": "https://reporterre.net/Face-aux-82-data-centers-imposes-par-Macron-la-resistance-prend-de-l-ampleur",
+      "date": "2026-12-17T16:41:46+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261202__d98z6nb__v1__highres__franceconstructioninfrastructuredigitaldata-f7e3d.jpg?1797525706",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Des méduses géantes devant une centrale nucléaire : la justice désavoue EDF face à Greenpeace",
       "lien": "https://reporterre.net/Des-meduses-geantes-devant-une-centrale-nucleaire-la-justice-desavoue-EDF-qui-reclamait-800-000-euros-a-Greenpeace",
       "date": "2026-12-17T16:21:10+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20241028__36ky4bf__v1__highres__franceenergynucleargreenpeacedemo_1_-2f9e6.jpg?1797524470",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "En Outre-mer, l’État incapable de répondre à l’urgence de la crise du logement",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538907",
-      "date": "2026-12-17T16:03:10+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20230421__HL_BDOUDAINE_2041502__v1__HighRes__FranceMayotteEnSousFrance-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "La France refuse l’entrée à une femme afghane et l’enferme, la justice la fait libérer",
-      "lien": "https://www.mediapart.fr/journal/france/171226/la-france-refuse-l-entree-une-femme-afghane-et-l-enferme-la-justice-la-fait-liberer",
-      "date": "2026-12-17T16:58:14+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/img-8977.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "La galaxie extrême de David Lisnard",
-      "lien": "https://www.mediapart.fr/journal/france/171226/la-galaxie-extreme-de-david-lisnard",
-      "date": "2026-12-17T16:30:23+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-la-galaxie-extreme-de-david-lisnard-1.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Justice : l’indépendance du parquet à l’épreuve des libertés individuelles",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=540036",
-      "date": "2026-12-17T15:26:05+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/11/sasun-bughdaryan-zbQ5UaREHx4-unsplash1-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "Fondations, philanthropes, ONG : il est temps de descendre dans l'arène face au RN",
@@ -64,22 +80,6 @@
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/saumonsbreve-aceff.jpg?1797519502",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Le RN se repeint en vert en Guadeloupe : 100% communication, zéro action",
-      "lien": "https://reporterre.net/Le-RN-se-repeint-en-vert-en-Guadeloupe-100-communication-zero-action",
-      "date": "2026-12-17T13:55:28+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/collage_-_format_site_web_3_-4-53d75.png?1797515735",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Après l’accord avec LFI, Les Écologistes veulent surmonter leur «gueule de bois»",
-      "lien": "https://www.mediapart.fr/journal/politique/171226/apres-l-accord-avec-lfi-les-ecologistes-veulent-surmonter-leur-gueule-de-bois",
-      "date": "2026-12-17T14:51:41+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-apres-l-accord-avec-lfi-les-ecologistes-veulent-surmonter-leur-gueule-de-bois.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "Existe-t-il un « effet repoussoir » de LFI ? Les enseignements des élections municipales",
@@ -120,30 +120,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Ménage de printemps 🐣🙀",
-      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
-      "date": "2026-04-04T08:53:54+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Tournée générale",
-      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
-      "date": "2025-10-29T17:51:11+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Quelle drone d’idée ! 🤖😍",
-      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
-      "date": "2025-06-24T14:27:07+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
     }
   ]
 }
