@@ -1,6 +1,14 @@
 {
-  "mis_a_jour": "2026-12-18T18:53:06+00:00",
+  "mis_a_jour": "2026-12-18T22:46:09+00:00",
   "articles": [
+    {
+      "titre": "Placé en liquidation en janvier, le BHV a bu le calice jusqu’à la lie",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/181226/place-en-liquidation-en-janvier-le-bhv-bu-le-calice-jusqu-la-lie",
+      "date": "2026-12-18T20:03:54+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261216-img-bhv.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
     {
       "titre": "Même réprimée, la jeunesse reste mobilisée",
       "lien": "https://www.politis.fr/api/proxy/?articleID=540857",
@@ -56,14 +64,6 @@
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20240102__349C4FR__v1__HighRes__FranceOverseasGuianaPoliticsGovernmentDefence-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Ginette Kolinka: un ancien conseiller de Marine Le Pen s’incruste à l’hommage",
-      "lien": "https://www.mediapart.fr/journal/france/181226/ginette-kolinka-un-ancien-conseiller-de-marine-le-pen-s-incruste-l-hommage",
-      "date": "2026-12-18T16:53:37+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261218-kolinka-rn.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
