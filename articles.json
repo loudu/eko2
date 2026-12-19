@@ -1,11 +1,27 @@
 {
-  "mis_a_jour": "2026-12-19T07:52:27+00:00",
+  "mis_a_jour": "2026-12-19T14:08:38+00:00",
   "articles": [
     {
-      "titre": "Manifestation à Paris: la justice confirme le «rassemblement statique», les organisateurs le refusent",
-      "lien": "https://www.mediapart.fr/journal/france/191226/manifestation-paris-la-justice-confirme-le-rassemblement-statique-les-organisateurs-le-refusent",
-      "date": "2026-12-19T08:27:59+01:00",
-      "image": null,
+      "titre": "L’homme d’affaires Hervé Taïeb condamné pour viol: une vie de château sur fond de domination sexuelle",
+      "lien": "https://www.mediapart.fr/journal/france/191226/l-homme-d-affaires-herve-taieb-condamne-pour-viol-une-vie-de-chateau-sur-fond-de-domination-sexuelle",
+      "date": "2026-12-19T14:35:59+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/19/261216-img-senlis-herve-taieb-1.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "El Niño: l’enfant terrible du climat est à son acmé",
+      "lien": "https://www.mediapart.fr/journal/ecologie/191226/el-nino-l-enfant-terrible-du-climat-est-son-acme",
+      "date": "2026-12-19T12:42:05+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261218-img-eds-el-nino.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Après l’attentat de Trappes, le défi «urgentissime» de la formation des enfants contre le racisme",
+      "lien": "https://www.mediapart.fr/journal/france/191226/apres-l-attentat-de-trappes-le-defi-urgentissime-de-la-formation-des-enfants-contre-le-racisme",
+      "date": "2026-12-19T12:41:14+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261216-img-aubervilliers-2.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -18,7 +34,7 @@
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Pour cohabiter avec l'ours, ils plantent des arbres fruitiers",
+      "titre": "Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées",
       "lien": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
       "date": "2026-12-19T06:05:00+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/14-aberlioz-2026-11-27-ae201.jpg?1797660303",
@@ -26,20 +42,12 @@
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
+      "titre": "16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi ?",
       "lien": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
       "date": "2026-12-19T06:00:00+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH525/afp__20261117__hl_lcanguilhem_3393049__v1__highres__franceyellowvestsprotestblockeds-588e9.jpg?1797660000",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Placé en liquidation en janvier, le BHV a bu le calice jusqu’à la lie",
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/181226/place-en-liquidation-en-janvier-le-bhv-bu-le-calice-jusqu-la-lie",
-      "date": "2026-12-18T20:03:54+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261216-img-bhv.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "Même réprimée, la jeunesse reste mobilisée",
@@ -56,14 +64,6 @@
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Parcoursup: que fait-on des rêves des jeunes des quartiers populaires?",
-      "lien": "https://www.mediapart.fr/journal/france/181226/parcoursup-que-fait-des-reves-des-jeunes-des-quartiers-populaires",
-      "date": "2026-12-18T18:09:31+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261215-qd-vignette-l1920xh1080px.png",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",
