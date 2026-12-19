@@ -1,6 +1,38 @@
 {
-  "mis_a_jour": "2026-12-18T22:46:09+00:00",
+  "mis_a_jour": "2026-12-19T07:52:27+00:00",
   "articles": [
+    {
+      "titre": "Manifestation à Paris: la justice confirme le «rassemblement statique», les organisateurs le refusent",
+      "lien": "https://www.mediapart.fr/journal/france/191226/manifestation-paris-la-justice-confirme-le-rassemblement-statique-les-organisateurs-le-refusent",
+      "date": "2026-12-19T08:27:59+01:00",
+      "image": null,
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
+      "lien": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
+      "date": "2026-12-19T06:10:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1797660602",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Pour cohabiter avec l'ours, ils plantent des arbres fruitiers",
+      "lien": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
+      "date": "2026-12-19T06:05:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/14-aberlioz-2026-11-27-ae201.jpg?1797660303",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
+      "lien": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
+      "date": "2026-12-19T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH525/afp__20261117__hl_lcanguilhem_3393049__v1__highres__franceyellowvestsprotestblockeds-588e9.jpg?1797660000",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
     {
       "titre": "Placé en liquidation en janvier, le BHV a bu le calice jusqu’à la lie",
       "lien": "https://www.mediapart.fr/journal/economie-et-social/181226/place-en-liquidation-en-janvier-le-bhv-bu-le-calice-jusqu-la-lie",
@@ -34,44 +66,12 @@
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Pour la jeunesse mobilisée, l’antifascisme comme boussole à l’approche de la présidentielle",
-      "lien": "https://www.mediapart.fr/journal/france/181226/pour-la-jeunesse-mobilisee-l-antifascisme-comme-boussole-l-approche-de-la-presidentielle",
-      "date": "2026-12-18T18:02:17+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/17/261217-img-apres-trois-mois-de-mobilisations-la-jeunesse-antifasciste-secoue-la-presidentielle.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
-      "lien": "https://reporterre.net/Les-7-coups-fourres-du-budget-2027",
-      "date": "2026-12-18T16:57:27+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__hl_xbouzas_3425116__v1__highres__francepoliticsnationalassemblynoconf-d8aee.jpg?1797613082",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "La consommation mondiale de charbon atteint un record en 2026",
-      "lien": "https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026",
-      "date": "2026-12-18T16:34:13+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261105__d6km466__v1__highres__turkeyenviromentclimatecoalenergy_1_-e90d1.jpg?1797611656",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
       "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",
       "lien": "https://www.politis.fr/api/proxy/?articleID=538927",
       "date": "2026-12-18T16:32:55+00:00",
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20240102__349C4FR__v1__HighRes__FranceOverseasGuianaPoliticsGovernmentDefence-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
-      "lien": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
-      "date": "2026-12-18T15:37:34+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2q46j6__v1__highres__usundiplomacyguterres_1_-82888.jpg?1797608258",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
     },
     {
       "titre": "« Ce que disait le policier n'avait aucun sens » : Jessy, tabassé, puis emprisonné 21 jours pour rien",
