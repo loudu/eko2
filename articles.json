@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-19T18:24:27+00:00",
+  "mis_a_jour": "2026-12-19T22:06:13+00:00",
   "articles": [
     {
       "titre": "«Chair à canon»: recrutés en Afrique, sacrifiés sur le front ukrainien",
@@ -120,30 +120,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Ménage de printemps 🐣🙀",
-      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
-      "date": "2026-04-04T08:53:54+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Tournée générale",
-      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
-      "date": "2025-10-29T17:51:11+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Quelle drone d’idée ! 🤖😍",
-      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
-      "date": "2025-06-24T14:27:07+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
     }
   ]
 }
