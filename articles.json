@@ -1,6 +1,14 @@
 {
-  "mis_a_jour": "2026-12-19T22:06:13+00:00",
+  "mis_a_jour": "2026-12-20T06:17:18+00:00",
   "articles": [
+    {
+      "titre": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
+      "lien": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
+      "date": "2026-12-20T06:00:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261210-19-0866c.jpg?1797746401",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
     {
       "titre": "«Chair à canon»: recrutés en Afrique, sacrifiés sur le front ukrainien",
       "lien": "https://www.mediapart.fr/journal/international/191226/chair-canon-recrutes-en-afrique-sacrifies-sur-le-front-ukrainien",
@@ -38,14 +46,6 @@
       "lien": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
       "date": "2026-12-19T06:05:00+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/14-aberlioz-2026-11-27-ae201.jpg?1797660303",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi ?",
-      "lien": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
-      "date": "2026-12-19T06:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH525/afp__20261117__hl_lcanguilhem_3393049__v1__highres__franceyellowvestsprotestblockeds-588e9.jpg?1797660000",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
     },
