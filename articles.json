@@ -1,53 +1,53 @@
 {
-  "mis_a_jour": "2026-12-21T07:19:50+00:00",
+  "mis_a_jour": "2026-12-21T17:54:16+00:00",
   "articles": [
     {
-      "titre": "Deux jeunes hommes écroués pour un projet «terroriste», le siège de LFI parmi les cibles envisagées",
-      "lien": "https://www.mediapart.fr/journal/france/211226/deux-jeunes-hommes-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees",
-      "date": "2026-12-21T07:35:07+01:00",
+      "titre": "Israël : souvenons-nous de Rabin…",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=541719",
+      "date": "2026-12-21T18:01:04+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261219__E32L2G8__v1__HighRes__IsraelPoliticsProtest1-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Génocide à Gaza: l’insoutenable légèreté de la France",
+      "lien": "https://www.mediapart.fr/journal/international/211226/genocide-gaza-l-insoutenable-legerete-de-la-france",
+      "date": "2026-12-21T18:48:22+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-barrot-gaza.png",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Les archives Mitterrand relancent les procédures sur les commandos antibasques en Espagne",
+      "lien": "https://www.mediapart.fr/journal/france/211226/les-archives-mitterrand-relancent-les-procedures-sur-les-commandos-antibasques-en-espagne",
+      "date": "2026-12-21T18:06:53+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-les-archives-mitterrand-relancent-les-procedures-sur-les-commandos-antibasques-en-espagne.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Projet d’attentat déjoué: LFI s’insurge de n’avoir pas été prévenue, le parquet promet un protocole",
+      "lien": "https://www.mediapart.fr/journal/france/211226/projet-d-attentat-dejoue-lfi-s-insurge-de-n-avoir-pas-ete-prevenue-le-parquet-promet-un-protocole",
+      "date": "2026-12-21T18:04:02+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-projet-d-attentat-dejoue-lfi-s-insurge-de-ne-pas-avoir-ete-prevenue-le-parquet-promet-un-protocole.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Un candidat RN aux municipales à Brest accusé d’avoir participé à une agression raciste",
+      "lien": "https://www.streetpress.com/1797527300-candidat-rn-municipales-brest-accuse-participe-agression-raciste-gaetano-le-rousic-le-guern-yves-pages-justice-extreme-droite/",
+      "date": "2026-12-21T13:45:00+00:00",
       "image": null,
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
-      "titre": "Hégémonie industrielle, demande en berne: les failles du modèle chinois",
-      "lien": "https://www.mediapart.fr/journal/international/211226/hegemonie-industrielle-demande-en-berne-les-failles-du-modele-chinois",
-      "date": "2026-12-21T07:22:19+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/20/20261221-img-industrie-les-failles-du-modele-chinois.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
-      "lien": "https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte",
-      "date": "2026-12-21T06:10:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/xr2026-45bf6.jpg?1797833401",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "David Lisnard, «divine surprise» du grand patronat",
-      "lien": "https://www.mediapart.fr/journal/france/211226/david-lisnard-divine-surprise-du-grand-patronat",
-      "date": "2026-12-21T07:05:35+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261218-img-david-lisnard-divine-surprise-du-grand-patronat.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
-      "lien": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
-      "date": "2026-12-21T06:05:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261203_rptr_caisse_alsacienne_de_l_alimentation-5-61f0a.jpg?1797833102",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
-      "lien": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
-      "date": "2026-12-20T06:00:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261210-19-0866c.jpg?1797746401",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
+      "titre": "19 décembre : entre pression policière, parentale et scolaire, ces jeunes décidés à rester mobilisés « jusqu'à la présidentielle »",
+      "lien": "https://basta.media/19-decembre-entre-pression-policiere-parentale-et-scolaire-ces-jeunes-decides-a-rester-mobilises-jusqu-au-presidentielles",
+      "date": "2026-12-21T07:19:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH113/whatsapp_image_2026-12-21_at_00.24_33-f8d34.jpg?1797837667",
+      "media": "Basta !",
+      "logo": "img/basta.png"
     },
     {
       "titre": "Même réprimée, la jeunesse reste mobilisée",
@@ -62,14 +62,6 @@
       "lien": "https://www.politis.fr/api/proxy/?articleID=540809",
       "date": "2026-12-18T17:32:50+00:00",
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538927",
-      "date": "2026-12-18T16:32:55+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20240102__349C4FR__v1__HighRes__FranceOverseasGuianaPoliticsGovernmentDefence-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
     },
@@ -101,22 +93,6 @@
       "titre": "« Prendre la parole face à l’extrême droite » : candidatez pour les troisième et quatrième promotions de notre formation dédiée aux créateurs de contenu",
       "lien": "https://www.streetpress.com/1797585016-formation-extreme-droite-candidature-troisieme-quatrieme-promotions-createurs-contenu/",
       "date": "2026-12-18T09:10:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Fondations, philanthropes, ONG : il est temps de descendre dans l'arène face au RN",
-      "lien": "https://basta.media/fondations-philanthropes-ong-il-est-temps-de-descendre-dans-l-arene-face-au-rn",
-      "date": "2026-12-17T15:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/economie_sociale_solidaire-21452.jpg?1797519662",
-      "media": "Basta !",
-      "logo": "img/basta.png"
-    },
-    {
-      "titre": "Les archives antisémites de French Carcan, ce militant d’extrême droite loué par la fachosphère",
-      "lien": "https://www.streetpress.com/1797441025-archives-antisemites-french-carcan-militant-extreme-droite-loue-fachosphere-twitter-internet/",
-      "date": "2026-12-16T17:10:00+00:00",
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
