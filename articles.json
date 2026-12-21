@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-20T21:35:25+00:00",
+  "mis_a_jour": "2026-12-21T01:16:52+00:00",
   "articles": [
     {
       "titre": "Liban: le Hezbollah croit son existence menacée et fait appel à la rue",
@@ -50,44 +50,12 @@
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Même réprimée, la jeunesse reste mobilisée",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=540857",
-      "date": "2026-12-18T18:49:58+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261208__D9TW9DZ__v1__HighRes__FrancePoliticsEducationDemo-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Les visages du mouvement lycéen et étudiant pris pour cibles",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=540809",
-      "date": "2026-12-18T17:32:50+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538927",
-      "date": "2026-12-18T16:32:55+00:00",
-      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20240102__349C4FR__v1__HighRes__FranceOverseasGuianaPoliticsGovernmentDefence-383x257.jpg",
-      "media": "Politis",
-      "logo": "img/channels4_profile (1).png"
-    },
-    {
       "titre": "« Ce que disait le policier n'avait aucun sens » : Jessy, tabassé, puis emprisonné 21 jours pour rien",
       "lien": "https://basta.media/Jessy-jeune-manifestant-de-Caen-emprisonne-21-jours-pour-rien",
       "date": "2026-12-18T15:00:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/jessy-d1bc6.jpg?1797606002",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Loïc Schneider, le militant de Nancy harcelé par l'État et les policiers",
-      "lien": "https://www.streetpress.com/1797341971-loic-schneider-militant-ecologiste-nancy-harcele-etat-policiers-micas/",
-      "date": "2026-12-18T13:34:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
@@ -98,28 +66,12 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "« Prendre la parole face à l’extrême droite » : candidatez pour les troisième et quatrième promotions de notre formation dédiée aux créateurs de contenu",
-      "lien": "https://www.streetpress.com/1797585016-formation-extreme-droite-candidature-troisieme-quatrieme-promotions-createurs-contenu/",
-      "date": "2026-12-18T09:10:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
       "titre": "Fondations, philanthropes, ONG : il est temps de descendre dans l'arène face au RN",
       "lien": "https://basta.media/fondations-philanthropes-ong-il-est-temps-de-descendre-dans-l-arene-face-au-rn",
       "date": "2026-12-17T15:00:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/economie_sociale_solidaire-21452.jpg?1797519662",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Les archives antisémites de French Carcan, ce militant d’extrême droite loué par la fachosphère",
-      "lien": "https://www.streetpress.com/1797441025-archives-antisemites-french-carcan-militant-extreme-droite-loue-fachosphere-twitter-internet/",
-      "date": "2026-12-16T17:10:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "Ménage de printemps 🐣🙀",
