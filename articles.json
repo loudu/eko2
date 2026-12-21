@@ -1,29 +1,45 @@
 {
-  "mis_a_jour": "2026-12-21T01:16:52+00:00",
+  "mis_a_jour": "2026-12-21T07:19:50+00:00",
   "articles": [
     {
-      "titre": "Liban: le Hezbollah croit son existence menacée et fait appel à la rue",
-      "lien": "https://www.mediapart.fr/journal/international/201226/liban-le-hezbollah-croit-son-existence-menacee-et-fait-appel-la-rue",
-      "date": "2026-12-20T18:10:51+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/20/20261220-img-liban-le-hezbollah-croit-son-existence-menacee.jpg",
+      "titre": "Deux jeunes hommes écroués pour un projet «terroriste», le siège de LFI parmi les cibles envisagées",
+      "lien": "https://www.mediapart.fr/journal/france/211226/deux-jeunes-hommes-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees",
+      "date": "2026-12-21T07:35:07+01:00",
+      "image": null,
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "Mobilisations lycéennes: à Montpellier, un collectif de parents dénonce un chantage à Parcoursup",
-      "lien": "https://www.mediapart.fr/journal/france/201226/mobilisations-lyceennes-montpellier-un-collectif-de-parents-denonce-un-chantage-parcoursup",
-      "date": "2026-12-20T16:45:46+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261216-img-parents-eleves-montpellier.jpg",
+      "titre": "Hégémonie industrielle, demande en berne: les failles du modèle chinois",
+      "lien": "https://www.mediapart.fr/journal/international/211226/hegemonie-industrielle-demande-en-berne-les-failles-du-modele-chinois",
+      "date": "2026-12-21T07:22:19+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/20/20261221-img-industrie-les-failles-du-modele-chinois.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "19 décembre: la contestation sociale étouffée, le pouvoir satisfait",
-      "lien": "https://www.mediapart.fr/journal/politique/201226/19-decembre-la-contestation-sociale-etouffee-le-pouvoir-satisfait",
-      "date": "2026-12-20T16:45:22+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/20/20261220-img-le-pouvoir-a-etouffe-la-contestation-19-decembre.jpg",
+      "titre": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
+      "lien": "https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte",
+      "date": "2026-12-21T06:10:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/xr2026-45bf6.jpg?1797833401",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "David Lisnard, «divine surprise» du grand patronat",
+      "lien": "https://www.mediapart.fr/journal/france/211226/david-lisnard-divine-surprise-du-grand-patronat",
+      "date": "2026-12-21T07:05:35+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261218-img-david-lisnard-divine-surprise-du-grand-patronat.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
+      "lien": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
+      "date": "2026-12-21T06:05:00+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261203_rptr_caisse_alsacienne_de_l_alimentation-5-61f0a.jpg?1797833102",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
     },
     {
       "titre": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
@@ -34,20 +50,28 @@
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
-      "lien": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
-      "date": "2026-12-19T06:10:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1797660602",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
+      "titre": "Même réprimée, la jeunesse reste mobilisée",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=540857",
+      "date": "2026-12-18T18:49:58+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261208__D9TW9DZ__v1__HighRes__FrancePoliticsEducationDemo-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées",
-      "lien": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
-      "date": "2026-12-19T06:05:00+00:00",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/14-aberlioz-2026-11-27-ae201.jpg?1797660303",
-      "media": "Reporterre",
-      "logo": "img/reporterre.png"
+      "titre": "Les visages du mouvement lycéen et étudiant pris pour cibles",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=540809",
+      "date": "2026-12-18T17:32:50+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=538927",
+      "date": "2026-12-18T16:32:55+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20240102__349C4FR__v1__HighRes__FranceOverseasGuianaPoliticsGovernmentDefence-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
     },
     {
       "titre": "« Ce que disait le policier n'avait aucun sens » : Jessy, tabassé, puis emprisonné 21 jours pour rien",
@@ -58,12 +82,28 @@
       "logo": "img/basta.png"
     },
     {
+      "titre": "Loïc Schneider, le militant de Nancy harcelé par l'État et les policiers",
+      "lien": "https://www.streetpress.com/1797341971-loic-schneider-militant-ecologiste-nancy-harcele-etat-policiers-micas/",
+      "date": "2026-12-18T13:34:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
       "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
       "lien": "https://basta.media/loi-integrale-reponse-face-a-nemesis-les-desaccords-qui-divisent-le-mouvement-feministe",
       "date": "2026-12-18T09:30:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH100/manif_25_novembre-8e339.jpg?1797586224",
       "media": "Basta !",
       "logo": "img/basta.png"
+    },
+    {
+      "titre": "« Prendre la parole face à l’extrême droite » : candidatez pour les troisième et quatrième promotions de notre formation dédiée aux créateurs de contenu",
+      "lien": "https://www.streetpress.com/1797585016-formation-extreme-droite-candidature-troisieme-quatrieme-promotions-createurs-contenu/",
+      "date": "2026-12-18T09:10:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "Fondations, philanthropes, ONG : il est temps de descendre dans l'arène face au RN",
@@ -74,28 +114,12 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "Ménage de printemps 🐣🙀",
-      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
-      "date": "2026-04-04T08:53:54+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Tournée générale",
-      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
-      "date": "2025-10-29T17:51:11+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Quelle drone d’idée ! 🤖😍",
-      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
-      "date": "2025-06-24T14:27:07+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
+      "titre": "Les archives antisémites de French Carcan, ce militant d’extrême droite loué par la fachosphère",
+      "lien": "https://www.streetpress.com/1797441025-archives-antisemites-french-carcan-militant-extreme-droite-loue-fachosphere-twitter-internet/",
+      "date": "2026-12-16T17:10:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     }
   ]
 }
