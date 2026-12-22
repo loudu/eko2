@@ -1,6 +1,22 @@
 {
-  "mis_a_jour": "2026-12-22T00:33:09+00:00",
+  "mis_a_jour": "2026-12-22T07:31:23+00:00",
   "articles": [
+    {
+      "titre": "À la Rocket School, le juteux business de la formation des chômeurs sur fonds publics",
+      "lien": "https://www.mediapart.fr/journal/france/221226/la-rocket-school-le-juteux-business-de-la-formation-des-chomeurs-sur-fonds-publics",
+      "date": "2026-12-22T07:26:47+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-rocket-school-le-centre-de-formation-qui-profite-des-financements-de-france-travail.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« À Fleury, il y avait le ‘quartier émeutier' pour les manifestants comme moi » : des prévenus du mouvement social racontent",
+      "lien": "https://basta.media/dans-le-quartier-dit-des-emeutiers-de-la-prison-de-Fleury-avec-les-manifestants-interpelles-17-octobre",
+      "date": "2026-12-22T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/une_grand_format_mobile-2-732bd.png?1797919297",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
     {
       "titre": "Sous les tentes battues par la pluie, les enfants de Gaza cherchent la survie",
       "lien": "https://www.mediapart.fr/journal/international/211226/sous-les-tentes-battues-par-la-pluie-les-enfants-de-gaza-cherchent-la-survie",
@@ -22,14 +38,6 @@
       "lien": "https://www.mediapart.fr/journal/international/211226/genocide-gaza-l-insoutenable-legerete-de-la-france",
       "date": "2026-12-21T18:48:22+01:00",
       "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-barrot-gaza.png",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Les archives Mitterrand relancent les procédures sur les commandos antibasques en Espagne",
-      "lien": "https://www.mediapart.fr/journal/france/211226/les-archives-mitterrand-relancent-les-procedures-sur-les-commandos-antibasques-en-espagne",
-      "date": "2026-12-21T18:06:53+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-les-archives-mitterrand-relancent-les-procedures-sur-les-commandos-antibasques-en-espagne.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -80,14 +88,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
-      "lien": "https://basta.media/loi-integrale-reponse-face-a-nemesis-les-desaccords-qui-divisent-le-mouvement-feministe",
-      "date": "2026-12-18T09:30:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/manif_25_novembre-8e339.jpg?1797586224",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     },
     {
       "titre": "« Prendre la parole face à l’extrême droite » : candidatez pour les troisième et quatrième promotions de notre formation dédiée aux créateurs de contenu",
