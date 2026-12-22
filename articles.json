@@ -1,13 +1,37 @@
 {
-  "mis_a_jour": "2026-12-22T15:51:54+00:00",
+  "mis_a_jour": "2026-12-22T21:27:10+00:00",
   "articles": [
     {
-      "titre": "«Une commande politique»: des mails fragilisent le premier cercle d’Édouard Philippe dans l’affaire de la Cité numérique du Havre",
-      "lien": "https://www.mediapart.fr/journal/france/221226/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-de-la-cit",
-      "date": "2026-12-22T15:45:58+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-de-la-cit.jpg",
+      "titre": "«C’est ça, un pays des droits de l’homme?» Le procès de trois manifestants du 17 octobre se conclut par une relaxe générale",
+      "lien": "https://www.mediapart.fr/journal/france/221226/c-est-ca-un-pays-des-droits-de-l-homme-le-proces-de-trois-manifestants-du-17-octobre-se-conclut-par-une-re",
+      "date": "2026-12-22T21:54:14+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261221-img-brav-m-proces.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "La fuite de données visant les journalistes français confirme la vulnérabilité générale face aux cyberattaques",
+      "lien": "https://www.mediapart.fr/journal/france/221226/la-fuite-de-donnees-visant-les-journalistes-francais-confirme-la-vulnerabilite-generale-face-aux-cyberatta",
+      "date": "2026-12-22T20:22:06+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261221-img-ccijp-fuite-donne-es-leak-1.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Le gouvernement français a versé une subvention au lobby pro-Israël Elnet",
+      "lien": "https://www.mediapart.fr/journal/france/221226/le-gouvernement-francais-verse-une-subvention-au-lobby-pro-israel-elnet",
+      "date": "2026-12-22T19:46:29+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261216-img-elnet-dilcrah.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Paris, Milan, Madrid : au cœur des manifs de la Gen Z en Europe | LA VRAIE VIE",
+      "lien": "https://www.streetpress.com/1797869164-paris-milan-madrid-manifs-gen-z-europe-vraie-vie-lyceens-revolte-vie-cher-mal-logement/",
+      "date": "2026-12-22T16:18:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "Les recommandations de StreetPress pour des fêtes antifascistes",
@@ -16,22 +40,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Abolition de l’esclavage: l’héritage usurpé de David Lisnard",
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/221226/abolition-de-l-esclavage-l-heritage-usurpe-de-david-lisnard",
-      "date": "2026-12-22T14:02:51+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261222-img-esclavage-quand-david-lisnard-annexe-l-abolition1.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Juste Shani: «Les gens affichent clairement et librement leur racisme»",
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/221226/juste-shani-les-gens-affichent-clairement-et-librement-leur-racisme",
-      "date": "2026-12-22T11:59:58+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-resonances-juste-shani.png",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "« À Fleury, il y avait le ‘quartier émeutier' pour les manifestants comme moi » : des prévenus du mouvement social racontent",
@@ -88,14 +96,6 @@
       "image": "https://basta.media/local/cache-vignettes/L150xH100/jessy-d1bc6.jpg?1797606002",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Loïc Schneider, le militant de Nancy harcelé par l'État et les policiers",
-      "lien": "https://www.streetpress.com/1797341971-loic-schneider-militant-ecologiste-nancy-harcele-etat-policiers-micas/",
-      "date": "2026-12-18T13:34:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
     }
   ]
 }
