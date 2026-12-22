@@ -1,8 +1,16 @@
 {
-  "mis_a_jour": "2026-12-21T17:54:16+00:00",
+  "mis_a_jour": "2026-12-22T00:33:09+00:00",
   "articles": [
     {
-      "titre": "Israël : souvenons-nous de Rabin…",
+      "titre": "Sous les tentes battues par la pluie, les enfants de Gaza cherchent la survie",
+      "lien": "https://www.mediapart.fr/journal/international/211226/sous-les-tentes-battues-par-la-pluie-les-enfants-de-gaza-cherchent-la-survie",
+      "date": "2026-12-21T19:48:42+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-sous-les-tentes-battues-par-la-pluie-les-enfants-de-gaza-cherchent-la-survie.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Israël : souvenons-nous de Yitzhak Rabin…",
       "lien": "https://www.politis.fr/api/proxy/?articleID=541719",
       "date": "2026-12-21T18:01:04+00:00",
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261219__E32L2G8__v1__HighRes__IsraelPoliticsProtest1-383x257.jpg",
@@ -22,14 +30,6 @@
       "lien": "https://www.mediapart.fr/journal/france/211226/les-archives-mitterrand-relancent-les-procedures-sur-les-commandos-antibasques-en-espagne",
       "date": "2026-12-21T18:06:53+01:00",
       "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-les-archives-mitterrand-relancent-les-procedures-sur-les-commandos-antibasques-en-espagne.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Projet d’attentat déjoué: LFI s’insurge de n’avoir pas été prévenue, le parquet promet un protocole",
-      "lien": "https://www.mediapart.fr/journal/france/211226/projet-d-attentat-dejoue-lfi-s-insurge-de-n-avoir-pas-ete-prevenue-le-parquet-promet-un-protocole",
-      "date": "2026-12-21T18:04:02+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-projet-d-attentat-dejoue-lfi-s-insurge-de-ne-pas-avoir-ete-prevenue-le-parquet-promet-un-protocole.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
