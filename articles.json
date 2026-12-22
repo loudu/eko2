@@ -1,11 +1,35 @@
 {
-  "mis_a_jour": "2026-12-22T07:31:23+00:00",
+  "mis_a_jour": "2026-12-22T15:51:54+00:00",
   "articles": [
     {
-      "titre": "À la Rocket School, le juteux business de la formation des chômeurs sur fonds publics",
-      "lien": "https://www.mediapart.fr/journal/france/221226/la-rocket-school-le-juteux-business-de-la-formation-des-chomeurs-sur-fonds-publics",
-      "date": "2026-12-22T07:26:47+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/07/261207-img-rocket-school-le-centre-de-formation-qui-profite-des-financements-de-france-travail.jpg",
+      "titre": "«Une commande politique»: des mails fragilisent le premier cercle d’Édouard Philippe dans l’affaire de la Cité numérique du Havre",
+      "lien": "https://www.mediapart.fr/journal/france/221226/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-de-la-cit",
+      "date": "2026-12-22T15:45:58+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-de-la-cit.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Les recommandations de StreetPress pour des fêtes antifascistes",
+      "lien": "https://www.streetpress.com/1797848867-recommandations-streetpress-fetes-noel-antifascistes-extreme-droite/",
+      "date": "2026-12-22T13:44:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "Abolition de l’esclavage: l’héritage usurpé de David Lisnard",
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/221226/abolition-de-l-esclavage-l-heritage-usurpe-de-david-lisnard",
+      "date": "2026-12-22T14:02:51+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261222-img-esclavage-quand-david-lisnard-annexe-l-abolition1.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Juste Shani: «Les gens affichent clairement et librement leur racisme»",
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/221226/juste-shani-les-gens-affichent-clairement-et-librement-leur-racisme",
+      "date": "2026-12-22T11:59:58+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-resonances-juste-shani.png",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -18,28 +42,12 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "Sous les tentes battues par la pluie, les enfants de Gaza cherchent la survie",
-      "lien": "https://www.mediapart.fr/journal/international/211226/sous-les-tentes-battues-par-la-pluie-les-enfants-de-gaza-cherchent-la-survie",
-      "date": "2026-12-21T19:48:42+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-sous-les-tentes-battues-par-la-pluie-les-enfants-de-gaza-cherchent-la-survie.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
       "titre": "Israël : souvenons-nous de Yitzhak Rabin…",
       "lien": "https://www.politis.fr/api/proxy/?articleID=541719",
       "date": "2026-12-21T18:01:04+00:00",
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261219__E32L2G8__v1__HighRes__IsraelPoliticsProtest1-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Génocide à Gaza: l’insoutenable légèreté de la France",
-      "lien": "https://www.mediapart.fr/journal/international/211226/genocide-gaza-l-insoutenable-legerete-de-la-france",
-      "date": "2026-12-21T18:48:22+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-barrot-gaza.png",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "Un candidat RN aux municipales à Brest accusé d’avoir participé à une agression raciste",
@@ -85,14 +93,6 @@
       "titre": "Loïc Schneider, le militant de Nancy harcelé par l'État et les policiers",
       "lien": "https://www.streetpress.com/1797341971-loic-schneider-militant-ecologiste-nancy-harcele-etat-policiers-micas/",
       "date": "2026-12-18T13:34:00+00:00",
-      "image": null,
-      "media": "StreetPress",
-      "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "« Prendre la parole face à l’extrême droite » : candidatez pour les troisième et quatrième promotions de notre formation dédiée aux créateurs de contenu",
-      "lien": "https://www.streetpress.com/1797585016-formation-extreme-droite-candidature-troisieme-quatrieme-promotions-createurs-contenu/",
-      "date": "2026-12-18T09:10:00+00:00",
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
