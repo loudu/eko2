@@ -1,27 +1,27 @@
 {
-  "mis_a_jour": "2026-12-23T17:15:34+00:00",
+  "mis_a_jour": "2026-12-23T21:57:16+00:00",
   "articles": [
     {
-      "titre": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril, annonce l’Élysée",
-      "lien": "https://www.mediapart.fr/journal/fil-dactualites/231226/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-annonce-l-el-0",
-      "date": "2026-12-23T16:54:26+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261221-img-dates-presidentielle-vote.jpg",
+      "titre": "Clint Eastwood, du héros réac sulfureux au cinéaste encensé",
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/231226/clint-eastwood-du-heros-reac-sulfureux-au-cineaste-encense",
+      "date": "2026-12-23T21:00:43+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261223-img-clint-eastwood-chaise-vide.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "«La France est aussi à nous»: de Marseille à Trappes, une nouvelle marche contre le racisme",
-      "lien": "https://www.mediapart.fr/journal/france/231226/la-france-est-aussi-nous-de-marseille-trappes-une-nouvelle-marche-contre-le-racisme",
-      "date": "2026-12-23T16:53:33+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261223-img-la-france-est-aussi-nous-de-marseille-trappes-une-nouvelle-marche-contre-le-racisme.jpg",
+      "titre": "Hommage à Ginette Kolinka: la grande proximité du visiteur indélicat avec le RN",
+      "lien": "https://www.mediapart.fr/journal/france/231226/hommage-ginette-kolinka-la-grande-proximite-du-visiteur-indelicat-avec-le-rn",
+      "date": "2026-12-23T19:55:11+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261223-img-kolinka-suite1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
     {
-      "titre": "À Lisieux, trois enfants visés par une attaque raciste dans l’indifférence quasi générale",
-      "lien": "https://www.mediapart.fr/journal/france/231226/lisieux-trois-enfants-vises-par-une-attaque-raciste-dans-l-indifference-quasi-generale",
-      "date": "2026-12-23T15:34:26+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261223-img-lisieux-trois-enfants-vises-par-une-attaque-raciste-dans-l-indifference-quasi-generale-1.jpg",
+      "titre": "Devoir de réserve: l’enseignante Manel Ben Boubaker sommée de s’expliquer sur ses prises de position",
+      "lien": "https://www.mediapart.fr/journal/france/231226/devoir-de-reserve-l-enseignante-manel-ben-boubaker-sommee-de-s-expliquer-sur-ses-prises-de-position",
+      "date": "2026-12-23T19:54:57+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/la-convocation-de-manel-ben-boubaker-professeure-et-militante-antiraciste-relance-le-debat-sur-le-devoir-d-1.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -96,30 +96,6 @@
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Ménage de printemps 🐣🙀",
-      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
-      "date": "2026-04-04T08:53:54+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Tournée générale",
-      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
-      "date": "2025-10-29T17:51:11+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Quelle drone d’idée ! 🤖😍",
-      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
-      "date": "2025-06-24T14:27:07+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
     }
   ]
 }
