@@ -1,27 +1,35 @@
 {
-  "mis_a_jour": "2026-12-22T21:27:10+00:00",
+  "mis_a_jour": "2026-12-23T09:56:33+00:00",
   "articles": [
+    {
+      "titre": "Sur TikTok, la rémunération des créateurs de contenu tient de la loterie",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/231226/sur-tiktok-la-remuneration-des-createurs-de-contenu-tient-de-la-loterie",
+      "date": "2026-12-23T08:17:20+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/18/261216-img-tik-tok-revenus-1.png",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "En Italie, l’opposition trouve un accord programmatique minimal",
+      "lien": "https://www.mediapart.fr/journal/international/231226/en-italie-l-opposition-trouve-un-accord-programmatique-minimal",
+      "date": "2026-12-23T08:12:01+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261221-img-en-italie-lopposition-trouve-un-accord-programmatique-minimal.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Dans les librairies, ce « conflit de loyauté » qui freine les augmentations de salaires",
+      "lien": "https://basta.media/Librairies-conflit-de-loyaute-qui-freine-les-augmentations-de-salaires-negociations",
+      "date": "2026-12-23T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH112/img_20260909_173021-91625.jpg?1798005661",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
     {
       "titre": "«C’est ça, un pays des droits de l’homme?» Le procès de trois manifestants du 17 octobre se conclut par une relaxe générale",
       "lien": "https://www.mediapart.fr/journal/france/221226/c-est-ca-un-pays-des-droits-de-l-homme-le-proces-de-trois-manifestants-du-17-octobre-se-conclut-par-une-re",
       "date": "2026-12-22T21:54:14+01:00",
       "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261221-img-brav-m-proces.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "La fuite de données visant les journalistes français confirme la vulnérabilité générale face aux cyberattaques",
-      "lien": "https://www.mediapart.fr/journal/france/221226/la-fuite-de-donnees-visant-les-journalistes-francais-confirme-la-vulnerabilite-generale-face-aux-cyberatta",
-      "date": "2026-12-22T20:22:06+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261221-img-ccijp-fuite-donne-es-leak-1.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Le gouvernement français a versé une subvention au lobby pro-Israël Elnet",
-      "lien": "https://www.mediapart.fr/journal/france/221226/le-gouvernement-francais-verse-une-subvention-au-lobby-pro-israel-elnet",
-      "date": "2026-12-22T19:46:29+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261216-img-elnet-dilcrah.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -88,14 +96,6 @@
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "« Ce que disait le policier n'avait aucun sens » : Jessy, tabassé, puis emprisonné 21 jours pour rien",
-      "lien": "https://basta.media/Jessy-jeune-manifestant-de-Caen-emprisonne-21-jours-pour-rien",
-      "date": "2026-12-18T15:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/jessy-d1bc6.jpg?1797606002",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     }
   ]
 }
