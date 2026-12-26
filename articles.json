@@ -1,27 +1,27 @@
 {
-  "mis_a_jour": "2026-12-26T16:23:43+00:00",
+  "mis_a_jour": "2026-12-26T20:52:21+00:00",
   "articles": [
+    {
+      "titre": "La RN88, nouvelle route de discorde en Occitanie",
+      "lien": "https://www.mediapart.fr/journal/ecologie/261226/la-rn88-nouvelle-route-de-discorde-en-occitanie",
+      "date": "2026-12-26T18:17:57+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261222-img-la-rn88-nouvelle-route-de-discorde-en-occitanie.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Après dix ans de macronisme, l’échec macroéconomique d’une politique néolibérale assumée",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/261226/apres-dix-ans-de-macronisme-l-echec-macroeconomique-d-une-politique-neoliberale-assumee",
+      "date": "2026-12-26T18:17:48+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/24/261221-img-bilan-eco-macron-15-apres-dix-ans-de-macronisme-l-echec-macroeconomique-d-une-politique-neolib.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
     {
       "titre": "«Armala»: les veuves de Gaza et le féminisme des réceptions",
       "lien": "https://www.mediapart.fr/journal/international/261226/armala-les-veuves-de-gaza-et-le-feminisme-des-receptions",
       "date": "2026-12-26T15:22:50+01:00",
       "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/24/261221-img-armala-les-veuves-de-gaza-et-le-feminisme-des-receptions.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Les luttes sociales et écologiques des ouvriers de la donnée",
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/261226/les-luttes-sociales-et-ecologiques-des-ouvriers-de-la-donnee",
-      "date": "2026-12-26T14:01:31+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/25/maxresdefault-2.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "À la recherche de l’astre fantôme aux confins du système solaire",
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/261226/la-recherche-de-l-astre-fantome-aux-confins-du-systeme-solaire",
-      "date": "2026-12-26T12:01:56+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261226-eclatsdesciences.png",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -34,12 +34,36 @@
       "logo": "img/basta.png"
     },
     {
+      "titre": "Pour les fêtes, StreetPress vous propose les contenus préférés de l’équipe",
+      "lien": "https://www.streetpress.com/1797857317-fetes-streetpress-contenus-preferes-equipe/",
+      "date": "2026-12-23T10:53:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
       "titre": "Dans les librairies, ce « conflit de loyauté » qui freine les augmentations de salaires",
       "lien": "https://basta.media/Librairies-conflit-de-loyaute-qui-freine-les-augmentations-de-salaires-negociations",
       "date": "2026-12-23T06:00:00+00:00",
       "image": "https://basta.media/local/cache-vignettes/L150xH112/img_20260909_173021-91625.jpg?1798005661",
       "media": "Basta !",
       "logo": "img/basta.png"
+    },
+    {
+      "titre": "Paris, Milan, Madrid : au cœur des manifs de la Gen Z en Europe | LA VRAIE VIE",
+      "lien": "https://www.streetpress.com/1797869164-paris-milan-madrid-manifs-gen-z-europe-vraie-vie-lyceens-revolte-vie-cher-mal-logement/",
+      "date": "2026-12-22T16:18:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
+    },
+    {
+      "titre": "Les recommandations de StreetPress pour des fêtes antifascistes",
+      "lien": "https://www.streetpress.com/1797848867-recommandations-streetpress-fetes-noel-antifascistes-extreme-droite/",
+      "date": "2026-12-22T13:44:00+00:00",
+      "image": null,
+      "media": "StreetPress",
+      "logo": "img/Logo-street-press.png"
     },
     {
       "titre": "« À Fleury, il y avait le ‘quartier émeutier' pour les manifestants comme moi » : des prévenus du mouvement social racontent",
@@ -50,28 +74,28 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "Ménage de printemps 🐣🙀",
-      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
-      "date": "2026-04-04T08:53:54+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
+      "titre": "Israël : souvenons-nous de Yitzhak Rabin…",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=541719",
+      "date": "2026-12-21T18:01:04+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261219__E32L2G8__v1__HighRes__IsraelPoliticsProtest1-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Tournée générale",
-      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
-      "date": "2025-10-29T17:51:11+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
+      "titre": "Même réprimée, la jeunesse reste mobilisée",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=540857",
+      "date": "2026-12-18T18:49:58+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/AFP__20261208__D9TW9DZ__v1__HighRes__FrancePoliticsEducationDemo-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
     },
     {
-      "titre": "Quelle drone d’idée ! 🤖😍",
-      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
-      "date": "2025-06-24T14:27:07+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
+      "titre": "Les visages du mouvement lycéen et étudiant pris pour cibles",
+      "lien": "https://www.politis.fr/api/proxy/?articleID=540809",
+      "date": "2026-12-18T17:32:50+00:00",
+      "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
+      "media": "Politis",
+      "logo": "img/channels4_profile (1).png"
     }
   ]
 }
