@@ -1,27 +1,27 @@
 {
-  "mis_a_jour": "2026-12-27T14:33:11+00:00",
+  "mis_a_jour": "2026-12-27T19:44:52+00:00",
   "articles": [
+    {
+      "titre": "Pêche industrielle: un marin ivoirien met en cause une entreprise française après un grave accident",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/271226/peche-industrielle-un-marin-ivoirien-met-en-cause-une-entreprise-francaise-apres-un-grave-acci",
+      "date": "2026-12-27T18:17:48+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261221-img-peche-industrielle-un-marin-ivoirien-met-en-cause-une-entreprise-francaise-apres-un-grave-acci.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "«Une révolution se fait avec des kalachnikovs»: plongée dans les manuels qui forment les militants néonazis d’Audace Lyon",
+      "lien": "https://www.mediapart.fr/journal/politique/271226/une-revolution-se-fait-avec-des-kalachnikovs-plongee-dans-les-manuels-qui-forment-les-militants-neonazi",
+      "date": "2026-12-27T18:17:37+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-plongee-dans-le-corpus-02.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
     {
       "titre": "La lenteur de l’État face aux pollutions d’une méga-usine d’œufs",
       "lien": "https://www.mediapart.fr/journal/ecologie/271226/la-lenteur-de-l-etat-face-aux-pollutions-d-une-mega-usine-d-oeufs",
       "date": "2026-12-27T15:01:48+01:00",
       "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/24/261224-img-la-lenteur-de-l-etat-face-aux-pollutions-d-une-mega-usine-d-oeufs.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Le Canon français «fait commerce du fantasme de la “vieille France”»",
-      "lien": "https://www.mediapart.fr/journal/france/271226/le-canon-francais-fait-commerce-du-fantasme-de-la-vieille-france",
-      "date": "2026-12-27T15:01:39+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/16/261216-img-laystary-guillou-1.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Les dangers de la retraite par capitalisation à la lumière des expériences étrangères",
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/271226/les-dangers-de-la-retraite-par-capitalisation-la-lumiere-des-experiences-etrangeres",
-      "date": "2026-12-27T15:00:57+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/09/261208-img-les-dangers-de-la-retraite-par-capitalisation-la-lumi.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
