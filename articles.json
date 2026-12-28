@@ -1,6 +1,30 @@
 {
-  "mis_a_jour": "2026-12-28T06:26:43+00:00",
+  "mis_a_jour": "2026-12-28T17:46:12+00:00",
   "articles": [
+    {
+      "titre": "Les créations d’emploi, une fable macroniste qui a fait pschitt",
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/281226/les-creations-d-emploi-une-fable-macroniste-qui-fait-pschitt",
+      "date": "2026-12-28T17:54:51+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-bilan-macron-2-les-creations-d-emploi-une-fable-macroniste-qui-fait-pschitt.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "De Caracas à La Havane, une année de menaces contre Cuba",
+      "lien": "https://www.mediapart.fr/journal/international/281226/de-caracas-la-havane-une-annee-de-menaces-contre-cuba",
+      "date": "2026-12-28T17:19:38+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-cuba-le-coup-d-eclat-d-un-president-trump-en-fin-de-regne.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "La lutte inégale de Bruno Retailleau face au RN dans le monde rural",
+      "lien": "https://www.mediapart.fr/journal/politique/281226/la-lutte-inegale-de-bruno-retailleau-face-au-rn-dans-le-monde-rural",
+      "date": "2026-12-28T15:39:49+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-ensemble-ruralite-la-lutte-inegale-de-bruno-retailleau-face-au-rn-dans-la-ruralite.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
     {
       "titre": "« C'est un choc de réaliser combien on est pleines de stéréotypes » : comment des crèches luttent contre les discriminations",
       "lien": "https://basta.media/Choc-de-realiser-combien-on-est-pleines-de-stereotypes-creches-luttent-contre-discriminations",
@@ -8,30 +32,6 @@
       "image": "https://basta.media/local/cache-vignettes/L150xH100/img_1269-b111b.jpg?1798437602",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Pêche industrielle: un marin ivoirien met en cause une entreprise française après un grave accident",
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/271226/peche-industrielle-un-marin-ivoirien-met-en-cause-une-entreprise-francaise-apres-un-grave-acci",
-      "date": "2026-12-27T18:17:48+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261221-img-peche-industrielle-un-marin-ivoirien-met-en-cause-une-entreprise-francaise-apres-un-grave-acci.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "«Une révolution se fait avec des kalachnikovs»: plongée dans les manuels qui forment les militants néonazis d’Audace Lyon",
-      "lien": "https://www.mediapart.fr/journal/politique/271226/une-revolution-se-fait-avec-des-kalachnikovs-plongee-dans-les-manuels-qui-forment-les-militants-neonazi",
-      "date": "2026-12-27T18:17:37+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-plongee-dans-le-corpus-02.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "La lenteur de l’État face aux pollutions d’une méga-usine d’œufs",
-      "lien": "https://www.mediapart.fr/journal/ecologie/271226/la-lenteur-de-l-etat-face-aux-pollutions-d-une-mega-usine-d-oeufs",
-      "date": "2026-12-27T15:01:48+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/24/261224-img-la-lenteur-de-l-etat-face-aux-pollutions-d-une-mega-usine-d-oeufs.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "« Il faut réagir » : En Allemagne, l'arrivée au pouvoir de l'AfD dans une région relance le débat sur son interdiction",
@@ -96,30 +96,6 @@
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
-    },
-    {
-      "titre": "Ménage de printemps 🐣🙀",
-      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
-      "date": "2026-04-04T08:53:54+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Tournée générale",
-      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
-      "date": "2025-10-29T17:51:11+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
-    },
-    {
-      "titre": "Quelle drone d’idée ! 🤖😍",
-      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
-      "date": "2025-06-24T14:27:07+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
-      "media": "Spark",
-      "logo": "img/spark.png"
     }
   ]
 }
