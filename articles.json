@@ -1,6 +1,22 @@
 {
-  "mis_a_jour": "2026-12-28T17:46:12+00:00",
+  "mis_a_jour": "2026-12-29T09:31:56+00:00",
   "articles": [
+    {
+      "titre": "Affiches de campagne et professions de foi: derrière l’enquête sur le RN, un État défaillant",
+      "lien": "https://www.mediapart.fr/journal/france/291226/affiches-de-campagne-et-professions-de-foi-derriere-l-enquete-sur-le-rn-un-etat-defaillant",
+      "date": "2026-12-29T07:49:52+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-affiches-de-campagne-et-professions-de-foi-derriere-l-enquete-sur-le-rn-un-etat-defaillant.png",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« C'est chez moi, le monde rural » : Quand la campagne sert de faire-valoir à l'extrême droite",
+      "lien": "https://basta.media/c-est-chez-moi-le-monde-rural-quand-la-campagne-sert-de-faire-valoir-a-extreme-droite-livre",
+      "date": "2026-12-29T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/rural-789c8.jpg?1798524061",
+      "media": "Basta !",
+      "logo": "img/basta.png"
+    },
     {
       "titre": "Les créations d’emploi, une fable macroniste qui a fait pschitt",
       "lien": "https://www.mediapart.fr/journal/economie-et-social/281226/les-creations-d-emploi-une-fable-macroniste-qui-fait-pschitt",
@@ -14,14 +30,6 @@
       "lien": "https://www.mediapart.fr/journal/international/281226/de-caracas-la-havane-une-annee-de-menaces-contre-cuba",
       "date": "2026-12-28T17:19:38+01:00",
       "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-cuba-le-coup-d-eclat-d-un-president-trump-en-fin-de-regne.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "La lutte inégale de Bruno Retailleau face au RN dans le monde rural",
-      "lien": "https://www.mediapart.fr/journal/politique/281226/la-lutte-inegale-de-bruno-retailleau-face-au-rn-dans-le-monde-rural",
-      "date": "2026-12-28T15:39:49+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/21/261221-img-ensemble-ruralite-la-lutte-inegale-de-bruno-retailleau-face-au-rn-dans-la-ruralite.jpg",
       "media": "Mediapart",
       "logo": "img/Logo mediapart.png"
     },
@@ -48,14 +56,6 @@
       "image": null,
       "media": "StreetPress",
       "logo": "img/Logo-street-press.png"
-    },
-    {
-      "titre": "Dans les librairies, ce « conflit de loyauté » qui freine les augmentations de salaires",
-      "lien": "https://basta.media/Librairies-conflit-de-loyaute-qui-freine-les-augmentations-de-salaires-negociations",
-      "date": "2026-12-23T06:00:00+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH112/img_20260909_173021-91625.jpg?1798005661",
-      "media": "Basta !",
-      "logo": "img/basta.png"
     },
     {
       "titre": "Paris, Milan, Madrid : au cœur des manifs de la Gen Z en Europe | LA VRAIE VIE",
