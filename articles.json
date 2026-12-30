@@ -1,6 +1,54 @@
 {
-  "mis_a_jour": "2026-12-30T15:06:38+00:00",
+  "mis_a_jour": "2026-12-30T21:22:09+00:00",
   "articles": [
+    {
+      "titre": "Féminicides: l’indifférence mortifère de la macronie",
+      "lien": "https://www.mediapart.fr/journal/france/301226/feminicides-l-indifference-mortifere-de-la-macronie",
+      "date": "2026-12-30T19:03:57+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-feminicides-l-indifference-mortifere-de-la-macronie.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "«Trop facile»: l’Assemblée nationale piratée en quelques minutes",
+      "lien": "https://www.mediapart.fr/journal/politique/301226/trop-facile-l-assemblee-nationale-piratee-en-quelques-minutes",
+      "date": "2026-12-30T19:01:12+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/30/261230-img-site-assemblee-nationale-hacke.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« Une crise d'une rare violence » : les huîtres de l'étang de Thau interdites à la récolte et à la vente",
+      "lien": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
+      "date": "2026-12-30T17:25:51+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/huitres_thau_estellepereira-10-e982f.jpg?1798651552",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Les escrocs de la crypto et moi",
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/301226/les-escrocs-de-la-crypto-et-moi",
+      "date": "2026-12-30T18:12:34+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/maxresdefault-5.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "« El Niño Godzilla » sème inondations et sécheresses à travers le monde",
+      "lien": "https://reporterre.net/El-Nino-Godzilla-seme-inondations-et-secheresses-a-travers-le-monde",
+      "date": "2026-12-30T14:44:04+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__e2vt4au__v1__highres__paraguayclimateweatherfloodelnino-e622c.jpg?1798648745",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
+    {
+      "titre": "Laurent Gaudé, écrivain : « C'est l'époque qui pousse à l'engagement »",
+      "lien": "https://reporterre.net/Laurent-Gaude-C-est-l-epoque-qui-pousse-a-l-engagement",
+      "date": "2026-12-30T14:10:34+00:00",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/202612068_reporterre_laurent_gaude_016-642e1.jpg?1798648745",
+      "media": "Reporterre",
+      "logo": "img/reporterre.png"
+    },
     {
       "titre": "Répression du mouvement lycéen : un décret acte la nouvelle dérive autoritaire du gouvernement",
       "lien": "https://basta.media/repression-du-mouvement-lyceen-un-decret-acte-la-nouvelle-derive-autoritaire-du-gouvernement",
@@ -8,30 +56,6 @@
       "image": "https://basta.media/local/cache-vignettes/L150xH100/hl_cmartin_3395480-59da2.jpg?1798639425",
       "media": "Basta !",
       "logo": "img/basta.png"
-    },
-    {
-      "titre": "Lille: la maison Corinne-Masiero, un refuge pour les femmes à la rue et consommatrices de drogues",
-      "lien": "https://www.mediapart.fr/journal/france/301226/lille-la-maison-corinne-masiero-un-refuge-pour-les-femmes-la-rue-et-consommatrices-de-drogues",
-      "date": "2026-12-30T14:58:09+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/30/261230-img-lille-maison-corine-masiero.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Le rêve d’une transition pacifique et démocratique pour Cuba",
-      "lien": "https://www.mediapart.fr/journal/international/301226/le-reve-d-une-transition-pacifique-et-democratique-pour-cuba",
-      "date": "2026-12-30T11:28:50+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/30/261230-img-le-reve-d-une-transition-pacifique-et-democratique-pour-cuba.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "À Miami, Donald Trump régale les anticastristes les plus radicaux",
-      "lien": "https://www.mediapart.fr/journal/international/301226/miami-donald-trump-regale-les-anticastristes-les-plus-radicaux",
-      "date": "2026-12-30T11:14:49+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/30/261230-img-miami-donald-trump-regale-les-anticastristes-les-plus-radicaux.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "Après le Venezuela, les États-Unis étendent leur pression militaire à Cuba",
@@ -96,6 +120,30 @@
       "image": "https://www.politis.fr/wp-content/uploads/2026/12/LYC_MENACES-383x257.jpg",
       "media": "Politis",
       "logo": "img/channels4_profile (1).png"
+    },
+    {
+      "titre": "Ménage de printemps 🐣🙀",
+      "lien": "https://sparkstoriesfr.substack.com/p/menage-de-printemps",
+      "date": "2026-04-04T08:53:54+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!PvCK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1d2106f-96a4-42b3-a6f2-d9aa07608827_686x386.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Tournée générale",
+      "lien": "https://sparkstoriesfr.substack.com/p/tournee-generale",
+      "date": "2025-10-29T17:51:11+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!zhz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2442fde-1c8d-422c-ba6f-dd0407be371d_4032x2268.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
+    },
+    {
+      "titre": "Quelle drone d’idée ! 🤖😍",
+      "lien": "https://sparkstoriesfr.substack.com/p/quelle-drone-didee",
+      "date": "2025-06-24T14:27:07+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!o5rV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fef5a0e-64ed-4632-bf50-267d104e940e_1080x1080.jpeg",
+      "media": "Spark",
+      "logo": "img/spark.png"
     }
   ]
 }
