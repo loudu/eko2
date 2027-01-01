@@ -1,6 +1,30 @@
 {
-  "mis_a_jour": "2027-01-01T08:16:05+00:00",
+  "mis_a_jour": "2027-01-01T16:45:23+00:00",
   "articles": [
+    {
+      "titre": "La tempête Éric balaie la France, 400 000 foyers sans électricité",
+      "lien": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite",
+      "date": "2027-01-01T16:34:29+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20270101-tempete-eric-granville.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "La frontière avec l’Éthiopie, nouveau front de la guerre au Soudan",
+      "lien": "https://www.mediapart.fr/journal/international/010127/la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan",
+      "date": "2027-01-01T14:08:49+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
+    {
+      "titre": "Christian Ingrao: «Nous sommes collectivement face au défi de tout reconstruire»",
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/010127/christian-ingrao-nous-sommes-collectivement-face-au-defi-de-tout-reconstruire",
+      "date": "2027-01-01T14:07:56+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2024/11/29/christian-ingrao.jpg",
+      "media": "Mediapart",
+      "logo": "img/Logo mediapart.png"
+    },
     {
       "titre": "« Si on ne s'aimait pas autant, on n'en serait pas là » : Lilith et Chacha, à deux contre le chlordécone",
       "lien": "https://reporterre.net/Si-on-ne-s-aimait-pas-autant-on-n-en-serait-pas-la-Lilith-et-Chacha-a-deux-contre-le",
@@ -18,36 +42,12 @@
       "logo": "img/reporterre.png"
     },
     {
-      "titre": "Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan",
-      "lien": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan",
-      "date": "2026-12-31T22:52:01+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-voeux-macron.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
-      "titre": "Liban: «Se réveiller un matin et se dire que la Finul n’est plus là, c’est inimaginable»",
-      "lien": "https://www.mediapart.fr/journal/international/311226/liban-se-reveiller-un-matin-et-se-dire-que-la-finul-n-est-plus-la-c-est-inimaginable",
-      "date": "2026-12-31T19:56:07+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261231-img-liban-se-reveiller-un-matin-et-se-dire-que-la-finul-n-est-plus-la-c-est-inimaginable.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
-    },
-    {
       "titre": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
       "lien": "https://reporterre.net/Derniers-voeux-d-Emmanuel-Macron-qui-aurait-pu-predire-une-telle-inaction-climatique",
       "date": "2026-12-31T17:37:22+00:00",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261222__e38z29f__v3__highres__lebanonfranceconflictdiplomacy_1_-a9b3d.jpg?1798738655",
       "media": "Reporterre",
       "logo": "img/reporterre.png"
-    },
-    {
-      "titre": "Dans l’Eure, des enfants handicapés privés d’école à la rentrée",
-      "lien": "https://www.mediapart.fr/journal/france/311226/dans-l-eure-des-enfants-handicapes-prives-d-ecole-la-rentree",
-      "date": "2026-12-31T15:37:05+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-dans-l-eure-cinq-enfants-handicapes-prives-d-ecole-la-rentree-1.jpg",
-      "media": "Mediapart",
-      "logo": "img/Logo mediapart.png"
     },
     {
       "titre": "Répression du mouvement lycéen : un décret acte la nouvelle dérive autoritaire du gouvernement",
@@ -66,10 +66,10 @@
       "logo": "img/basta.png"
     },
     {
-      "titre": "Comment des policiers peuvent devenir racistes",
-      "lien": "https://basta.media/comment-des-policiers-peuvent-devenir-racistes",
-      "date": "2026-12-29T14:33:31+00:00",
-      "image": "https://basta.media/local/cache-vignettes/L150xH100/2026-12-02_basta_plateforme_morts_police-181-d1dbb.jpg?1798554846",
+      "titre": "« C'est chez moi, le monde rural » : Quand la campagne sert de faire-valoir à l'extrême droite",
+      "lien": "https://basta.media/c-est-chez-moi-le-monde-rural-quand-la-campagne-sert-de-faire-valoir-a-extreme-droite-livre",
+      "date": "2026-12-29T06:00:00+00:00",
+      "image": "https://basta.media/local/cache-vignettes/L150xH100/rural-789c8.jpg?1798524061",
       "media": "Basta !",
       "logo": "img/basta.png"
     },
